@@ -6,164 +6,62 @@
   "playlist_count": 30,
   "songs": [
     {
-      "id": "xYL9p4Fe",
-      "title": "Ishq e Baba",
-      "artist": "Amjad Sabri",
+      "id": "1pKL4Ypr",
+      "title": "Kabira",
+      "artist": "Fareed Ayaz",
       "actual_artists": [
-        "Amjad Sabri"
+        "Fareed Ayaz Abu Muhammad Qawwal"
       ],
-      "album": "Pakar Kar Jaliyan",
-      "year_metadata": 2021,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/759/29e8a39e935ca8dbcb9eed07748cad2e_48.mp4"
-    },
-    {
-      "id": "bk-L2GwC",
-      "title": "Deewani",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Chaap Tilak",
-      "year_metadata": 2016,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_known_track_title",
-      "audio_url": "https://aac.saavncdn.com/691/d97798855eaf93600eeaef24323dce19_48.mp4"
-    },
-    {
-      "id": "Ow3MzD9u",
-      "title": "Karam Ki ik Nazar Kar Do",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Karam Ki ik Nazar Kar Do",
-      "year_metadata": 2012,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/144/371b61969aa3769c04d4d63883ceb76a_48.mp4"
-    },
-    {
-      "id": "VXpdA3IQ",
-      "title": "Nagri Wassay Shala",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Nagri Wassay Shala",
-      "year_metadata": 2023,
-      "language_metadata": "punjabi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/340/c41a62350a54832a543df3a1e7bdfb11_48.mp4"
-    },
-    {
-      "id": "R3YWk5XX",
-      "title": "Mitwa Re",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Pakar Kar Jaliyan",
-      "year_metadata": 2021,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/759/9e6d1fa19ceedef3a592bdb65462b929_48.mp4"
-    },
-    {
-      "id": "_Tltf9ZK",
-      "title": "Ya Muhammad",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Ya Muhammad",
-      "year_metadata": 2026,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/878/fceeeb08e90f38f3247423466824df1a_48.mp4"
-    },
-    {
-      "id": "nX7A-rEH",
-      "title": "Hussaini Hai Hum",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Son Of Ghulam Fareed Sabri",
+      "album": "Padharo Mhare Desh",
       "year_metadata": 2020,
       "language_metadata": "urdu",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/989/1d23f2fb964e74215caf193cd8727f44_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/498/4f8decfe4e13b576d6f2cd33e7d3833d_48.mp4"
     },
     {
-      "id": "uxEJm_ht",
-      "title": "Savere Savere",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Savere Savere",
-      "year_metadata": 2021,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/346/6b66c3cf2693db881a3fc31c377f9652_48.mp4"
-    },
-    {
-      "id": "4F7jgOYN",
-      "title": "Yarhvin Wala Sona Peer",
+      "id": "Sh00EXwN",
+      "title": "Kudi Chips De Wang",
       "artist": "Sher Miandad Khan",
       "actual_artists": [
         "Sher Miandad Khan"
       ],
-      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
-      "year_metadata": 2009,
+      "album": "Ek Chithi",
+      "year_metadata": 2001,
       "language_metadata": "punjabi",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/503/1f1c81dde6f4b0fbe5665308efdf49e7_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/969/93bf51f6046372d16763716a545bc429_48.mp4"
     },
     {
-      "id": "nHXyAjH6",
-      "title": "Laailaaha",
-      "artist": "Amjad Sabri",
+      "id": "dtT05pup",
+      "title": "Ghoonghat Chuk O Sajna With Commentary",
+      "artist": "Wadali Brothers",
       "actual_artists": [
-        "Amjad Sabri"
+        "Wadali Brothers",
+        "Pooran Chand Wadali",
+        "Kritika Sobti"
       ],
-      "album": "Son Of Ghulam Fareed Sabri",
-      "year_metadata": 2020,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/989/cbce1fcb13482909ab90f274fe63f8c3_48.mp4"
-    },
-    {
-      "id": "TiBP_YXZ",
-      "title": "Dhola Siyana",
-      "artist": "Sher Miandad Khan",
-      "actual_artists": [
-        "Sher Miandad Khan"
-      ],
-      "album": "Dhola Siyana",
-      "year_metadata": 2026,
+      "album": "Best Of Sufi",
+      "year_metadata": 2005,
       "language_metadata": "punjabi",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/106/b0b3413e8d4746134d10606cfd8a349b_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/774/11e7e264d363e342d8ed10db7d223973_48.mp4"
     },
     {
-      "id": "OFCY5q7I",
-      "title": "Ya Ali Ya Ali (Vol 2)",
+      "id": "6w0knFXJ",
+      "title": "Kali Kamli Wale Aqaa Teri Adat Ke Sadqay",
       "artist": "Sher Miandad Khan",
       "actual_artists": [
         "Sher Miandad Khan"
       ],
-      "album": "Ya Ali Ya Ali (Vol 2)",
-      "year_metadata": 2025,
-      "language_metadata": "urdu",
+      "album": "Yaa Hussain",
+      "year_metadata": 2014,
+      "language_metadata": "punjabi",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/308/97e0f33837f9aa31cdac5ca320a320fe_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/524/b34920c96e1973f256290bf0aff33d13_48.mp4"
     },
     {
-      "id": "j21LMq-l",
-      "title": "Mere Dil Da Tota Bolda",
+      "id": "hLBFJ-4M",
+      "title": "Menu Maff Kar De",
       "artist": "Sher Miandad Khan",
       "actual_artists": [
         "Sher Miandad Khan"
@@ -172,229 +70,343 @@
       "year_metadata": 2001,
       "language_metadata": "punjabi",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/369/c6902b9f8946e7bbd6f6ed262dd38b31_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/369/698dfd37007801f71dd2f2f5b0944b93_48.mp4"
     },
     {
-      "id": "r4jSquoI",
-      "title": "Jis Ne Madine Jana",
-      "artist": "Amjad Sabri",
+      "id": "Bskws3FH",
+      "title": "Gal Muk Gai",
+      "artist": "Sher Miandad Khan",
       "actual_artists": [
-        "Amjad Sabri"
+        "Sher Miandad Khan"
       ],
-      "album": "Pakar Kar Jaliyan",
-      "year_metadata": 2021,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/759/24b41f66ee8548f884274d9f8c200b5f_48.mp4"
-    },
-    {
-      "id": "Yf2QVJ6G",
-      "title": "Shaadi Rachae Hey",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Karam Ki ik Nazar Kar Do",
-      "year_metadata": 2012,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/144/7a0122b86255de2a336cc68a645ad685_48.mp4"
-    },
-    {
-      "id": "7dkKXWpc",
-      "title": "Muhammad Aaey Marhaba",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Muhammad Aaey Marhaba",
-      "year_metadata": 2007,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/865/9a908285151bcc96f9517ac7a1332272_48.mp4"
-    },
-    {
-      "id": "-xkNz1pT",
-      "title": "Paani Pilao",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Paani Pilao",
-      "year_metadata": 2011,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/463/6bff3b5b00c92ee9acdd8f733cdf439b_48.mp4"
-    },
-    {
-      "id": "3qybBZwV",
-      "title": "Laiyan Laiyan",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Laiyan Laiyan",
-      "year_metadata": 2023,
+      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
+      "year_metadata": 2009,
       "language_metadata": "punjabi",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/222/ccede6e3738d5ede1ca6d66e5f4572b8_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/503/f1852ac4d8bad6243be8b406c8d7bca8_48.mp4"
     },
     {
-      "id": "eRniE02R",
-      "title": "Jaame Rehmat Pilla Gaey Khawaja",
-      "artist": "Amjad Sabri",
+      "id": "KDeAEC7x",
+      "title": "Bas Karjee Hun Bas Karjee",
+      "artist": "Wadali Brothers",
       "actual_artists": [
-        "Amjad Sabri"
+        "Wadali Brothers",
+        "Kritika Sobti"
       ],
-      "album": "Jaame Rehmat Pilla Gaey Khawaja",
+      "album": "Yaad Piya Ki",
       "year_metadata": 2007,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/915/42dddc879d89449c7ee565b9f00a16ee_48.mp4"
+    },
+    {
+      "id": "yLIu-DtQ",
+      "title": "Shikwa Jawab E Shikwa",
+      "artist": "Fareed Ayaz",
+      "actual_artists": [
+        "Natasha Baig",
+        "Fareed Ayaz & Abu Muhammad Qawwal & Brothers",
+        "Fareed Ayaz Abu Muhammad Qawwal"
+      ],
+      "album": "Coke Studio Season 11: Episode 1",
+      "year_metadata": 2018,
       "language_metadata": "urdu",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/292/6d97c1529299e1743f3ff049ff4d7ddd_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/877/caef41be8169949944814d21b8d666c7_48.mp4"
     },
     {
-      "id": "j1O-ey0b",
-      "title": "Kiya Hussain Hain",
-      "artist": "Amjad Sabri",
+      "id": "SdeESy64",
+      "title": "Khabaram Raseeda (Studio Recording)",
+      "artist": "Fareed Ayaz",
       "actual_artists": [
-        "Amjad Sabri",
-        "Imran Shaikh Attari"
+        "Fareed Ayaz Abu Muhammad Qawwal"
       ],
-      "album": "Asaar E Qayamat",
+      "album": "Coke Studio Sessions: Season 5 (Studio Recording)",
+      "year_metadata": 2012,
+      "language_metadata": "persian",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/200/fb1f0ec4af31f7c838fad44820824cbd_48.mp4"
+    },
+    {
+      "id": "jV6r8CIT",
+      "title": "Ya Hussain Ya Hussain",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
+      "year_metadata": 2009,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/503/4b732234171411769ed171602aa0f527_48.mp4"
+    },
+    {
+      "id": "dyrWbvMl",
+      "title": "Taraanah",
+      "artist": "Fareed Ayaz",
+      "actual_artists": [
+        "Fareed Ayaz Abu Muhammad Qawwal"
+      ],
+      "album": "Rang E Sufiaan, Vol. 2",
       "year_metadata": 2020,
       "language_metadata": "urdu",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/894/2699d7e932de9f32233ab042e03c254f_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/648/9e46bac7a5599dbddda369b022d3f45c_48.mp4"
     },
     {
-      "id": "qwEjs5V6",
-      "title": "Sham e Qalandar",
-      "artist": "Amjad Sabri",
+      "id": "gl6Bc53-",
+      "title": "Kangna (Studio Recording)",
+      "artist": "Fareed Ayaz",
       "actual_artists": [
-        "Amjad Sabri"
+        "Fareed Ayaz Abu Muhammad Qawwal"
       ],
-      "album": "Savere Savere",
-      "year_metadata": 2021,
+      "album": "Coke Studio Sessions: Season 4 (Studio Recording)",
+      "year_metadata": 2011,
+      "language_metadata": "persian",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/139/f39a845ee34eb21912cfe1c5bbb26677_48.mp4"
+    },
+    {
+      "id": "_UYubCY4",
+      "title": "Jinde Jinde",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
+      "year_metadata": 2009,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/503/690796baa6d60552f66a027d5c4d650d_48.mp4"
+    },
+    {
+      "id": "8rlLLd27",
+      "title": "Aaoni Mehndi Laiye",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan",
+        "Lito Messini"
+      ],
+      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
+      "year_metadata": 2009,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/503/4c27b165e4e1032fded9284fc136e031_48.mp4"
+    },
+    {
+      "id": "iOJ1Kont",
+      "title": "Mera Piya Ghar Aaya",
+      "artist": "Fareed Ayaz",
+      "actual_artists": [
+        "Fareed Ayaz Abu Muhammad Qawwal"
+      ],
+      "album": "Rang E Sufiaan, Vol. 2",
+      "year_metadata": 2020,
       "language_metadata": "urdu",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/346/17b312b443408a0c62975e8939b69c4e_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/648/b084c14c9b946a2fbccc4dcf4cf9c842_48.mp4"
     },
     {
-      "id": "sX5SRK94",
-      "title": "Karam Mangta Hon Ata Mangta Hon",
-      "artist": "Amjad Sabri",
+      "id": "RzwneBa4",
+      "title": "Pindi Da Dhola",
+      "artist": "Sher Miandad Khan",
       "actual_artists": [
-        "Amjad Sabri"
+        "Sher Miandad Khan"
       ],
-      "album": "Bhar Do Jholi Meri (Vol. 1)",
-      "year_metadata": 2010,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_known_track_title",
-      "audio_url": "https://aac.saavncdn.com/143/381e33101415b5cbb37c210846c724f0_48.mp4"
+      "album": "Pindi Da Dhola",
+      "year_metadata": 2025,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/881/fd2f794575f812746528abccaedcbbef_48.mp4"
     },
     {
-      "id": "94Ygbaq1",
-      "title": "Hai Chathi",
-      "artist": "Amjad Sabri",
+      "id": "s6lOQwjx",
+      "title": "Sakhee Kasey Kahoon",
+      "artist": "Fareed Ayaz",
       "actual_artists": [
-        "Amjad Sabri"
+        "Fareed Ayaz Abu Muhammad Qawwal"
       ],
-      "album": "Pakar Kar Jaliyan",
-      "year_metadata": 2021,
+      "album": "Rang E Sufiaan, Vol. 2",
+      "year_metadata": 2020,
       "language_metadata": "urdu",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/759/eddd20ac284247fb794d7dae6acd233d_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/648/247f1844fa71ed1effcb38a96a4be4f8_48.mp4"
     },
     {
-      "id": "I1SJHosD",
-      "title": "Jam ey Rehmat Pela Gay Khawaja",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Karam Ki ik Nazar Kar Do",
-      "year_metadata": 2012,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/144/2f96a17f6bae76c9dd0c58cc62c4af06_48.mp4"
-    },
-    {
-      "id": "kTUpXLij",
-      "title": "Mast Qalandar",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Savere Savere",
-      "year_metadata": 2021,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_known_track_title",
-      "audio_url": "https://aac.saavncdn.com/346/a3db8035ceab52ff1fc8f69055ec4143_48.mp4"
-    },
-    {
-      "id": "miU0oMYR",
-      "title": "Na Puchiye Keh Kia Hussain Hai",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Bhar Do Jholi Meri (Vol. 1)",
-      "year_metadata": 2010,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_known_track_title",
-      "audio_url": "https://aac.saavncdn.com/143/026554c5bcc67c2387bdde9c4204fce7_48.mp4"
-    },
-    {
-      "id": "E32nkuX-",
-      "title": "Karam Mangta Hoon Ata Mangta Hoon",
-      "artist": "Amjad Sabri",
-      "actual_artists": [
-        "Amjad Sabri"
-      ],
-      "album": "Karam Mangta Hoon Ata Mangta Hoon",
-      "year_metadata": 2016,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/761/25a5303fd867ed2c2e62f166e8740d56_48.mp4"
-    },
-    {
-      "id": "9GhgW2Hs",
-      "title": "Tum Idhar Dekh Lo",
+      "id": "ag-vHygk",
+      "title": "Ab Hum Gum Huea Prem Nagar Ke Sear",
       "artist": "Wadali Brothers",
       "actual_artists": [
         "Wadali Brothers"
       ],
-      "album": "Farid",
-      "year_metadata": 2004,
+      "album": "Yaad Piya Ki",
+      "year_metadata": 2007,
       "language_metadata": "hindi",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/253/07c986dfc836b8af4b945085d0f8f955_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/915/efed2aa17460cb085b4e547cc6224391_48.mp4"
     },
     {
-      "id": "7JZSW874",
-      "title": "Ali K Sath Hai Zehra",
-      "artist": "Amjad Sabri",
+      "id": "zx3T39CG",
+      "title": "Tureya Tureya Ja",
+      "artist": "Wadali Brothers",
       "actual_artists": [
-        "Amjad Sabri"
+        "Wadali Brothers",
+        "Kritika Sobti"
       ],
-      "album": "Hum Panjatani Hain",
+      "album": "Farid",
+      "year_metadata": 2006,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/954/4cd333fbf6939abc2e90404b4161fde6_48.mp4"
+    },
+    {
+      "id": "V13aHRdU",
+      "title": "Chaap Tikal",
+      "artist": "Fareed Ayaz",
+      "actual_artists": [
+        "Fareed Ayaz Abu Muhammad Qawwal"
+      ],
+      "album": "I Am Karachi Qawwali Night",
+      "year_metadata": 2020,
+      "language_metadata": "urdu",
+      "evidence": "qawwali_metadata",
+      "audio_url": "https://aac.saavncdn.com/462/7d7842f82aa9cf9c343c3c4fc1889e4b_48.mp4"
+    },
+    {
+      "id": "nCWyCBxr",
+      "title": "Ghunghat Chak Ve Sajna",
+      "artist": "Wadali Brothers",
+      "actual_artists": [
+        "Wadali Brothers",
+        "Kritika Sobti"
+      ],
+      "album": "Call of the Sufis",
+      "year_metadata": 2009,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/673/8a2414df82e732a7396d3f7034b52b42_48.mp4"
+    },
+    {
+      "id": "pormPWgs",
+      "title": "Baba Ji Nu Khat",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
+      "year_metadata": 2009,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/503/050531a74d939b0b12bf3b0923ae9fe6_48.mp4"
+    },
+    {
+      "id": "Yvuk0eXZ",
+      "title": "Baaro Ghee Kay Diyay Naa",
+      "artist": "Fareed Ayaz",
+      "actual_artists": [
+        "Fareed Ayaz Abu Muhammad Qawwal"
+      ],
+      "album": "Rang E Sufiaan, Vol. 2",
+      "year_metadata": 2020,
+      "language_metadata": "urdu",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/648/470cb0118770fa151403639f787ea71a_48.mp4"
+    },
+    {
+      "id": "llAU2B8_",
+      "title": "Data Mere Bhag Jagavin",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
+      "year_metadata": 2009,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/503/9157c355cacf337fb3a9c536757c9174_48.mp4"
+    },
+    {
+      "id": "SWhUVhVc",
+      "title": "Tere Naal Preetaan Pakkiyaan",
+      "artist": "Wadali Brothers",
+      "actual_artists": [
+        "Wadali Brothers",
+        "Kritika Sobti"
+      ],
+      "album": "Tere Naal Preetaan",
+      "year_metadata": 2000,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/706/3c19d2fb1ec995d68123f2e7680c0901_48.mp4"
+    },
+    {
+      "id": "OknLVwlY",
+      "title": "Ek Baat Kahun Dil Ka Raz Kahun",
+      "artist": "Ghulam Farid Sabri",
+      "actual_artists": [
+        "Ghulam Farid Sabri Qawwal",
+        "Fayyaz Hashmi",
+        "Masroor Anwar",
+        "Runa Laila"
+      ],
+      "album": "Ilzam (Original Motion Picture Soundtrack)",
       "year_metadata": 2026,
       "language_metadata": "urdu",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/563/ad867448c2bff4dc8127a387ed8ebbfc_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/788/7c61d07705d9fbc8423c17d79a524ca0_48.mp4"
     },
     {
-      "id": "vXEMsIPh",
-      "title": "Parda Hai Parda Pardy Ke Peechy",
-      "artist": "Amjad Sabri",
+      "id": "HQrvhdgd",
+      "title": "Mori Bangri (Studio Recording)",
+      "artist": "Fareed Ayaz",
       "actual_artists": [
-        "Amjad Sabri"
+        "Fareed Ayaz Abu Muhammad Qawwal"
       ],
-      "album": "Bhar Do Jholi Meri (Vol. 1)",
-      "year_metadata": 2010,
-      "language_metadata": "urdu",
+      "album": "Coke Studio Sessions: Season 4 (Studio Recording)",
+      "year_metadata": 2011,
+      "language_metadata": "hindi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/139/495906b8c226ff19a232fd25da4c3fe0_48.mp4"
+    },
+    {
+      "id": "Dt0L5eOa",
+      "title": "Sone Yaar",
+      "artist": "Wadali Brothers",
+      "actual_artists": [
+        "Wadali Brothers",
+        "Kritika Sobti"
+      ],
+      "album": "Aa Mil Yaar",
+      "year_metadata": 2005,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/261/89d1f0157ffcd6a5c393922f53a4606e_48.mp4"
+    },
+    {
+      "id": "DVLfHZyF",
+      "title": "Waris Shah Nu",
+      "artist": "Wadali Brothers",
+      "actual_artists": [
+        "Wadali Brothers"
+      ],
+      "album": "Sufi Gold",
+      "year_metadata": 2018,
+      "language_metadata": "hindi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/351/96f63adcb83d3b2e017f24bec472e7e8_48.mp4"
+    },
+    {
+      "id": "b3pFTI9w",
+      "title": "Dama Dam Mast Qalandar",
+      "artist": "Wadali Brothers",
+      "actual_artists": [
+        "Wadali Brothers"
+      ],
+      "album": "Ishq Musafir",
+      "year_metadata": 2002,
+      "language_metadata": "punjabi",
       "evidence": "qawwali_known_track_title",
-      "audio_url": "https://aac.saavncdn.com/143/0da6718e6541c62dea17a3f344874e62_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/914/322a8d581d98619e41fcb5d911ce0738_48.mp4"
     }
   ],
   "audit": {
@@ -427,32 +439,33 @@
       "qawwali_unverified_examples": []
     },
     "Aziz Mian": {
-      "total": 64,
-      "artist_mismatch": 53,
+      "total": 102,
+      "artist_mismatch": 91,
       "accepted": 11,
       "artist_mismatch_examples": [
         {
-          "title": "Jab Jab Miyan Bibi Mein",
+          "title": "Remix Qawwali",
           "artists": [
-            "Laxmikant - Pyarelal",
-            "Anuradha Paudwal",
-            "Mohammad Aziz"
+            "Zubeen Garg",
+            "Nakash Aziz",
+            "Neha Kakkar"
           ],
           "query": "Aziz Mian qawwali"
         },
         {
-          "title": "Allamian Allamian",
+          "title": "Remix Qawwali",
           "artists": [
-            "Mohammad Aziz"
+            "Nakash Aziz",
+            "Neha Kakkar"
           ],
           "query": "Aziz Mian qawwali"
         },
         {
-          "title": "Mangne Wale Mang Khuda Se",
+          "title": "A Akele Aanewale Tu Akeia",
           "artists": [
-            "Aziz Ahmed Warsi"
+            "Aziz Naaz"
           ],
-          "query": "Aziz Mian sufi qawwali"
+          "query": "Aziz Mian qawwali"
         }
       ],
       "qawwali_unverified_examples": []
@@ -463,11 +476,7 @@
       "artist_mismatch_examples": [
         {
           "title": "Bhar Do Jhooli Meri",
-          "artists": [
-            "Mohammad Tufail Niazi",
-            "Naeem Ajmeri",
-            "Shamim"
-          ],
+          "artists": [],
           "query": "Sabri Brothers qawwali"
         },
         {
@@ -480,7 +489,7 @@
         {
           "title": "Ye Sab Tumhara Karam",
           "artists": [
-            "Harpreet Slach"
+            "Rohit Sabri Official"
           ],
           "query": "Sabri Brothers qawwali"
         }
@@ -493,18 +502,18 @@
       "artist_mismatch": 2,
       "artist_mismatch_examples": [
         {
-          "title": "Aa Vas Mandadre Kol",
-          "artists": [
-            "Surinder Kaur",
-            "Ram Saran Das"
-          ],
-          "query": "Ghulam Farid Sabri"
-        },
-        {
           "title": "Main Banda E",
           "artists": [
             "Tanvir Uddin",
             "Abdullah Ctw"
+          ],
+          "query": "Ghulam Farid Sabri"
+        },
+        {
+          "title": "Aa Vas Mandadre Kol",
+          "artists": [
+            "Surinder Kaur",
+            "Ram Saran Das"
           ],
           "query": "Ghulam Farid Sabri"
         }
@@ -526,8 +535,7 @@
         {
           "title": "Tajdar-E-Haram",
           "artists": [
-            "Sam Sharma",
-            "Ahlam"
+            "Sam Sharma"
           ],
           "query": "Maqbool Ahmed Sabri"
         }
@@ -566,9 +574,7 @@
     },
     "Amjad Sabri": {
       "total": 200,
-      "artist_mismatch": 160,
-      "accepted": 39,
-      "duplicate": 1,
+      "artist_mismatch": 200,
       "artist_mismatch_examples": [
         {
           "title": "Muharram Ki Sabse Gam Bhari Qawwali",
@@ -587,40 +593,39 @@
         },
         {
           "title": "Bhar Do Jhooli Meri",
-          "artists": [
-            "Mohammad Tufail Niazi",
-            "Naeem Ajmeri",
-            "Shamim"
-          ],
+          "artists": [],
           "query": "Amjad Sabri qawwali"
         }
       ],
       "qawwali_unverified_examples": []
     },
     "Fareed Ayaz": {
-      "total": 45,
-      "accepted": 5,
-      "artist_mismatch": 39,
-      "duplicate": 1,
+      "total": 38,
+      "accepted": 30,
+      "duplicate": 5,
+      "artist_mismatch": 3,
       "artist_mismatch_examples": [
         {
-          "title": "Ayaz Bacha Sahib",
+          "title": "Allah Tu Maula Tu",
           "artists": [
-            "Tahseenullah Naqshbandi"
+            "Hamza Akram Qawwal",
+            "Taimoor Akram Qawwal & Brothers",
+            "Ustad Fareed Ayaz"
           ],
           "query": "Fareed Ayaz"
         },
         {
-          "title": "Ayazında Yandığım",
+          "title": "Shaho Sarwar Hai Mere Babaman",
           "artists": [
-            "Ufuk Yalman"
+            "AYAZ ASHRAFI"
           ],
           "query": "Fareed Ayaz"
         },
         {
-          "title": "Qessa Ayaz Shezada, Pt. 4",
+          "title": "Kanhaiya (Live)",
           "artists": [
-            "Waheed Gul"
+            "Irfan Erooth",
+            "Jawed Aslam"
           ],
           "query": "Fareed Ayaz"
         }
@@ -633,9 +638,18 @@
     },
     "Wadali Brothers": {
       "total": 43,
-      "accepted": 41,
+      "accepted": 40,
       "duplicate": 2,
-      "artist_mismatch_examples": [],
+      "artist_mismatch": 1,
+      "artist_mismatch_examples": [
+        {
+          "title": "Tu Maane",
+          "artists": [
+            "Mayank Saxena"
+          ],
+          "query": "Wadali Brothers"
+        }
+      ],
       "qawwali_unverified_examples": []
     },
     "Sher Miandad Khan": {
