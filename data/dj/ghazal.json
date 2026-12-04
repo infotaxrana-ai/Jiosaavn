@@ -6,59 +6,157 @@
   "playlist_count": 30,
   "songs": [
     {
-      "id": "mpzw3T1q",
-      "title": "Dil Dhadakane Ka Sabab (Ghazal Lofi)",
+      "id": "ZjfIOe5c",
+      "title": "Wo Ban Sanwar Kar Chale Hein Ghar Se (From \"Muskaan\")",
       "artist": "Pankaj Udhas",
       "actual_artists": [
         "Pankaj Udhas",
-        "Sachin Gupta",
-        "Anuradha Paudwal",
-        "Nazir Kazmi",
-        "Govinda"
+        "Zafar Gorakhpuri",
+        "Sanjay Dutt",
+        "Salman Khan",
+        "Madhuri Dixit"
       ],
-      "album": "Dil Dhadakane Ka Sabab (Ghazal Lofi)",
+      "album": "Ghazal - E - Ishq By Pankaj Udhas",
       "year_metadata": 2024,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/708/bed3d79eb6f7baec1334fe410c041fd1_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/103/b8b7a1ff9c2a418a6ebc0420cfa4f82e_48.mp4"
     },
     {
-      "id": "HGsEMBSE",
-      "title": "Koi Paigham Na Dua Koi",
+      "id": "viHOxD0O",
+      "title": "Gum Soom Yeh Jahan Hai (Ghazal Lofi)",
       "artist": "Jagjit Singh",
       "actual_artists": [
         "Jagjit Singh",
-        "Vinod Sehgal",
-        "Seema Sharma",
-        "Saeed Rahi"
+        "Sachin Gupta",
+        "K L Sehgal",
+        "B. K. Puri",
+        "Shabana Azmi",
+        "Kulbhushan Kharbanda",
+        "Smita Patil",
+        "Rajkiran",
+        "Rohini"
       ],
-      "album": "The Inimitable Ghazal Composed By Jagjit Singh",
-      "year_metadata": 1996,
+      "album": "Jagjit Singh Lofi Songs",
+      "year_metadata": 2024,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/357/3d387ef31f075735054bda28dc8a4b00_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/218/519314cfbc556d966960116312f0ebf4_48.mp4"
     },
     {
-      "id": "lFPp4rZb",
-      "title": "Mera Naam Likhkar (From \"Best Of Talat Aziz\")",
+      "id": "NeNs6skY",
+      "title": "Tumhari Mohabbat Bahut",
       "artist": "Talat Aziz",
       "actual_artists": [
         "Talat Aziz",
-        "Saeed Shaheedi",
-        "Nargis",
-        "Raj Kapoor",
-        "Mohana",
-        "Shivraj"
+        "Peenaz Masani",
+        "Raghunath Seth",
+        "Ibrahim Ashq",
+        "Marc Zuber",
+        "Shabana Azmi",
+        "Parveen Babi",
+        "Sunil Lahiri"
+      ],
+      "album": "Chandi Jaisa Rang…Greatest Ghazal Hits",
+      "year_metadata": 2013,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/495/e18f81f983d355c680446d28d3dbe035_48.mp4"
+    },
+    {
+      "id": "Ero02lxG",
+      "title": "Yeh Kiska Tassavoor Hai (Ghazal Lofi)",
+      "artist": "Jagjit Singh",
+      "actual_artists": [
+        "Jagjit Singh",
+        "Sachin Gupta",
+        "Jigar Muradabadi",
+        "Shabana Azmi",
+        "Kulbhushan Kharbanda",
+        "Smita Patil",
+        "Rajkiran",
+        "Rohini Hattangadi"
+      ],
+      "album": "Jagjit Singh Lofi Songs",
+      "year_metadata": 2024,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/218/2ff1a924c0095e2afc21c6b5a128c9ab_48.mp4"
+    },
+    {
+      "id": "z5fIJU8g",
+      "title": "Rukhse Parda Hata Dijiye (From \"Best Of Talat Aziz\")",
+      "artist": "Talat Aziz",
+      "actual_artists": [
+        "Talat Aziz",
+        "Saeed Rahi",
+        "Rekha",
+        "Farouque Shaikh",
+        "Nasiruddin Shah",
+        "Raj Babbar"
       ],
       "album": "Mehfil-E-Ghazal - Talat Aziz",
       "year_metadata": 2014,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/293/66691d484025031e9da9565a9f77eac9_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/293/70e43e87a62421d2a80a606a86d96d08_48.mp4"
     },
     {
-      "id": "8XxiUkhv",
-      "title": "Tum Itna Jo Muskura Rahe Ho (From \"Arth\")",
+      "id": "nzCGtqDI",
+      "title": "Ab Kya Ghazal Sunaoon",
+      "artist": "Jagjit Singh",
+      "actual_artists": [
+        "Talat Aziz",
+        "Jagjit Singh",
+        "Saeed Shaheedi"
+      ],
+      "album": "Jagjit Singh Presents Talat Aziz",
+      "year_metadata": 2008,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/542/73c62836b7d63751619bf75b96b6a860_48.mp4"
+    },
+    {
+      "id": "Eqkn4Xgt",
+      "title": "Phir Chiddi Raat",
+      "artist": "Talat Aziz",
+      "actual_artists": [
+        "Khayyam",
+        "Lata Mangeshkar",
+        "Talat Aziz",
+        "Makhdoom Mohiuddin",
+        "Naseeruddin Shah",
+        "Smita Patil",
+        "Farooq Sheikh",
+        "Supriya Pathak"
+      ],
+      "album": "Chupke Chupke Raat Din - Ghazal From Films",
+      "year_metadata": 2003,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/444/8c7dd7399089fd67d607f0333cea9629_48.mp4"
+    },
+    {
+      "id": "KE959ryn",
+      "title": "Chhupana Bhi Nahin Aata (From \"Baazigar\")",
+      "artist": "Pankaj Udhas",
+      "actual_artists": [
+        "Pankaj Udhas",
+        "Anu Malik",
+        "Rani Malik",
+        "Sanjay Dutt",
+        "Salman Khan",
+        "Madhuri Dixit"
+      ],
+      "album": "Bollywood & Ghazal Collection of Pankaj Udhas",
+      "year_metadata": 2016,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/654/7664f668e219c1df5b57e24dfb0508f5_48.mp4"
+    },
+    {
+      "id": "QS9xu8zD",
+      "title": "Koi Yeh Kaise Bataye (From \"Arth\")",
       "artist": "Jagjit Singh",
       "actual_artists": [
         "Jagjit Singh",
@@ -73,120 +171,16 @@
       "year_metadata": 2018,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/318/5957039159b315c97b2435f754293cdf_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/318/67fec722901ec23163623cf921b5ee33_48.mp4"
     },
     {
-      "id": "q0OlYMiv",
-      "title": "Jo Massaraton",
+      "id": "L9pl-WIE",
+      "title": "Apno Ne Mujhe Gham Diye To Mujhe Yaad Aaya (From \"Storms - Talat Aziz\")",
       "artist": "Talat Aziz",
       "actual_artists": [
         "Talat Aziz",
-        "Jigar Moradabadi"
-      ],
-      "album": "Caravan - E - Ghazal",
-      "year_metadata": 2006,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/236/7522364a4966aff2a15545c26e2eec0f_48.mp4"
-    },
-    {
-      "id": "FFLRxRBz",
-      "title": "Aaj Phir Tum Pe (From \"Dayavan\")",
-      "artist": "Pankaj Udhas",
-      "actual_artists": [
-        "Pankaj Udhas",
-        "Anuradha Paudwal",
-        "Laxmikant - Pyarelal",
-        "Aziz Qaisi",
-        "Sanjay Dutt",
-        "Salman Khan",
-        "Madhuri Dixit"
-      ],
-      "album": "Ghazal - E - Ishq By Pankaj Udhas",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/103/653438a5d0b30617844bc4468de7a273_48.mp4"
-    },
-    {
-      "id": "dv2aE6Cg",
-      "title": "Hazaron Khwahishen Aisi",
-      "artist": "Jagjit Singh",
-      "actual_artists": [
-        "Jagjit Singh",
-        "Mirza Ghalib"
-      ],
-      "album": "The Inimitable Ghazal Composed By Jagjit Singh",
-      "year_metadata": 1996,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/357/de759c2c2075632d081af3f2821ad80d_48.mp4"
-    },
-    {
-      "id": "yKupr6KC",
-      "title": "Thodi Thodi Piya Karo (Ghazal Lofi)",
-      "artist": "Pankaj Udhas",
-      "actual_artists": [
-        "Pankaj Udhas",
-        "Sachin Gupta",
-        "Sadhguru",
-        "S. Rakesh",
-        "Nandana Sen",
-        "Vivek Oberoi",
-        "Aruna Shields"
-      ],
-      "album": "Thodi Thodi Piya Karo (Ghazal Lofi)",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/948/b085573a342f31e08c0d033c631d749b_48.mp4"
-    },
-    {
-      "id": "e2rQhaV0",
-      "title": "Chupke Chupke Sakhiyon Se (From \"Mahek\")",
-      "artist": "Pankaj Udhas",
-      "actual_artists": [
-        "Pankaj Udhas",
-        "Ali-Ghani",
-        "Jameel Mujahid",
-        "Sanjay Dutt",
-        "Salman Khan",
-        "Madhuri Dixit"
-      ],
-      "album": "Ghazal - E - Ishq By Pankaj Udhas",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/103/d1902296e67374697575fb4211df8352_48.mp4"
-    },
-    {
-      "id": "EdS2rz4B",
-      "title": "Piya Baaj Pyala Piya Jaayena",
-      "artist": "Talat Aziz",
-      "actual_artists": [
-        "Talat Aziz",
-        "Jagjit Kaur",
-        "Khaiyaam",
-        "Quli Qutub Shah",
-        "Rekha",
-        "Farouque Shaikh",
-        "Nasiruddin Shah",
-        "Raj Babbar"
-      ],
-      "album": "Khayyam Presents Guldasta E Ghazal",
-      "year_metadata": 1991,
-      "language_metadata": "urdu",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/943/49304af5865952778437a9c439a0c6d7_48.mp4"
-    },
-    {
-      "id": "4lLqvP-u",
-      "title": "Aawargi Hamari (From \"Yeh Nazdeekiyan\")",
-      "artist": "Talat Aziz",
-      "actual_artists": [
-        "Talat Aziz",
-        "Raghunath Seth",
-        "Vinod Pande",
+        "M. Ashraf",
+        "Khwaja Pervaiz",
         "Marc Zuber",
         "Shabana Azmi",
         "Parveen Babi",
@@ -196,312 +190,351 @@
       "year_metadata": 2014,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/293/0d722cd30e62d86ac2246c15f92b55cf_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/293/78cbafc7e07d4bc7b9bcab8617f511d4_48.mp4"
     },
     {
-      "id": "F1xvphMT",
-      "title": "Mein Nashe Mein Hoon (Ghazal Lofi)",
-      "artist": "Pankaj Udhas",
+      "id": "JLRFsKPp",
+      "title": "Jab Samne Tum Aa Jate Ho",
+      "artist": "Jagjit Singh",
       "actual_artists": [
-        "Pankaj Udhas",
+        "Asha Bhosle",
+        "Jagjit Singh",
+        "Aadesh Shrivastava",
         "Sachin Gupta",
-        "Ali- Ghani",
-        "Meer Taqi Meer",
-        "Govinda"
+        "Nida Fazli",
+        "Shabana Azmi",
+        "Kulbhushan Kharbanda",
+        "Smita Patil",
+        "Rajkiran",
+        "Rohini"
       ],
-      "album": "Mein Nashe Mein Hoon (Ghazal Lofi)",
-      "year_metadata": 2024,
+      "album": "Ghazal Classics, Vol. 2",
+      "year_metadata": 2013,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/082/4bc7a415a0ac36ab57302d98799fb797_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/594/5539df03519281ebe5cd76bb2672f9ba_48.mp4"
     },
     {
-      "id": "QRCmReVn",
-      "title": "Ahista (Ghazal Lofi)",
-      "artist": "Pankaj Udhas",
+      "id": "ShcQXPu1",
+      "title": "Ghazal Ka Saaz Uthao",
+      "artist": "Jagjit Singh",
       "actual_artists": [
-        "Pankaj Udhas",
-        "Sachin Gupta",
-        "Zafar Gorakhpuri"
+        "Jagjit Singh",
+        "Firaq Gorakhpuri"
       ],
-      "album": "Ahista (Ghazal Lofi)",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
+      "album": "Kahkashan -Tv Serial",
+      "year_metadata": 1990,
+      "language_metadata": "urdu",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/931/3c4a8314b4a5718b7ccf3c2ee3cd09c5_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/863/e9283e9b42c6e1fe8da8a7374cd42c6c_48.mp4"
     },
     {
-      "id": "Po5ExTJM",
-      "title": "Zindagi Jab Bhi (From \"Umrao Jaan\")",
+      "id": "gie235tV",
+      "title": "Kahin Chand Rahon Mein (From \"Ghazal Ka Safar\")",
       "artist": "Talat Aziz",
       "actual_artists": [
         "Talat Aziz",
-        "Khaiyyaam",
+        "Bashir Badr",
+        "Marc Zuber",
+        "Shabana Azmi",
+        "Parveen Babi",
+        "Sunil Lahiri"
+      ],
+      "album": "Mehfil-E-Ghazal - Talat Aziz",
+      "year_metadata": 2014,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/293/aabca93021d6b3d8d9a1fc71ff869a8a_48.mp4"
+    },
+    {
+      "id": "9wDU1p9i",
+      "title": "Zindagi Jab Bhi",
+      "artist": "Talat Aziz",
+      "actual_artists": [
+        "Khayyam",
+        "Talat Aziz",
         "Shahryar",
         "Rekha",
         "Farouque Shaikh",
         "Nasiruddin Shah",
         "Raj Babbar"
       ],
-      "album": "Mehfil-E-Ghazal - Talat Aziz",
-      "year_metadata": 2014,
+      "album": "Chupke Chupke Raat Din - Ghazal From Films",
+      "year_metadata": 2003,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/293/c40feb1daf48751655353d7ef61f8b57_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/444/0ca04d868089c9bbfe576b8ce66919fe_48.mp4"
     },
     {
-      "id": "UnYhOiAR",
-      "title": "Chithi Na Koi Sandesh (From \"Dushman\")",
+      "id": "I9bwLvHB",
+      "title": "Yeh Bahar Keh Rahi Hai",
+      "artist": "Talat Aziz",
+      "actual_artists": [
+        "Talat Aziz",
+        "Peenaz Masani",
+        "Raghunath Seth",
+        "Marc Zuber",
+        "Shabana Azmi",
+        "Parveen Babi",
+        "Sunil Lahiri"
+      ],
+      "album": "Ghazal Classics, Vol. 2",
+      "year_metadata": 2013,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/594/3748ecfba418c4c5ab26f391503471d7_48.mp4"
+    },
+    {
+      "id": "EJC6PliV",
+      "title": "Rooh Jab Wajd Mein Aaye To Ghazal Hoti Hai (Live)",
+      "artist": "Ghulam Ali",
+      "actual_artists": [
+        "Ghulam Ali",
+        "Ahmed Faraz"
+      ],
+      "album": "With Love, Pt. 1 (Live)",
+      "year_metadata": 2023,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/987/a2b0825eff00cce27f7918da1c06aa01_48.mp4"
+    },
+    {
+      "id": "vaSbpugO",
+      "title": "Tum Itna Jo Muskura Rahe Ho",
       "artist": "Jagjit Singh",
       "actual_artists": [
         "Jagjit Singh",
-        "Uttam Singh",
-        "Anand Bakshi",
+        "Kaifi Azmi",
         "Sanjay Dutt",
         "Kajol",
         "Ashutosh Rana",
         "Jas Arora"
       ],
-      "album": "Dastaan-E-Ghazal",
-      "year_metadata": 2018,
+      "album": "Ghazal From Films 2 - Tum Ko Dekha To",
+      "year_metadata": 2002,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/318/09cbd51e12d3000abed57d7a4948157e_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/444/a9d559e7522a205616a29c5435d9f7d8_48.mp4"
     },
     {
-      "id": "agDKJO0R",
-      "title": "Ras Mein Dooba",
+      "id": "Elp2JpK7",
+      "title": "Darbare Watan",
       "artist": "Talat Aziz",
       "actual_artists": [
         "Talat Aziz",
-        "Firaq Gorakhpuri"
+        "Faiz Ahmed Faiz"
       ],
       "album": "Caravan - E - Ghazal",
       "year_metadata": 2006,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/236/77db5b795c6db19fad0239b68300ba9e_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/236/95c0b71274a57dfea030e5736286b016_48.mp4"
     },
     {
-      "id": "kpAGrc2A",
-      "title": "Shabnam Ke Ansoo Phool Par",
+      "id": "W7Xg8Kr1",
+      "title": "Ab Kya Ghazal Sunaoon",
       "artist": "Talat Aziz",
       "actual_artists": [
         "Talat Aziz",
-        "Bashir Badar"
-      ],
-      "album": "Ghazal Ka Safar - Mehdi Hassan N Ghulam - Vol - 3.",
-      "year_metadata": 1996,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/445/334b02c72304a108b764810104f130ec_48.mp4"
-    },
-    {
-      "id": "ilfTtFtE",
-      "title": "Ek Pyar Ka Naghma Hai (Shor-72) Compilation",
-      "artist": "Jagjit Singh",
-      "actual_artists": [
-        "Laxmikant - Pyarelal",
-        "Deepak Pandit",
         "Jagjit Singh",
-        "Santosh Anand"
+        "Saeed Shaheedi"
       ],
-      "album": "Timeless Classics Ghazals",
-      "year_metadata": 1991,
+      "album": "Essential - Ghazals 2, Vol. 3",
+      "year_metadata": 2014,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/445/511a1886b5d2037d4c1961639fd15d06_sar_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/281/1910672b4a2fe16fed6227712864656e_48.mp4"
     },
     {
-      "id": "4BKVowaJ",
-      "title": "Khuda Kare Ke Mohabbat Mein (From \"Huzur Is Kadar Bhupinder Singh And Talat Aziz\")",
+      "id": "h8-oeae4",
+      "title": "Dulhan Bani Hai Raat (From \"Best Of Talat Aziz\")",
       "artist": "Talat Aziz",
       "actual_artists": [
         "Talat Aziz",
-        "Nashad",
-        "Tasleem Fazli"
+        "Bashir Badr",
+        "Marc Zuber",
+        "Shabana Azmi",
+        "Parveen Babi",
+        "Sunil Lahiri"
       ],
       "album": "Mehfil-E-Ghazal - Talat Aziz",
       "year_metadata": 2014,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/293/7b38baf08470d6232e533cf707be5a50_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/293/262441d3b1b38e757226e87a25dc9b7c_48.mp4"
     },
     {
-      "id": "Srxnn7C7",
-      "title": "Jeeye to Jeeye Kaise (From \"Saajan\")",
-      "artist": "Pankaj Udhas",
-      "actual_artists": [
-        "Pankaj Udhas",
-        "Nadeem-Shravan",
-        "Sachin Gupta",
-        "Sameer"
-      ],
-      "album": "Bollywood & Ghazal Collection of Pankaj Udhas",
-      "year_metadata": 2016,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/654/bef9c271c96b463f0899acbd9256c834_48.mp4"
-    },
-    {
-      "id": "2FHq2UBq",
-      "title": "Asar Usko",
+      "id": "IDd9OdLY",
+      "title": "Chanda Teri Chandni Ko",
       "artist": "Talat Aziz",
       "actual_artists": [
         "Talat Aziz",
-        "Momin Khan Momin()"
+        "Bhairav Arun",
+        "Marc Zuber",
+        "Shabana Azmi",
+        "Parveen Babi",
+        "Sunil Lahiri"
       ],
-      "album": "Caravan - E - Ghazal",
-      "year_metadata": 2006,
+      "album": "Geet Ghazal Collection",
+      "year_metadata": 2013,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/236/bfafd24034b74092aa01c8bcfd3583b9_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/249/c760b3fb15535886d8abeb076e80e7b5_48.mp4"
     },
     {
-      "id": "LNDtVZH2",
-      "title": "Ghungroo Toot Gaye (Ghazal Lofi)",
-      "artist": "Pankaj Udhas",
-      "actual_artists": [
-        "Pankaj Udhas",
-        "Sachin Gupta",
-        "India Folk Song",
-        "Sanjay Dutt",
-        "Salman Khan",
-        "Madhuri Dixit"
-      ],
-      "album": "Ghungroo Toot Gaye (Ghazal Lofi)",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/051/924efd53e1288aca7a6eb58d662a741d_48.mp4"
-    },
-    {
-      "id": "w0aLajlg",
-      "title": "Kal Chaudhvin Ki Raat Thi",
+      "id": "F-PGUOx3",
+      "title": "Kabhi To Khul Ke Baras",
       "artist": "Jagjit Singh",
       "actual_artists": [
         "Jagjit Singh",
-        "Ibn-E-Insha (Emi Pak)"
-      ],
-      "album": "Timeless Classics Ghazals",
-      "year_metadata": 1991,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/445/d5f93ba74cb626f09aefb6f03629cafc_48.mp4"
-    },
-    {
-      "id": "8LrHu8sU",
-      "title": "Zindagi Tujh Ko Jiya Hai",
-      "artist": "Jagjit Singh",
-      "actual_artists": [
         "Chitra Singh",
-        "Jagjit Singh",
-        "Sudarshan Faakir"
-      ],
-      "album": "Ghazal Ka Safar, Vol. 3 (The Journey of The Legends)",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/226/d44382490dfb671447867ef67a25df1c_48.mp4"
-    },
-    {
-      "id": "7mv8ch5N",
-      "title": "Aa Gayi Yaad Sham Dhalti Hi (From \"Ehsaas Talat Aziz\")",
-      "artist": "Talat Aziz",
-      "actual_artists": [
-        "Talat Aziz",
-        "Munir Niyazi",
-        "Nargis",
-        "Raj Kapoor",
-        "Mohana",
-        "Shivraj"
-      ],
-      "album": "Mehfil-E-Ghazal - Talat Aziz",
-      "year_metadata": 2014,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/293/fbcc0388ea94a619558814d2bed0debb_48.mp4"
-    },
-    {
-      "id": "LpBonv5h",
-      "title": "Qurbaton Mein",
-      "artist": "Talat Aziz",
-      "actual_artists": [
-        "Talat Aziz",
-        "Sonu Nigam",
-        "Ahmed Faraz"
-      ],
-      "album": "Caravan - E - Ghazal",
-      "year_metadata": 2006,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/236/76ed8300c3ca436f13f793454085047e_48.mp4"
-    },
-    {
-      "id": "--zCRsrR",
-      "title": "Meri Tasveer Mein Rang Aur Kisika To Nahin",
-      "artist": "Jagjit Singh",
-      "actual_artists": [
-        "Jagjit Singh",
-        "Lata Mangeshkar",
-        "Muzaffar Warsi Emi Pak"
+        "PARYAN",
+        "Prem Warbartoni",
+        "Asha Parekh"
       ],
       "album": "The Inimitable Ghazal Composed By Jagjit Singh",
       "year_metadata": 1996,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/357/8470508c5754d33b34f33a701f6727f6_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/357/6694afe090d787e10c5d4a52ae516209_48.mp4"
     },
     {
-      "id": "s0666XmY",
-      "title": "Gham Ka Khazana Tera Bhi Hai Mera Bhi",
+      "id": "sy86Dn9q",
+      "title": "Rukh Se Parda",
+      "artist": "Talat Aziz",
+      "actual_artists": [
+        "Talat Aziz",
+        "Anwar Mirzapuri",
+        "Marc Zuber",
+        "Shabana Azmi",
+        "Parveen Babi",
+        "Sunil Lahiri"
+      ],
+      "album": "Geet Ghazal Collection",
+      "year_metadata": 2013,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/249/0d4d9be1aef7743b993a92fbe47a1477_48.mp4"
+    },
+    {
+      "id": "f2dBxIT4",
+      "title": "Jhuki Jhuki Si Nazar",
       "artist": "Jagjit Singh",
       "actual_artists": [
         "Jagjit Singh",
-        "Lata Mangeshkar",
-        "Shahid Kabir"
+        "Kaifi Azmi",
+        "Shabana Azmi",
+        "Kulbhushan Kharbanda",
+        "Smita Patil",
+        "Rajkiran",
+        "Rohini Hattangadi"
       ],
-      "album": "Sajda An Offering Of Ghazals",
-      "year_metadata": 1991,
+      "album": "Ghazal From Films 1- Jhuki Jhuki Si Nazar",
+      "year_metadata": 2004,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/007/f7be273581d17e471ddfda32312a18cc_sar_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/443/d4b5814bcb7c647c29561e1b2d8d0fa0_sar_48.mp4"
     },
     {
-      "id": "q1ymn9_n",
-      "title": "Sach Bolta Hoon Main (Ghazal Lofi)",
+      "id": "4u_ZTiwE",
+      "title": "Sabko Maloom Hai Main Sharabi Nahin (Ghazal Lofi)",
       "artist": "Pankaj Udhas",
       "actual_artists": [
         "Pankaj Udhas",
         "Sachin Gupta",
-        "Ali- Ghani",
-        "Naqsh Layalpuri",
+        "Anwar Farrookhabadi"
+      ],
+      "album": "Sabko Maloom Hai Main Sharabi Nahin (Ghazal Lofi)",
+      "year_metadata": 2024,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/539/2f909d7a33c19e9bb74a90ddbd4d062c_48.mp4"
+    },
+    {
+      "id": "vWC3NYxN",
+      "title": "Pyaar Ka Pehla Khat",
+      "artist": "Jagjit Singh",
+      "actual_artists": [
+        "Jagjit Singh",
+        "Hasti",
+        "Shabana Azmi",
+        "Kulbhushan Kharbanda",
+        "Smita Patil",
+        "Rajkiran",
+        "Rohini"
+      ],
+      "album": "Ghazal Ka Safar, Vol. 1",
+      "year_metadata": 2014,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/522/8471816f6a6f0425f77ddc1963511a73_48.mp4"
+    },
+    {
+      "id": "C7rwozsx",
+      "title": "Ek Sitam Aur Meri Jaan Abhi Baaqi Hai",
+      "artist": "Talat Aziz",
+      "actual_artists": [
+        "Talat Aziz",
+        "Nisar Bazmi",
+        "Talat Mahmood",
+        "Masroor Anwar",
+        "Shahid Kapoor",
+        "Pankaj Kapoor"
+      ],
+      "album": "Shaam E Ghazal Talat Aziz",
+      "year_metadata": 2009,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/380/29d745e9c6f3119a302f3219a5506df8_48.mp4"
+    },
+    {
+      "id": "wG8Z7V5P",
+      "title": "Jab Kisi Bewafa Ka Naam Liya",
+      "artist": "Talat Aziz",
+      "actual_artists": [
+        "Talat Aziz",
+        "Jagjit Singh",
+        "Sardar Anjum",
+        "Rekha",
+        "Farouque Shaikh",
+        "Nasiruddin Shah",
+        "Raj Babbar"
+      ],
+      "album": "Ghazal Classics, Vol. 3",
+      "year_metadata": 2013,
+      "language_metadata": "hindi",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/378/abb0eedbebca5c7a5b8304fb2bb14ebf_48.mp4"
+    },
+    {
+      "id": "SvNCh2fP",
+      "title": "Kaise Chhupaoon Raaz - E - Gham",
+      "artist": "Talat Aziz",
+      "actual_artists": [
+        "Talat Aziz",
+        "Hasrat Mohani"
+      ],
+      "album": "Ghazal Ka Safar",
+      "year_metadata": 1997,
+      "language_metadata": "urdu",
+      "evidence": "ghazal_label",
+      "audio_url": "https://aac.saavncdn.com/417/7d4dc33b6b97adda4646fd316ae548b2_48.mp4"
+    },
+    {
+      "id": "0DgAtQOM",
+      "title": "Dard Seene Mein Utha (Ghazal Lofi)",
+      "artist": "Pankaj Udhas",
+      "actual_artists": [
+        "Pankaj Udhas",
+        "Sachin Gupta",
+        "Mumtaz Rashid",
         "Govinda"
       ],
-      "album": "Sach Bolta Hoon Main (Ghazal Lofi)",
+      "album": "Dard Seene Mein Utha (Ghazal Lofi)",
       "year_metadata": 2024,
       "language_metadata": "hindi",
       "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/112/bf0332b809a2882aec16f1b6d93063ac_48.mp4"
-    },
-    {
-      "id": "MZtecCQ8",
-      "title": "Aaiye Barishon Ka (Ghazal Lofi)",
-      "artist": "Pankaj Udhas",
-      "actual_artists": [
-        "Pankaj Udhas",
-        "Sachin Gupta",
-        "Bhupinder Singh",
-        "Naseem Ajmeri",
-        "Parikshit Sahani",
-        "Rehana Sultan",
-        "Anjana"
-      ],
-      "album": "Aaiye Barishon Ka (Ghazal Lofi)",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "ghazal_label",
-      "audio_url": "https://aac.saavncdn.com/630/7c5f58e9d6ee2b5561eb4daf4a79b561_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/968/a28a4cfff0408c3f18884f508bb3167b_48.mp4"
     }
   ],
   "audit": {
@@ -514,14 +547,14 @@
     "Pankaj Udhas": {
       "total": 80,
       "accepted": 41,
-      "ghazal_genre_unverified": 37,
-      "duplicate": 2
+      "ghazal_genre_unverified": 36,
+      "duplicate": 3
     },
     "Ghulam Ali": {
       "total": 80,
       "accepted": 2,
-      "artist_mismatch": 59,
-      "ghazal_genre_unverified": 18,
+      "artist_mismatch": 55,
+      "ghazal_genre_unverified": 22,
       "duplicate": 1
     },
     "Talat Aziz": {
