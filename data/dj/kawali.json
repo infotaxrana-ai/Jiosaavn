@@ -6,213 +6,8 @@
   "playlist_count": 30,
   "songs": [
     {
-      "id": "1BajE9nu",
-      "title": "Main Pukaru Tujko Kis Naam Se",
-      "artist": "Sabri Brothers",
-      "actual_artists": [
-        "Sabri Brothers"
-      ],
-      "album": "Main Pukaru Tujko Kis Naam Se",
-      "year_metadata": 2025,
-      "language_metadata": "hindi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/503/b78942736983f738b1edc03f0accc0cd_48.mp4"
-    },
-    {
-      "id": "hy08V99B",
-      "title": "Aevein Panj Vele",
-      "artist": "Sher Miandad Khan",
-      "actual_artists": [
-        "Sher Miandad Khan"
-      ],
-      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
-      "year_metadata": 2009,
-      "language_metadata": "punjabi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/503/864eb1e487115eb223fc454e13024a5e_48.mp4"
-    },
-    {
-      "id": "FAa62k5h",
-      "title": "Saval Morh Moharan",
-      "artist": "Wadali Brothers",
-      "actual_artists": [
-        "Wadali Brothers",
-        "Hariharan",
-        "Anuradha Sriram"
-      ],
-      "album": "Saval Morh Moharan",
-      "year_metadata": 2024,
-      "language_metadata": "punjabi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/476/dbd8d7eca4eba9283d80beeaf427b555_48.mp4"
-    },
-    {
-      "id": "ue-I8-YH",
-      "title": "Shala Jhokan Vasdi",
-      "artist": "Sher Miandad Khan",
-      "actual_artists": [
-        "Sher Miandad Khan"
-      ],
-      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
-      "year_metadata": 2009,
-      "language_metadata": "punjabi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/503/696e4d4246bdc63c41bd06d3d09a5044_48.mp4"
-    },
-    {
-      "id": "Z9yDzPPv",
-      "title": "Dukhiya Di Sun Le Faryad",
-      "artist": "Ghulam Farid Sabri",
-      "actual_artists": [
-        "Ghulam Farid Sabri",
-        "Khawaja Pervaiz"
-      ],
-      "album": "Sasta Khoon Mehnga Pani (Original Motion Picture Soundtrack)",
-      "year_metadata": 2026,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/665/5c226ff26ead107ab134a9a9eefab07d_48.mp4"
-    },
-    {
-      "id": "BkFNbuoV",
-      "title": "Tere Ishq Nachaya",
-      "artist": "Wadali Brothers",
-      "actual_artists": [
-        "Wadali Brothers",
-        "Hariharan",
-        "Anuradha Sriram"
-      ],
-      "album": "Aa Mil Yaar",
-      "year_metadata": 2005,
-      "language_metadata": "punjabi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/261/8378d300cec8d5bebbbafc4544898ef6_48.mp4"
-    },
-    {
-      "id": "U6WqwsdQ",
-      "title": "Thooral Nindralum",
-      "artist": "Wadali Brothers",
-      "actual_artists": [
-        "Wadali Brothers",
-        "Hariharan",
-        "Anuradha Sriram"
-      ],
-      "album": "Chikku Bhukku",
-      "year_metadata": 2010,
-      "language_metadata": "tamil",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/007/9c4e048fcef7f3bb395ddaf20dd174fc_48.mp4"
-    },
-    {
-      "id": "Lm5fwuKu",
-      "title": "Allah Hoo",
-      "artist": "Fareed Ayaz",
-      "actual_artists": [
-        "Fareed Ayaz Abu Muhammad Qawwal"
-      ],
-      "album": "I Am Karachi Qawwali Night",
-      "year_metadata": 2020,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_metadata",
-      "audio_url": "https://aac.saavncdn.com/462/c61d03b9a1a77bb414bdc841a9b71347_48.mp4"
-    },
-    {
-      "id": "oMoXno1_",
-      "title": "Bulleya Ki Jana",
-      "artist": "Wadali Brothers",
-      "actual_artists": [
-        "Wadali Brothers"
-      ],
-      "album": "Call of the Sufis",
-      "year_metadata": 2009,
-      "language_metadata": "punjabi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/673/22de5d6ebf28f4c3ddc459c649a41f83_48.mp4"
-    },
-    {
-      "id": "BMOkrRK9",
-      "title": "Lajpal Hai Jahan",
-      "artist": "Sher Miandad Khan",
-      "actual_artists": [
-        "Sher Miandad Khan"
-      ],
-      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
-      "year_metadata": 2009,
-      "language_metadata": "punjabi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/503/a5c025276bc10c40c7046b53673cd785_48.mp4"
-    },
-    {
-      "id": "G9uXGxJk",
-      "title": "Ghos Pak Mera Jainu",
-      "artist": "Sher Miandad Khan",
-      "actual_artists": [
-        "Sher Miandad Khan"
-      ],
-      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
-      "year_metadata": 2009,
-      "language_metadata": "punjabi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/503/2b5b09648adfefb7ac900510ce946dcb_48.mp4"
-    },
-    {
-      "id": "HQrvhdgd",
-      "title": "Mori Bangri (Studio Recording)",
-      "artist": "Fareed Ayaz",
-      "actual_artists": [
-        "Fareed Ayaz Abu Muhammad Qawwal"
-      ],
-      "album": "Coke Studio Sessions: Season 4 (Studio Recording)",
-      "year_metadata": 2011,
-      "language_metadata": "hindi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/139/495906b8c226ff19a232fd25da4c3fe0_48.mp4"
-    },
-    {
-      "id": "R3Tpoxq6",
-      "title": "Dil Lay Kay Kabhi To Deikho",
-      "artist": "Ghulam Farid Sabri",
-      "actual_artists": [
-        "Tasleem Fazli",
-        "Ghulam Farid Sabri Qawwal",
-        "Fayyaz Hashmi",
-        "Masroor Anwar"
-      ],
-      "album": "Ilzam (Original Motion Picture Soundtrack)",
-      "year_metadata": 2026,
-      "language_metadata": "urdu",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/788/ced428a7071bf391f0ca8666a0d55cc3_48.mp4"
-    },
-    {
-      "id": "2oiy4fgL",
-      "title": "Teri Mai Bani Savali",
-      "artist": "Sher Miandad Khan",
-      "actual_artists": [
-        "Sher Miandad Khan"
-      ],
-      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
-      "year_metadata": 2009,
-      "language_metadata": "punjabi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/503/cc952fe4b3c5c0c3edf86de33ffa4a08_48.mp4"
-    },
-    {
-      "id": "gl6Bc53-",
-      "title": "Kangna (Studio Recording)",
-      "artist": "Fareed Ayaz",
-      "actual_artists": [
-        "Fareed Ayaz Abu Muhammad Qawwal"
-      ],
-      "album": "Coke Studio Sessions: Season 4 (Studio Recording)",
-      "year_metadata": 2011,
-      "language_metadata": "persian",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/139/f39a845ee34eb21912cfe1c5bbb26677_48.mp4"
-    },
-    {
-      "id": "Sh00EXwN",
-      "title": "Kudi Chips De Wang",
+      "id": "dKU-AdlJ",
+      "title": "Teri Judaai Chaalnain Hondi",
       "artist": "Sher Miandad Khan",
       "actual_artists": [
         "Sher Miandad Khan"
@@ -221,66 +16,129 @@
       "year_metadata": 2001,
       "language_metadata": "punjabi",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/969/93bf51f6046372d16763716a545bc429_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/969/a09d3d3bebeaab1954f7a5642e87fe82_48.mp4"
     },
     {
-      "id": "rJM_NcoU",
-      "title": "Chup Karke Karee Gujarenoo",
+      "id": "o6BsLjyb",
+      "title": "Khabaram Raseedak Im Shab",
+      "artist": "Fareed Ayaz",
+      "actual_artists": [
+        "Fareed Ayaz Abu Muhammad Qawwal"
+      ],
+      "album": "Rang E Sufiaan, Vol. 1",
+      "year_metadata": 2020,
+      "language_metadata": "urdu",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/433/dab49531f740a2843fd3fd51b16c3ab5_48.mp4"
+    },
+    {
+      "id": "zxGWsd2I",
+      "title": "Turia Turia Ja",
       "artist": "Wadali Brothers",
       "actual_artists": [
         "Wadali Brothers"
       ],
-      "album": "Yaad Piya Ki",
-      "year_metadata": 2007,
+      "album": "Farid",
+      "year_metadata": 2004,
       "language_metadata": "punjabi",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/915/1bbc6246720bc9771b9db924a49a96a8_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/253/cd91fac98f9334d4922a3daa97f4c21a_48.mp4"
     },
     {
-      "id": "rbxY3Hty",
-      "title": "Adam (Studio Recording)",
+      "id": "a5kBgc6D",
+      "title": "Kali Kamlee Waliya",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Meri Mundri",
+      "year_metadata": 2001,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/567/8c22a2ea9474248f3f3e013b8b6b2c5c_48.mp4"
+    },
+    {
+      "id": "iLX5dSyN",
+      "title": "Sakhi Sultan Baho",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
+      "year_metadata": 2009,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/503/45b3d0012b38031dd8f4ec3481a60d17_48.mp4"
+    },
+    {
+      "id": "-3vnlFvM",
+      "title": "Teri Main Tou",
       "artist": "Fareed Ayaz",
       "actual_artists": [
-        "Fareed Ayaz Abu Muhammad Qawwal",
-        "Pantelis Kyramargios"
+        "Fareed Ayaz Abu Muhammad Qawwal"
       ],
-      "album": "Coke Studio Season 12 (Studio Recording)",
-      "year_metadata": 2019,
-      "language_metadata": "persian",
+      "album": "Padharo Mhare Desh",
+      "year_metadata": 2020,
+      "language_metadata": "urdu",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/011/0d92b5f19b2309d36a49aadbb1e1931c_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/498/9cdccd1cfd362617c4a27d7a86bedb17_48.mp4"
     },
     {
-      "id": "Dt0L5eOa",
-      "title": "Sone Yaar",
+      "id": "kQk7Bd96",
+      "title": "Bohat Kathin Hae",
+      "artist": "Fareed Ayaz",
+      "actual_artists": [
+        "Fareed Ayaz Abu Muhammad Qawwal"
+      ],
+      "album": "Rang E Sufiaan, Vol. 2",
+      "year_metadata": 2020,
+      "language_metadata": "urdu",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/648/40d8994819f75d777bcd33c2316f3d7a_48.mp4"
+    },
+    {
+      "id": "GQDIKimo",
+      "title": "Wela Fajre Da",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Meri Mundri",
+      "year_metadata": 2001,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/567/b2153f993e4718266188310032ac764c_48.mp4"
+    },
+    {
+      "id": "5vuT4jhY",
+      "title": "Mera Aka Sona Pak Nabi",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Menu Maff Kar De",
+      "year_metadata": 2001,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/369/3e4b65753adbc738231864117e5b28d1_48.mp4"
+    },
+    {
+      "id": "BZWZeQ8D",
+      "title": "Bulleya Ki Jana Main Kaun",
       "artist": "Wadali Brothers",
       "actual_artists": [
         "Wadali Brothers",
-        "Hariharan",
-        "Anuradha Sriram"
+        "Kritika Sobti"
       ],
       "album": "Aa Mil Yaar",
       "year_metadata": 2005,
       "language_metadata": "punjabi",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/261/89d1f0157ffcd6a5c393922f53a4606e_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/261/4e063848d454f7d99260c7e90ff82903_48.mp4"
     },
     {
-      "id": "TiBP_YXZ",
-      "title": "Dhola Siyana",
-      "artist": "Sher Miandad Khan",
-      "actual_artists": [
-        "Sher Miandad Khan"
-      ],
-      "album": "Dhola Siyana",
-      "year_metadata": 2026,
-      "language_metadata": "punjabi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/106/b0b3413e8d4746134d10606cfd8a349b_48.mp4"
-    },
-    {
-      "id": "2I0OFMM1",
-      "title": "Main Sharabi Sharabi, Pt. 1",
+      "id": "e-hTTCOU",
+      "title": "Main Sharabi Sharabi, Pt. 3",
       "artist": "Aziz Mian",
       "actual_artists": [
         "Aziz Mian"
@@ -289,24 +147,169 @@
       "year_metadata": 2020,
       "language_metadata": "urdu",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/054/398caaf8c9f6514d103a97059a82ee72_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/054/44b11ca595038da1e44fd8e647723843_48.mp4"
     },
     {
-      "id": "z_lneKXO",
-      "title": "Mera Piya Ghar Aya",
+      "id": "vDRB-x_w",
+      "title": "Moosay Bol Na Bol",
       "artist": "Fareed Ayaz",
       "actual_artists": [
         "Fareed Ayaz Abu Muhammad Qawwal"
       ],
-      "album": "I Am Karachi Qawwali Night",
+      "album": "Rang E Sufiaan, Vol. 1",
       "year_metadata": 2020,
       "language_metadata": "urdu",
-      "evidence": "qawwali_metadata",
-      "audio_url": "https://aac.saavncdn.com/462/1f51e238df929cef3c415ade515450bf_48.mp4"
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/433/8207e4e71b0e2ddaee8c17260fd06ca4_48.mp4"
     },
     {
-      "id": "nZ2TzwqU",
-      "title": "Tere Kaaran Darjee Thisaa",
+      "id": "97lqkHlG",
+      "title": "Bulleya Ki Jaana Main Kaun",
+      "artist": "Wadali Brothers",
+      "actual_artists": [
+        "Wadali Brothers"
+      ],
+      "album": "Bulleya Ki Jaana Main Kaun",
+      "year_metadata": 2023,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/960/418d7bc96a4eb616fa54fb451a4df5bb_48.mp4"
+    },
+    {
+      "id": "UCIGDsyl",
+      "title": "Tu Dil-E-Muradan",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Ganj Shakar",
+      "year_metadata": 2001,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/468/2cea79827b000221a5645d95aa6a40ac_48.mp4"
+    },
+    {
+      "id": "bvnEF0il",
+      "title": "Pir Nijamuddin",
+      "artist": "Fareed Ayaz",
+      "actual_artists": [
+        "Fareed Ayaz Abu Muhammad Qawwal"
+      ],
+      "album": "Rang E Sufiaan, Vol. 1",
+      "year_metadata": 2020,
+      "language_metadata": "urdu",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/433/b67ee3e61cdf54ef78421e8d31fa7a21_48.mp4"
+    },
+    {
+      "id": "t00WQj7U",
+      "title": "Bhaala Hua Meri Maala Phooti",
+      "artist": "Fareed Ayaz",
+      "actual_artists": [
+        "Fareed Ayaz Abu Muhammad Qawwal"
+      ],
+      "album": "Rang E Sufiaan, Vol. 1",
+      "year_metadata": 2020,
+      "language_metadata": "urdu",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/433/d8886d20af2fc9e63a10890277d81094_48.mp4"
+    },
+    {
+      "id": "EhlJdzsp",
+      "title": "Malangni Sabar Di",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Ganj Shakar",
+      "year_metadata": 2001,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/468/83e07c5183cd8dcec0c52dd7626bd4bb_48.mp4"
+    },
+    {
+      "id": "QQY-h2I7",
+      "title": "Padharo Mhare Desh",
+      "artist": "Fareed Ayaz",
+      "actual_artists": [
+        "Fareed Ayaz Abu Muhammad Qawwal"
+      ],
+      "album": "Padharo Mhare Desh",
+      "year_metadata": 2020,
+      "language_metadata": "urdu",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/498/222e124afa1676bf2946b6988116ae7c_48.mp4"
+    },
+    {
+      "id": "la-I4KZW",
+      "title": "Parchanwein",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Parchanwein",
+      "year_metadata": 2025,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/157/3c47c1bf3516a2d29c6db7d3230337c2_48.mp4"
+    },
+    {
+      "id": "ydF3XuSs",
+      "title": "Asaan Ohda Mukh Vekhna",
+      "artist": "Wadali Brothers",
+      "actual_artists": [
+        "Wadali Brothers",
+        "Hariharan",
+        "Anuradha Sriram"
+      ],
+      "album": "Haee Shawa Baee Haee Shawa (Doordarshan Jalandhar Presentation-2003)",
+      "year_metadata": 2003,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/595/6e7fa9346b1ad0993b6563c6d1cda1fb_48.mp4"
+    },
+    {
+      "id": "zM6xCdOz",
+      "title": "Aao Piya Daaroon Maen",
+      "artist": "Fareed Ayaz",
+      "actual_artists": [
+        "Fareed Ayaz Abu Muhammad Qawwal"
+      ],
+      "album": "Rang E Sufiaan, Vol. 2",
+      "year_metadata": 2020,
+      "language_metadata": "urdu",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/648/722465a43950eca9db4ba85c60f41d77_48.mp4"
+    },
+    {
+      "id": "LFwyMn8j",
+      "title": "Ni Saiyon Asi Naina",
+      "artist": "Wadali Brothers",
+      "actual_artists": [
+        "Wadali Brothers"
+      ],
+      "album": "Ishq Musafir",
+      "year_metadata": 2002,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/914/e8937eeb5844b8204b1507ef53596402_48.mp4"
+    },
+    {
+      "id": "SdeESy64",
+      "title": "Khabaram Raseeda (Studio Recording)",
+      "artist": "Fareed Ayaz",
+      "actual_artists": [
+        "Fareed Ayaz Abu Muhammad Qawwal"
+      ],
+      "album": "Coke Studio Sessions: Season 5 (Studio Recording)",
+      "year_metadata": 2012,
+      "language_metadata": "persian",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/200/fb1f0ec4af31f7c838fad44820824cbd_48.mp4"
+    },
+    {
+      "id": "h9bO5c_q",
+      "title": "Yaad Piya Ki Aaye",
       "artist": "Wadali Brothers",
       "actual_artists": [
         "Wadali Brothers"
@@ -315,63 +318,65 @@
       "year_metadata": 2007,
       "language_metadata": "punjabi",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/915/a9cc5ecd38b3b0e3d9da599db99fcb2b_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/915/fc60d47ae4ac4c5bdb613e53381aa23a_48.mp4"
     },
     {
-      "id": "rCmo4FqM",
-      "title": "Allah Hoo Allah",
+      "id": "Q3jGVErs",
+      "title": "Bulle Nachne Da Yaro Ki",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
+      "year_metadata": 2009,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/503/efdf5326692f8cad56fd3da271e00a69_48.mp4"
+    },
+    {
+      "id": "_UYubCY4",
+      "title": "Jinde Jinde",
+      "artist": "Sher Miandad Khan",
+      "actual_artists": [
+        "Sher Miandad Khan"
+      ],
+      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
+      "year_metadata": 2009,
+      "language_metadata": "punjabi",
+      "evidence": "qawwali_artist_catalog",
+      "audio_url": "https://aac.saavncdn.com/503/690796baa6d60552f66a027d5c4d650d_48.mp4"
+    },
+    {
+      "id": "V13aHRdU",
+      "title": "Chaap Tikal",
       "artist": "Fareed Ayaz",
       "actual_artists": [
         "Fareed Ayaz Abu Muhammad Qawwal"
       ],
-      "album": "Rang E Sufiaan, Vol. 1",
+      "album": "I Am Karachi Qawwali Night",
       "year_metadata": 2020,
       "language_metadata": "urdu",
-      "evidence": "qawwali_known_track_title",
-      "audio_url": "https://aac.saavncdn.com/433/1f0983ae59efec9115a6581e868790e7_48.mp4"
+      "evidence": "qawwali_metadata",
+      "audio_url": "https://aac.saavncdn.com/462/7d7842f82aa9cf9c343c3c4fc1889e4b_48.mp4"
     },
     {
-      "id": "xGVa3Q_R",
-      "title": "Allah Hi Jane Kaun Bashar",
-      "artist": "Aziz Mian",
+      "id": "jW9AQ-tG",
+      "title": "Ham Peh Ilzam To Waisay Bhi Hay Aisay Bhi Sahi",
+      "artist": "Ghulam Farid Sabri",
       "actual_artists": [
-        "Aziz Mian"
+        "Ghulam Farid Sabri Qawwal",
+        "Fayyaz Hashmi",
+        "Masroor Anwar"
       ],
-      "album": "Ishq Tera Sataye To, Vol. 4",
-      "year_metadata": 2020,
+      "album": "Ilzam (Original Motion Picture Soundtrack)",
+      "year_metadata": 2026,
       "language_metadata": "urdu",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/356/3f00a8f2f1df363d3e9830a966104067_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/788/b3e082a9b4e579f3019b7d596b6757d0_48.mp4"
     },
     {
-      "id": "msT-m0PH",
-      "title": "Allah Hi Jane Kaun Part 2",
-      "artist": "Aziz Mian",
-      "actual_artists": [
-        "Aziz Mian"
-      ],
-      "album": "Aisa Niyaz E Ishq Ne",
-      "year_metadata": 2022,
-      "language_metadata": "hindi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/111/e5e7b9f039f255fbacaeaca1ba02d9a8_48.mp4"
-    },
-    {
-      "id": "nCWyCBxr",
-      "title": "Ghunghat Chak Ve Sajna",
-      "artist": "Wadali Brothers",
-      "actual_artists": [
-        "Wadali Brothers"
-      ],
-      "album": "Call of the Sufis",
-      "year_metadata": 2009,
-      "language_metadata": "punjabi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/673/8a2414df82e732a7396d3f7034b52b42_48.mp4"
-    },
-    {
-      "id": "8h-gdLyG",
-      "title": "Muhammad Ke Ghulamo",
+      "id": "1O4xL6JS",
+      "title": "Baba Di Tasvir",
       "artist": "Sher Miandad Khan",
       "actual_artists": [
         "Sher Miandad Khan"
@@ -380,11 +385,11 @@
       "year_metadata": 2009,
       "language_metadata": "punjabi",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/503/bb959cb2d9772b06046b6ca0f7c90365_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/503/21694e082fe291ca499a54c365b7ba5b_48.mp4"
     },
     {
-      "id": "WTZlHa-R",
-      "title": "Ashiqan Di Maseet",
+      "id": "3bZxmPDj",
+      "title": "Chovi Ghante Khuli Hai",
       "artist": "Sher Miandad Khan",
       "actual_artists": [
         "Sher Miandad Khan"
@@ -393,20 +398,7 @@
       "year_metadata": 2009,
       "language_metadata": "punjabi",
       "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/503/2bc40a06409c199e34cd535bb269ba82_48.mp4"
-    },
-    {
-      "id": "JehoTAvn",
-      "title": "Jinne Ghaus Di Yaar",
-      "artist": "Sher Miandad Khan",
-      "actual_artists": [
-        "Sher Miandad Khan"
-      ],
-      "album": "Sher Miandad Khan (Aashiqaan Di Maseet)",
-      "year_metadata": 2009,
-      "language_metadata": "punjabi",
-      "evidence": "qawwali_artist_catalog",
-      "audio_url": "https://aac.saavncdn.com/503/828177c6daf453896642641f42b5db31_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/503/d66ad22f3e77c6cdb777f5488c06580b_48.mp4"
     }
   ],
   "audit": {
@@ -424,13 +416,12 @@
         {
           "title": "Mere Aansuon Ki Sada Sun Le Heart Touching Sufi Qawwali",
           "artists": [
-            "Fan Of Nusrat Fateh Ali Khan",
-            "Kanha Kamboj"
+            "Fan Of Nusrat Fateh Ali Khan"
           ],
           "query": "Nusrat Fateh Ali Khan qawwali"
         },
         {
-          "title": "Rab Ohnu Labh Da heart touching sufi qawwali",
+          "title": "Dil Se Pukara Ya Nabi Heart Touching Sufi Qawwali",
           "artists": [
             "Fan Of Nusrat Fateh Ali Khan"
           ],
@@ -440,23 +431,24 @@
       "qawwali_unverified_examples": []
     },
     "Aziz Mian": {
-      "total": 64,
-      "artist_mismatch": 53,
+      "total": 102,
+      "artist_mismatch": 91,
       "accepted": 11,
       "artist_mismatch_examples": [
         {
-          "title": "Jab Jab Miyan Bibi Mein",
+          "title": "Remix Qawwali",
           "artists": [
-            "Laxmikant - Pyarelal",
-            "Anuradha Paudwal",
-            "Mohammad Aziz"
+            "Zubeen Garg",
+            "Nakash Aziz",
+            "Neha Kakkar"
           ],
           "query": "Aziz Mian qawwali"
         },
         {
-          "title": "Allamian Allamian",
+          "title": "Remix Qawwali",
           "artists": [
-            "Mohammad Aziz"
+            "Nakash Aziz",
+            "Neha Kakkar"
           ],
           "query": "Aziz Mian qawwali"
         },
@@ -465,7 +457,7 @@
           "artists": [
             "Aziz Ahmed Warsi"
           ],
-          "query": "Aziz Mian sufi qawwali"
+          "query": "Aziz Mian qawwali"
         }
       ],
       "qawwali_unverified_examples": []
@@ -489,9 +481,7 @@
         },
         {
           "title": "Ye Sab Tumhara Karam",
-          "artists": [
-            "Rohit Sabri Official"
-          ],
+          "artists": [],
           "query": "Sabri Brothers qawwali"
         }
       ],
@@ -514,7 +504,8 @@
           "title": "Aa Vas Mandadre Kol",
           "artists": [
             "Surinder Kaur",
-            "Ram Saran Das"
+            "Ram Saran Das",
+            "Abdullah Ctw"
           ],
           "query": "Ghulam Farid Sabri"
         }
@@ -560,13 +551,12 @@
         {
           "title": "Mere Aansuon Ki Sada Sun Le Heart Touching Sufi Qawwali",
           "artists": [
-            "Fan Of Nusrat Fateh Ali Khan",
-            "Kanha Kamboj"
+            "Fan Of Nusrat Fateh Ali Khan"
           ],
           "query": "Rahat Fateh Ali Khan qawwali"
         },
         {
-          "title": "Rab Ohnu Labh Da heart touching sufi qawwali",
+          "title": "Dil Se Pukara Ya Nabi Heart Touching Sufi Qawwali",
           "artists": [
             "Fan Of Nusrat Fateh Ali Khan"
           ],
@@ -590,13 +580,20 @@
           "title": "Tori Surat Pyari Pyare Khwaja Ji Garib Nawaz Qawwali",
           "artists": [
             "Rais Anis Sabri",
-            "Deewana Enterprises"
+            "Deewana Enterprises",
+            "Nakash Aziz",
+            "Neha Kakkar"
           ],
           "query": "Amjad Sabri qawwali"
         },
         {
-          "title": "Bhar Do Jhooli Meri",
-          "artists": [],
+          "title": "Ishq Ka Jadoo - Qawwali Vol 2",
+          "artists": [
+            "Shabbir Kumar",
+            "Sapna Awasthi",
+            "Iqbal Sabri",
+            "Afzal Sabri"
+          ],
           "query": "Amjad Sabri qawwali"
         }
       ],
@@ -648,9 +645,7 @@
         {
           "title": "Tu Maane",
           "artists": [
-            "Mayank Saxena",
-            "Hariharan",
-            "Anuradha Sriram"
+            "Mayank Saxena"
           ],
           "query": "Wadali Brothers"
         }
