@@ -6,28 +6,167 @@
   "playlist_count": 30,
   "songs": [
     {
-      "id": "r_Bx8bxm",
-      "title": "Dilbar Dilbar (Remix)",
-      "artist": "Alka Yagnik",
+      "id": "rWCNHO_5",
+      "title": "Pardeshiya",
+      "artist": "Udit Narayan",
       "actual_artists": [
-        "Alka Yagnik",
-        "Nakash Aziz",
-        "Neha Kakkar",
-        "Super Cassettes Industries Private Limited",
+        "Anuradha Paudwal",
+        "Udit Narayan",
+        "Rajesh Roshan",
         "Sameer",
-        "Devin Star Tailes",
-        "Srabanti",
-        "Sayantika"
+        "Mahima Chaudhry",
+        "Sanjay Dutt",
+        "Chandra Chur Singh"
       ],
-      "album": "Dilbar Remix",
-      "year_metadata": 1999,
+      "album": "Daag - The Fire",
+      "year_metadata": 1998,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/738/9f2d4a5d72bda591ac10c5818feb88f9_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/332/c04f5073ddd921ec80c486822350f19e_48.mp4"
     },
     {
-      "id": "2dbn21n0",
-      "title": "Dholna",
+      "id": "1OvYv975",
+      "title": "Kitne Dino Ke Baad Hai Aayee",
+      "artist": "Anuradha Paudwal",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Mohammed Aziz",
+        "Anand-Milind",
+        "Sameer",
+        "Avinash Wadhawan",
+        "Shaheen",
+        "Anupam Kher",
+        "Aruna Irani",
+        "Alok Nath"
+      ],
+      "album": "Aayee Milan Ki Raat",
+      "year_metadata": 1990,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/364/ac148873b2af240aeb229b2bc1548a66_48.mp4"
+    },
+    {
+      "id": "DWHDv0iI",
+      "title": "Tu Neendon Ki Rani Aur Main Pyar Ka Sapna (From \"Honeymoon\")",
+      "artist": "Anuradha Paudwal",
+      "actual_artists": [
+        "Verma Malik",
+        "Anand-Milind",
+        "Anuradha Paudwal",
+        "Udit Narayan",
+        "Arijit Singh",
+        "Jeet Gannguli",
+        "Prasen",
+        "Mithun Chakraborty",
+        "Dev",
+        "Koel Mallick",
+        "Sayantika Banerjee"
+      ],
+      "album": "Bollywood Classic Hits",
+      "year_metadata": 2026,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/066/840f386bb6ae79ddcc734c6ed2b88aff_48.mp4"
+    },
+    {
+      "id": "htu5BRZ4",
+      "title": "Dhire Dhire Aap Mere",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Udit Narayan",
+        "Sadhana Sargam",
+        "Anu Malik",
+        "Majrooh Sultanpuri",
+        "Anwar Sagar",
+        "Aamir Khan",
+        "Mamta Kulkarni"
+      ],
+      "album": "Baazi",
+      "year_metadata": 1995,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/170/0862319d0cc5ffc9a39948ac583e9eff_48.mp4"
+    },
+    {
+      "id": "bHBWSxFt",
+      "title": "Yeh Dil Ye Pagal Dil",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Alka Yagnik",
+        "Anand-Milind",
+        "Sameer",
+        "Dharmendra",
+        "Aditya Pancholi",
+        "Somy Ali"
+      ],
+      "album": "Mafia",
+      "year_metadata": 1996,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/216/37b0036548213776fd45c01f8651d8c0_48.mp4"
+    },
+    {
+      "id": "rtdvmBBB",
+      "title": "Kuch Kuch Hota Hai",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Jatin-Lalit",
+        "Udit Narayan",
+        "Alka Yagnik",
+        "Jatin Pandit",
+        "Lalit Pandit",
+        "Rani Mukerji",
+        "Shah Rukh Khan",
+        "Kajol",
+        "Salman Khan"
+      ],
+      "album": "Kuch Kuch Hota Hai",
+      "year_metadata": 1998,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/907/ce17826775d66752dba879fc2e3d4eb3_48.mp4"
+    },
+    {
+      "id": "4ht8pg-2",
+      "title": "Waada Raha Sanam",
+      "artist": "Alka Yagnik",
+      "actual_artists": [
+        "Abhijeet",
+        "Alka Yagnik",
+        "Jatin-Lalit",
+        "Anwar Sagar",
+        "Akshay Kumar",
+        "Ayesha Jhulka"
+      ],
+      "album": "Khiladi (Original Motion Picture Soundtrack)",
+      "year_metadata": 1994,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/142/7162980d93d61c2c94f8d39d76275219_48.mp4"
+    },
+    {
+      "id": "hbs9mUxW",
+      "title": "Jeeye To Jeeye Kaise (From \"Saajan\")",
+      "artist": "Anuradha Paudwal",
+      "actual_artists": [
+        "Kumar Sanu",
+        "S.P. Balasubramaniam",
+        "Anuradha Paudwal",
+        "Nadeem-Shravan",
+        "Sameer",
+        "Aamir Khan",
+        "Pooja Bhatt"
+      ],
+      "album": "Bollywood Music - Kumar Sanu At His Best, Vol. 1",
+      "year_metadata": 2016,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/586/2ba5d4def434a5332b627418d8340635_48.mp4"
+    },
+    {
+      "id": "vFKmHXAx",
+      "title": "Koi Ladki Hai",
       "artist": "Udit Narayan",
       "actual_artists": [
         "Uttam Singh",
@@ -46,262 +185,176 @@
       "year_metadata": 1997,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/410/80c77c1896de117fc2b013e09f7bf762_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/410/1f9dea34f4c23b4baf67193554688230_48.mp4"
     },
     {
-      "id": "Yr09eeGX",
-      "title": "Ruk Ja O Dil Deewane",
+      "id": "MW5_ufK1",
+      "title": "Dil Kya Kare",
       "artist": "Udit Narayan",
       "actual_artists": [
+        "Alka Yagnik",
         "Udit Narayan",
         "Jatin-Lalit",
         "Anand Bakshi",
-        "Shah Rukh Khan",
-        "Kajol",
-        "Anupam Kher",
-        "Amrish Puri",
-        "Farida Jalal",
-        "Satish Shah",
-        "Achala Sachdev",
-        "Mandira Bedi",
-        "Karan Johar"
+        "Ajay Devgn",
+        "Mahima Chaudhry",
+        "Chandrachur Singh",
+        "Kajol"
       ],
-      "album": "Dilwale Dulhania Le Jayenge",
-      "year_metadata": 1995,
+      "album": "Dil Kya Kare",
+      "year_metadata": 1999,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/588/8c227d426d0857e1c885bb78708a3bbc_sar_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/120/91e05aa9cfd4027f240c788597e84afe_48.mp4"
     },
     {
-      "id": "n0aqWuU7",
-      "title": "Main Duniya Bhula Doonga",
-      "artist": "Anuradha Paudwal",
+      "id": "s9CXLoLM",
+      "title": "Chanda Sitare",
+      "artist": "Udit Narayan",
       "actual_artists": [
-        "Anuradha Paudwal",
-        "Kumar Sanu",
-        "Super Cassettes Industries Private Limited",
+        "Udit Narayan",
+        "Alka Yagnik",
+        "Nadeem-Shravan",
         "Sameer",
+        "Govinda",
+        "Mamta Kulkarni",
         "Rahul Roy",
-        "Anu Aggarwal"
+        "Kader Khan"
       ],
-      "album": "Aashiqui",
-      "year_metadata": 1989,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/088/57c96acad2cbd60674b854f8e68734d2_48.mp4"
-    },
-    {
-      "id": "R4LvYwv3",
-      "title": "Gawah Hai Chand Tare",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Alka Yagnik",
-        "Nadeem-Shravan",
-        "Sameer",
-        "Meenakshi Seshadri",
-        "Rishi Kapoor",
-        "Sunny Deol",
-        "Amrish Puri",
-        "Kulbhushan Kharbanda"
-      ],
-      "album": "Damini",
-      "year_metadata": 1993,
+      "album": "Naseeb",
+      "year_metadata": 1998,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/473/77ba12fbe39a456df1a6db2d21c6484c_sar_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/364/45b2635bdc2bf89dcd83657b29bf3734_48.mp4"
     },
     {
-      "id": "0KGGcBxD",
-      "title": "Mhare Hiwra Main Nache Mor",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Hariharan",
-        "Alka Yagnik",
-        "Kavita Krishnamurthy",
-        "Anuradha Paudwal",
-        "Kumar Sanu",
-        "Udit Narayan",
-        "Raam-Laxman",
-        "Ravindra Rawal",
-        "R. Kiran",
-        "Dev Kohli",
-        "Mitalee Shashank",
-        "Karisma Kapoor",
-        "Mohnish Behl",
-        "Sonali Bendre",
-        "Tabu",
-        "Salman Khan",
-        "Saif Ali Khan"
-      ],
-      "album": "Hum Saath Saath Hain",
-      "year_metadata": 1999,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/004/c76915340ad7707680cb08f490b00e72_48.mp4"
-    },
-    {
-      "id": "GG1bQTko",
-      "title": "Ek Tere Hi Chehre Pe Pyar Aaya",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Kumar Sanu",
-        "Nadeem-Shravan",
-        "Shreya Ghoshal",
-        "Sameer Sameer",
-        "Ayub Khan",
-        "Roshni Jaffrey"
-      ],
-      "album": "Pyar Pyar - Pehli Mohabbat (Original Motion Picture Soundtrack)",
-      "year_metadata": 1993,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/586/b4fb84475a55fd5390051d6f2b51a84f_48.mp4"
-    },
-    {
-      "id": "1pxpgV6l",
-      "title": "Dil Ne Yeh Kaha Hain Dil Se (From \"Dhadkan\")",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Udit Narayan",
-        "Alka Yagnik",
-        "Kumar Sanu",
-        "Nadeem",
-        "Shravan",
-        "Sameer"
-      ],
-      "album": "Sunil Shetty - 12 Superhit Songs",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/417/344297c2d580dd6bbbaee6b68ec50a0d_48.mp4"
-    },
-    {
-      "id": "E0KNrZVG",
-      "title": "Sajan Sajan Teri Dulhan",
-      "artist": "Alka Yagnik",
-      "actual_artists": [
-        "Anu Malik",
-        "Alka Yagnik",
-        "Anand Bakshi",
-        "Madhuri Dixit",
-        "Akshay Kumar",
-        "Saif Ali Khan"
-      ],
-      "album": "Aarzoo",
-      "year_metadata": 1999,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/048/86f212223b8e227903c0f42459d41dda_sar_48.mp4"
-    },
-    {
-      "id": "vvh4Mr70",
-      "title": "Chote Chote Bhaiyon Ke Bade Bhaiya",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Kavita Krishnamurthy",
-        "Udit Narayan",
-        "Raam-Laxman",
-        "Mitalee Shashank",
-        "Dev Kohli",
-        "R. Kiran",
-        "Ravindra Rawal",
-        "Karisma Kapoor",
-        "Sonali Bendre",
-        "Salman Khan",
-        "Tabu",
-        "Saif Ali Khan",
-        "Mohnish Behl"
-      ],
-      "album": "Hum Saath Saath Hain",
-      "year_metadata": 1999,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/004/f3db33a0c03b79d02e5cbdb8afcd0d61_48.mp4"
-    },
-    {
-      "id": "1Uu08jB-",
-      "title": "Agar Aasman Tak Mere Haat Jaate",
+      "id": "41n00dcY",
+      "title": "Pyar Kiya To Nibhana (From \"Major Saab\")",
       "artist": "Anuradha Paudwal",
       "actual_artists": [
-        "Sameer Sen",
-        "Dilip Sen",
-        "Sonu Nigam",
+        "Anand Raaj Anand",
         "Anuradha Paudwal",
-        "Rani Malik",
-        "Mithun Chakraborty",
-        "Ayesha Jhulka"
-      ],
-      "album": "Meherbaan",
-      "year_metadata": 1993,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/365/3852f63a68a251c2a92f1160a7cb0148_48.mp4"
-    },
-    {
-      "id": "ZsYMcALF",
-      "title": "Maiya Yashoda",
-      "artist": "Anuradha Paudwal",
-      "actual_artists": [
-        "Kavita Krishnamurthy",
-        "Anuradha Paudwal",
-        "Alka Yagnik",
-        "Raam-Laxman",
-        "R. Kiran",
-        "Mitalee Shashank",
-        "Dev Kohli",
-        "Ravindra Rawal",
-        "Tabu",
-        "Karisma Kapoor",
+        "Udit Narayan",
+        "Ajay Devgn",
         "Sonali Bendre"
-      ],
-      "album": "Hum Saath Saath Hain",
-      "year_metadata": 1999,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/004/d93242e6ee8f43bd1f821d461cb917c6_48.mp4"
-    },
-    {
-      "id": "vpFB1LS5",
-      "title": "Dheere Dheere Se Meri Zindagi Mein Aana (From \"Aashiqui\")",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Rani Malik",
-        "Super Cassettes Industries Private Limited",
-        "Anuradha Paudwal",
-        "Kumar Sanu",
-        "Anu Aggarwal"
       ],
       "album": "Bollywood Classic Hits",
       "year_metadata": 2026,
       "language_metadata": "hindi",
       "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/066/ff705941bde60d164161e7f1c206ddcc_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/066/37f985fc6888bcc2b0327eb0f9a726bb_48.mp4"
     },
     {
-      "id": "v4ViINLl",
-      "title": "Mere Mehboob Mere Sanam",
-      "artist": "Udit Narayan",
+      "id": "FOn06quY",
+      "title": "Ladki Badi Anjani Hai",
+      "artist": "Kumar Sanu",
       "actual_artists": [
-        "Anu Malik",
-        "Udit Narayan",
+        "Jatin-Lalit",
+        "Kumar Sanu",
         "Alka Yagnik",
-        "Javed Akhtar",
-        "Juhi Chawla",
+        "Jatin Pandit",
+        "Lalit Pandit",
+        "Sameer Anjaan",
         "Shah Rukh Khan",
-        "Sonali Bendre"
+        "Kajol",
+        "Rani Mukerji",
+        "Salman Khan"
       ],
-      "album": "Duplicate",
+      "album": "Kuch Kuch Hota Hai",
       "year_metadata": 1998,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/911/d2f905709d23e9c2782c1617db1d38d1_sar_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/907/aa60fd44fa10bd8f7529877445fcaf13_48.mp4"
     },
     {
-      "id": "JD_f27bq",
-      "title": "Tu Meri Zindagi Hai",
+      "id": "Q-0kn5ZO",
+      "title": "Dil Hai Ke Manta Nahin",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Kumar Sanu",
+        "Super Cassettes Industries Private Limited",
+        "Faaiz Anwar",
+        "Aamir Khan",
+        "Pooja Bhatt"
+      ],
+      "album": "Dil Hai Ke Manta Nahin",
+      "year_metadata": 1991,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/880/46d60a2a6d51fe2f331633fcb7ea23bf_48.mp4"
+    },
+    {
+      "id": "btUhoZjO",
+      "title": "Kya Tumhe Pata Hai (Male Version)",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Udit Narayan",
+        "Laxmikant - Pyarelal",
+        "Rani Mallik",
+        "Vivek Mushran",
+        "Pratibha Sinha"
+      ],
+      "album": "Dil Hai Betaab (Original Motion Picture Soundtrack)",
+      "year_metadata": 1992,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/417/c52bbe0b454ab56973b1b05bb1f61cb3_48.mp4"
+    },
+    {
+      "id": "PNycrzWI",
+      "title": "Koi Jaye To Le Aaye",
+      "artist": "Alka Yagnik",
+      "actual_artists": [
+        "Alka Yagnik",
+        "Shankar Mahadevan",
+        "Anu Malik",
+        "Rahat Indoree"
+      ],
+      "album": "Ghatak",
+      "year_metadata": 1996,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/768/fa78bc298c3ebfe54a4b8df5778ccc8f_48.mp4"
+    },
+    {
+      "id": "wC-Mb8Dq",
+      "title": "Mera Chand Mujhe Aaya Hai Nazar",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Jatin-Lalit",
+        "Kumar Sanu",
+        "Indeevar",
+        "Saif Ali Khan",
+        "Twinkle Khanna"
+      ],
+      "album": "Yeh Hai Mumbai Meri Jaan",
+      "year_metadata": 1996,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/892/57aaa7973f34aca28be2ab36fa1e08fb_sar_48.mp4"
+    },
+    {
+      "id": "Q9Ck9IoU",
+      "title": "Yeh Dharti Chand Sitare",
+      "artist": "Anuradha Paudwal",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Udit Narayan",
+        "Anand-Milind",
+        "Sameer",
+        "Salman Khan",
+        "Ayesha Jhulka"
+      ],
+      "album": "Kurbaan",
+      "year_metadata": 1990,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/248/20ee569c0fc6a9c4dd32e5ce6046112d_48.mp4"
+    },
+    {
+      "id": "XcmjsB01",
+      "title": "Main Duniya Bhula Doonga",
       "artist": "Kumar Sanu",
       "actual_artists": [
         "Anuradha Paudwal",
@@ -314,304 +367,214 @@
       "year_metadata": 1993,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/341/bdcd1e6971fb1628fe425b659ab18261_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/341/2df1ee66d8e23a2333f88b63e3934d78_48.mp4"
     },
     {
-      "id": "Nmy6GT8s",
-      "title": "Paas Woh Aane Lage",
-      "artist": "Kumar Sanu",
+      "id": "B9F12-eX",
+      "title": "Teri Payal Baji Jahan",
+      "artist": "Anuradha Paudwal",
       "actual_artists": [
-        "Kumar Sanu",
-        "Alka Yagnik",
-        "Anu Malik",
-        "Hasrat Jaipuri",
-        "Saif Ali Khan",
-        "Raageshwari"
-      ],
-      "album": "Main Khiladi Tu Anari (Original Motion Picture Soundtrack)",
-      "year_metadata": 1994,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/474/76092b730d71b6b8ded5e5debdbcae99_48.mp4"
-    },
-    {
-      "id": "mnyjAhAa",
-      "title": "Mujhe Neend Na Aaye",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Anand-Milind",
-        "Udit Narayan",
+        "Mohammed Aziz",
         "Anuradha Paudwal",
-        "Sameer",
-        "Aamir Khan",
-        "Madhuri Dixit"
+        "Laxmikant - Pyarelal",
+        "Santosh Anand",
+        "Rishi Kapoor",
+        "Meenakshi Seshadri"
       ],
-      "album": "Dil",
-      "year_metadata": 1990,
+      "album": "Bade Ghar Ki Beti",
+      "year_metadata": 1998,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/531/bd5ceccae9988389d34b3d667e468c26_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/822/099c25f9cc7cc49ab7d6713f1a42b4af_48.mp4"
     },
     {
-      "id": "iprLqckr",
-      "title": "Main Khiladi Tu Anari",
+      "id": "4FRPj8pV",
+      "title": "Pehle Kabhi Na Mera Haal",
       "artist": "Udit Narayan",
       "actual_artists": [
-        "Abhijeet",
         "Udit Narayan",
-        "Anu Malik",
-        "Maya Govind",
-        "Akshay Kumar",
-        "Saif Ali Khan",
-        "Kader Khan",
-        "Johnny Lever"
+        "Alka Yagnik",
+        "Aadesh Shrivastava",
+        "Sameer",
+        "Salman Khan",
+        "Mahima Chaudhry"
       ],
-      "album": "Main Khiladi Tu Anari (Original Motion Picture Soundtrack)",
-      "year_metadata": 1994,
+      "album": "Baghban",
+      "year_metadata": 2003,
       "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/474/b0cb9893d314099563c5721ab329e6c2_48.mp4"
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/626/d865ce7ec3a76d2b5f6d1376375ff7ba_48.mp4"
     },
     {
-      "id": "CGfOlner",
-      "title": "Ae Kash Ke Hum",
-      "artist": "Kumar Sanu",
+      "id": "FolIuAFM",
+      "title": "Saajanji Ghar Aaye",
+      "artist": "Alka Yagnik",
       "actual_artists": [
         "Jatin-Lalit",
         "Kumar Sanu",
+        "Alka Yagnik",
+        "Kavita Krishnamurthy",
         "Jatin Pandit",
         "Lalit Pandit",
-        "Majrooh Sultanpuri",
-        "Suchitra Krishnamoorthi",
+        "Sameer Anjaan",
         "Shah Rukh Khan",
-        "Suchitra Krishnamurthy",
-        "Deepak Tijori"
+        "Kajol",
+        "Rani Mukerji",
+        "Salman Khan"
       ],
-      "album": "Kabhi Haan Kabhi Naa",
-      "year_metadata": 1999,
+      "album": "Kuch Kuch Hota Hai",
+      "year_metadata": 1998,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/051/991edfb17cffed7028aa6940beeb7658_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/907/4b61410fc5b87c9e93d0ecc2eddba554_48.mp4"
     },
     {
-      "id": "Xqu7rXWV",
-      "title": "Dekha Hai Pehli Baar",
+      "id": "cKPYXoDl",
+      "title": "Aisi Deewangi",
       "artist": "Alka Yagnik",
       "actual_artists": [
         "Alka Yagnik",
-        "S. P. Balasubrahmanyam",
+        "Vinod Rathod",
         "Nadeem-Shravan",
         "Sameer",
-        "Madhuri Dixit",
-        "Salman Khan",
-        "Lawrence D'Souza"
+        "Divya Bharti",
+        "Shah Rukh Khan"
       ],
-      "album": "Saajan",
-      "year_metadata": 1991,
+      "album": "Deewana",
+      "year_metadata": 1992,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/461/9473c2f5a21cef15e5501a7621e6d97b_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/793/1950c7ddeb7eaaf0991893b9aaed7543_48.mp4"
     },
     {
-      "id": "ygBVY41L",
-      "title": "O Priya Priya",
-      "artist": "Anuradha Paudwal",
-      "actual_artists": [
-        "Suresh Wadkar",
-        "Anuradha Paudwal",
-        "Anand-Milind",
-        "Sameer",
-        "Aamir Khan",
-        "Madhuri Dixit"
-      ],
-      "album": "Dil",
-      "year_metadata": 1990,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/531/051a44b8d3c9ebc92573cb883ece844d_48.mp4"
-    },
-    {
-      "id": "l_0JGVQU",
-      "title": "Chehra Kya Dekhte Ho",
+      "id": "hHBO1a_c",
+      "title": "Ab Hain Neend Kise Ab Hain Chain Kahan",
       "artist": "Kumar Sanu",
       "actual_artists": [
-        "Asha Bhosle",
         "Kumar Sanu",
+        "Alka Yagnik",
         "Nadeem-Shravan",
-        "Madan Pal",
-        "Ayub Khan",
-        "Roshni Jaffrey"
+        "Sameer",
+        "Shah Rukh Khan",
+        "Raveena Tandon"
       ],
-      "album": "Salaami (Original Motion Picture Soundtrack)",
-      "year_metadata": 1993,
+      "album": "Zamaana Deewana (Original Motion Picture Soundtrack)",
+      "year_metadata": 1995,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/151/c5e06ed93d06c85b5ac91efd2c285570_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/668/41d1ddca218c84fdc4dfbbebf4c89887_48.mp4"
     },
     {
-      "id": "aq84a-Ge",
-      "title": "Main Yahaan Hoon",
+      "id": "4LPjmU5w",
+      "title": "Main Yahaan Hoon (From \"Veer - Zaara\")",
       "artist": "Udit Narayan",
       "actual_artists": [
         "Madan Mohan",
         "Udit Narayan",
-        "Javed Akhtar",
-        "Shah Rukh Khan",
-        "Rani Mukerji",
-        "Preity Zinta"
+        "Javed Akhtar"
       ],
-      "album": "Veer-Zaara",
-      "year_metadata": 2004,
+      "album": "Pyaar, Forever and Ever",
+      "year_metadata": 2026,
       "language_metadata": "hindi",
       "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/313/ffb5687a390400a116c54c61d30310e0_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/347/881eac35ce094dc1c4840e57f700a7bb_48.mp4"
     },
     {
-      "id": "-Zm3YohH",
-      "title": "Main Koi Aisa Geet Gaoon",
+      "id": "v7Xa1Kao",
+      "title": "Ae Mere Humsafar",
       "artist": "Alka Yagnik",
       "actual_artists": [
-        "Abhijeet",
+        "Vinod Rathod",
         "Alka Yagnik",
-        "Jatin-Lalit",
-        "Javed Akhtar",
-        "Shah Rukh Khan",
-        "Juhi Chawla"
-      ],
-      "album": "Yes Boss (Original Motion Picture Soundtrack)",
-      "year_metadata": 1999,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/569/54c542b97ddda03901fbf2f4ec2bbfbb_48.mp4"
-    },
-    {
-      "id": "PNHIkJPr",
-      "title": "Dil To Pagal Hai",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Uttam Singh",
-        "Lata Mangeshkar",
-        "Udit Narayan",
-        "Anand Bakshi",
-        "Shah Rukh Khan",
-        "Madhuri Dixit",
-        "Akshay Kumar",
-        "Karisma Kapoor",
-        "Deven Verma",
-        "Farida Jalal",
-        "Aruna Irani"
-      ],
-      "album": "Dil To Pagal Hai",
-      "year_metadata": 1997,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/410/b5be2bac8157611cc97d399cf27a5783_48.mp4"
-    },
-    {
-      "id": "g9jTdJay",
-      "title": "Shikwa Nahin Kisi Se",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Nadeem-Shravan",
-        "Sameer",
-        "Govinda",
-        "Mamta Kulkarni",
-        "Rahul Roy",
-        "Kader Khan"
-      ],
-      "album": "Naseeb",
-      "year_metadata": 1998,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/364/f4a24c82940c724b0e511abb0bd85afb_48.mp4"
-    },
-    {
-      "id": "bQbXpPby",
-      "title": "Ye Kaali Kaali Aankhen",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
         "Anu Malik",
-        "Dev Kohli",
+        "Gauhar Kanpuri",
         "Shah Rukh Khan",
-        "Kajol"
+        "Shilpa Shetty"
       ],
       "album": "Baazigar",
       "year_metadata": 1993,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/409/06e0144d4bd89678129361c4dceb69bf_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/409/62dfb5f2e424f885a4b069d4db1e4ccc_48.mp4"
     },
     {
-      "id": "B9P4_XwD",
-      "title": "Jab Jab Pyar Pe Pehra Hua Hai",
-      "artist": "Anuradha Paudwal",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Kumar Sanu",
-        "Super Cassettes Industries Private Limited",
-        "Sameer",
-        "Sanjay Dutt",
-        "Pooja Bhatt",
-        "Deepak Tijori",
-        "Soni Razdan",
-        "Pankaj Dheer",
-        "Neelima Azeem",
-        "Avtar Gill",
-        "Mushtaq Khan",
-        "Sadashiv Amrapurkar"
-      ],
-      "album": "Sadak",
-      "year_metadata": 1991,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/020/8feaedf78f967de7df83abf1a9fa7c11_48.mp4"
-    },
-    {
-      "id": "kDv0UUXj",
-      "title": "Bin Tere Sanam",
+      "id": "OvMYe0ik",
+      "title": "O Dil Tod Ke Hansti Ho Mera",
       "artist": "Udit Narayan",
       "actual_artists": [
         "Udit Narayan",
-        "Kavita Krishnamurthy",
-        "Jatin-Lalit",
-        "Majrooh Sultanpuri",
-        "Aasif Sheikh",
-        "Ruchika Pandey"
+        "Nikhil-Vinay",
+        "Yogesh",
+        "Shilpa Shirodkar",
+        "Krishan Kumar Dua"
       ],
-      "album": "Yaara Dildara (Original Mostion Picture Soundtrack)",
-      "year_metadata": 1993,
+      "album": "Bewafa Sanam",
+      "year_metadata": 1995,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/453/1466479377291276408d4b8ea2e67db9_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/019/b66c5e42eb15ec93d3854afdd9addfb6_48.mp4"
     },
     {
-      "id": "dacKDGFE",
-      "title": "Jeeye To Jeeye Kaise (Duet Version)",
-      "artist": "Kumar Sanu",
+      "id": "zNmtLzr8",
+      "title": "Dil Hai Ke Manta Nahin",
+      "artist": "Anuradha Paudwal",
       "actual_artists": [
-        "Kumar Sanu",
-        "S. P. Balasubrahmanyam",
         "Anuradha Paudwal",
-        "Nadeem-Shravan",
-        "Sameer",
-        "Madhuri Dixit",
-        "Sanjay Dutt",
-        "Salman Khan"
+        "Super Cassettes Industries Private Limited",
+        "Faaiz Anwar",
+        "Aamir Khan",
+        "Pooja Bhatt"
       ],
-      "album": "Saajan",
+      "album": "Dil Hai Ke Manta Nahin",
       "year_metadata": 1991,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/461/dd7406b496d1cd79d4271cfd7ecfc3c7_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/880/7f3f34b076c3181bde8cdf0002ab1976_48.mp4"
+    },
+    {
+      "id": "msL8QpPl",
+      "title": "Ho Nahi Sakta",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Udit Narayan",
+        "Anu Malik",
+        "Javed Akhtar",
+        "Ajay Devgn",
+        "Sonali Bendre",
+        "Madhoo",
+        "Amrish Puri",
+        "Shakti Kapoor",
+        "Archana Puran Singh"
+      ],
+      "album": "Diljale",
+      "year_metadata": 1996,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/729/89ef17baa615a4d4b9b5c31455cd982d_48.mp4"
+    },
+    {
+      "id": "zaXBsUL-",
+      "title": "Panchhi Soor Main Gaate Hain",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Udit Narayan",
+        "Super Cassettes Industries Private Limited",
+        "Sameer",
+        "Sanjay Kapoor",
+        "Johnny Lever"
+      ],
+      "album": "Sirf Tum",
+      "year_metadata": 1999,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/318/be6b0ff94f5934b814aa5fd631a28882_48.mp4"
     }
   ],
   "audit": {
     "Kumar Sanu": {
       "total": 80,
-      "accepted": 72,
-      "duplicate": 8
+      "accepted": 73,
+      "duplicate": 7
     },
     "Udit Narayan": {
       "total": 80,
@@ -621,13 +584,13 @@
     },
     "Alka Yagnik": {
       "total": 80,
-      "duplicate": 64,
-      "accepted": 16
+      "duplicate": 63,
+      "accepted": 17
     },
     "Anuradha Paudwal": {
       "total": 80,
-      "duplicate": 38,
-      "accepted": 40,
+      "duplicate": 39,
+      "accepted": 39,
       "not_hindi": 2
     },
     "Abhijeet Bhattacharya": {
