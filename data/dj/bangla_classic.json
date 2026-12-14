@@ -6,61 +6,92 @@
   "playlist_count": 30,
   "songs": [
     {
-      "id": "1GRT-rM_",
-      "title": "Brahmo Sanatan Tumi Hey",
+      "id": "Q98B045Q",
+      "title": "Dhorechi Dhorechi",
+      "artist": "Andrew Kishore",
+      "actual_artists": [
+        "Ahmed Imtiaz Bulbul",
+        "Andrew Kishore",
+        "Shakila Zafar",
+        "Mohammad Rafiquzzaman",
+        "Tapas Paul",
+        "Nayana Das"
+      ],
+      "album": "Banglar Bodhu",
+      "year_metadata": 2022,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/922/a32d855658030d9df29dee0921227b8a_48.mp4"
+    },
+    {
+      "id": "EbHasHGO",
+      "title": "Chotto Ekta Jibon Niye, Pt. 2 (Film Hits of Kanak Chapa)",
+      "artist": "Kanak Chapa",
+      "actual_artists": [
+        "Kanak Chapa",
+        "Ahmed Imtiaz Bulbul",
+        "Shukla Bhattacharya Ghosh"
+      ],
+      "album": "Film Hits of Kanak Chapa",
+      "year_metadata": 2026,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/344/33e626c28659b8f35566c02157809d7c_48.mp4"
+    },
+    {
+      "id": "vghK8dG8",
+      "title": "Tomari Poroshe Jibon Amar",
       "artist": "Subir Nandi",
       "actual_artists": [
         "Subir Nandi",
-        "Jyotirindranath Tagore",
-        "Dwijendranath Tagore"
+        "Satya Saha",
+        "Gazi Mazharul Anwar"
       ],
-      "album": "প্রার্থনা - ব্রহ্মসঙ্গীত",
-      "year_metadata": 2010,
+      "album": "Mixed Hits",
+      "year_metadata": 2024,
       "language_metadata": "bengali",
       "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/065/b99cf8172ff4978ea1568c0a4be408bd_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/624/edfa881e45ce9d61b064741dd4ab1f06_48.mp4"
     },
     {
-      "id": "EX91CPoc",
-      "title": "Amar Sesh Kothar",
-      "artist": "Subir Nandi",
+      "id": "_9RjVNcg",
+      "title": "Kacher Moto Vanglire Tui",
+      "artist": "Kanak Chapa",
       "actual_artists": [
-        "Subir Nandi",
-        "Sheikh Sadi Khan",
-        "SM Hedayet"
+        "Kanak Chapa",
+        "Elias Sarkar",
+        "Shukla Bhattacharya Ghosh",
+        "Anwar Parvej"
       ],
-      "album": "Best Hits of Subir Nandi",
-      "year_metadata": 2008,
+      "album": "Best of Kanak Chapa",
+      "year_metadata": 2024,
       "language_metadata": "bengali",
       "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/055/fda5c74149f2f6332b37913da3bde306_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/081/0f4cec3bc718861bffc828014d93b463_48.mp4"
     },
     {
-      "id": "CQASTOgv",
-      "title": "Ami Kon Pathe Je Chali - LOFI Flip",
+      "id": "10-HWbnz",
+      "title": "Lal Neel Sabujeri Mela - LOFI",
       "artist": "Manna Dey",
       "actual_artists": [
-        "Tashif",
+        "Pratik Gadre",
         "Manna Dey",
-        "Sudhin Dasgupta",
-        "Mehmood",
-        "Tanuja Mukherjee",
-        "Nazir Hussain",
-        "Nana Palsikar",
-        "R.D. Burman",
-        "Ameen Sayani",
-        "Minu Mumtaz",
-        "Harindranath Chatterjee"
+        "Nachiketa Ghosh",
+        "Om Puri",
+        "Anupam Kher",
+        "Keshav Prasad",
+        "Bhavya Pandit",
+        "Gauriprasanna Mazumder"
       ],
-      "album": "Kolkata Love - Bangla Lofi",
+      "album": "Nachiketa Ghosh Bangla Lofi Hits",
       "year_metadata": 2023,
       "language_metadata": "bengali",
       "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/964/1acae989520da77bd26e224bf43679b8_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/064/508769be5a3b418a69cf4e7de5bd95e7_48.mp4"
     },
     {
-      "id": "JjeKLGNl",
-      "title": "Amar Hridoy Ekta Ayna, Pt. 1 (Film Hits of Kanak Chapa)",
+      "id": "7s4NEUWO",
+      "title": "Onek Sadhonar Pore Ami, Pt. 1 (Film Hits of Kanak Chapa)",
       "artist": "Kanak Chapa",
       "actual_artists": [
         "Kanak Chapa",
@@ -71,297 +102,42 @@
       "year_metadata": 2026,
       "language_metadata": "bengali",
       "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/344/4007c1d18309aa83fb0c9888f8529801_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/344/b940f3e4a825a5191c6ab5f01a348c4c_48.mp4"
     },
     {
-      "id": "WL8kt4Ff",
-      "title": "Tomari Mishti Hasi (Remix Dj Bangla)",
-      "artist": "Andrew Kishore",
-      "actual_artists": [
-        "Andrew Kishore",
-        "Doly Sayantoni",
-        "Alam Khan",
-        "Milton Khondokar"
-      ],
-      "album": "Tomari Mishti Hasi (Remix Dj Bangla)",
-      "year_metadata": 2026,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/190/0ce0e71d0f0299a7efda037bd9312abd_48.mp4"
-    },
-    {
-      "id": "AZN0sKUA",
-      "title": "Chotto Ekta Jibon Niye, Pt. 1 (Film Hits of Kanak Chapa)",
+      "id": "ght9vp0U",
+      "title": "Tomar Preme Ei Jibon Part 2",
       "artist": "Kanak Chapa",
       "actual_artists": [
         "Kanak Chapa",
-        "Ahmed Imtiaz Bulbul",
-        "Shukla Bhattacharya Ghosh"
-      ],
-      "album": "Film Hits of Kanak Chapa",
-      "year_metadata": 2026,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/344/72f3fb7f0d677170ac92272fb424d81e_48.mp4"
-    },
-    {
-      "id": "ARMRTNd-",
-      "title": "Boom Boom Boomba (From \"Dujane\")",
-      "artist": "Runa Laila",
-      "actual_artists": [
-        "Runa Laila",
-        "Bappi Lahiri",
-        "Bibhuti Mukherjee",
-        "Joy Sengupta",
-        "Mithu Mukherjee",
-        "Pradeep Kumar",
-        "Haradhan Banerjee"
-      ],
-      "album": "Sera Bangla Gaan - Bappi Lahiri",
-      "year_metadata": 2020,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/331/bd35964ebdc6ba32ddf4b35e07fc2f14_48.mp4"
-    },
-    {
-      "id": "8nKoPuBh",
-      "title": "Tumi Jodi Bhalobasho (Original Motion Picture Soundtrack)",
-      "artist": "Sabina Yasmin",
-      "actual_artists": [
-        "Andrew Kishore",
-        "Sabina Yasmin",
-        "Nazim Shahi",
-        "Sohail Ahmad",
-        "Alauddin Ali",
-        "Kailas Pati Pal",
-        "Mohammad Rafiquzzaman",
-        "Mukul Choudhary"
-      ],
-      "album": "Banglar Ma (Original Motion Picture Soundtrack)",
-      "year_metadata": 2022,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/576/1932ec7460108f8220fb9aeb2870d33e_48.mp4"
-    },
-    {
-      "id": "tBjtGHVq",
-      "title": "Tomay Dekhle Mone Hoy, Pt. 1 (Film Hits of Kanak Chapa)",
-      "artist": "Kanak Chapa",
-      "actual_artists": [
-        "Kanak Chapa",
-        "Ahmed Imtiaz Bulbul",
-        "Shukla Bhattacharya Ghosh"
-      ],
-      "album": "Film Hits of Kanak Chapa",
-      "year_metadata": 2026,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/344/bbb72b8e8a52e1529cb4b0931709f040_48.mp4"
-    },
-    {
-      "id": "omWPfWmM",
-      "title": "Tumi Amar Emony Ekjon, Pt. 2 (Film Hits of Kanak Chapa)",
-      "artist": "Kanak Chapa",
-      "actual_artists": [
-        "Kanak Chapa",
-        "Ahmed Imtiaz Bulbul",
-        "Shukla Bhattacharya Ghosh"
-      ],
-      "album": "Film Hits of Kanak Chapa",
-      "year_metadata": 2026,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/344/9626bff2478ed80bffadda5ac6ba30dd_48.mp4"
-    },
-    {
-      "id": "neA_vw7C",
-      "title": "Maa Mago Maa",
-      "artist": "Manna Dey",
-      "actual_artists": [
-        "Manna Dey",
-        "Mrinal Bandhyapadhya",
-        "Arati Mukhopadhyay",
-        "Gouri Prasanna Majumdar"
-      ],
-      "album": "Bangla Amar Maa",
-      "year_metadata": 2018,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/950/bf04343f51c7c4993bb0c353478f9586_48.mp4"
-    },
-    {
-      "id": "u1W-voB7",
-      "title": "Ruposhi Banglar Ek Ruposhi Meye (From \"Commander\")",
-      "artist": "Andrew Kishore",
-      "actual_artists": [
-        "Andrew Kishore",
-        "Alam Khan",
-        "Milton Khondokar"
-      ],
-      "album": "Ruposhi Banglar Ek Ruposhi Meye (From \"Commander\")",
-      "year_metadata": 2025,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/754/7d1ca441ce3c0c13bc68960311940437_48.mp4"
-    },
-    {
-      "id": "07-6t9Gz",
-      "title": "Hoyto Tomari Janya (From \"Teen Bhubaner Parey\")",
-      "artist": "Manna Dey",
-      "actual_artists": [
-        "Manna Dey",
-        "Sudhin Dasgupta",
-        "Soumitra Chatterjee",
-        "Tanuja Mukherjee",
-        "Kamal Mitra"
-      ],
-      "album": "Bishwa Jude Bangla Gaan",
-      "year_metadata": 2020,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/411/88530a3021d5705eaad9688c9dc214fe_48.mp4"
-    },
-    {
-      "id": "-hy7WFav",
-      "title": "Kon Deshete Thako, Pt. 3 (Churiwala)",
-      "artist": "Subir Nandi",
-      "actual_artists": [
-        "Abida Sultana",
-        "Subir Nandi",
-        "Emon Saha",
-        "Gazi Mazharul Anwar"
-      ],
-      "album": "Churiwala",
-      "year_metadata": 2025,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/895/4d6a8e088586e8eba787ad3f2d0bb763_48.mp4"
-    },
-    {
-      "id": "vP_mVn2G",
-      "title": "Jaan Bole Deke (Original Motion Picture Soundtrack)",
-      "artist": "Sabina Yasmin",
-      "actual_artists": [
-        "Rafiqul Alam",
-        "Sabina Yasmin",
-        "Raqibul Hasan RaNa",
-        "Alauddin Ali",
-        "Ahmed Imtiaz Bulbul",
-        "Andrew Kishore",
-        "Mohammad Rafiquzzaman",
-        "Mukul Choudhary",
-        "Tapas Paul",
-        "Nayana Das"
-      ],
-      "album": "Banglar Ma (Original Motion Picture Soundtrack)",
-      "year_metadata": 2022,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/576/9a09585cca375aca58481d6efc7120db_48.mp4"
-    },
-    {
-      "id": "dHYEkiJw",
-      "title": "Aay Hay Hawa Chuye Jay Part 3",
-      "artist": "Andrew Kishore",
-      "actual_artists": [
-        "Kanak Chapa",
-        "Andrew Kishore",
+        "Kumar Bishwajit",
         "Shawkat Ali Emon",
-        "Ahmed Imtiaz Bulbul",
-        "Shakila Zafar",
-        "Moniruzzaman Monir",
-        "Tapas Paul",
-        "Nayana Das"
+        "Moniruzzaman Monir"
       ],
       "album": "Banglar Soinik (Original Motion Picture Soundtrack)",
       "year_metadata": 2025,
       "language_metadata": "bengali",
       "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/557/196f3d5912661f0163dbaf02e7a0e892_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/557/6efb81fc5ed7d82ee8351f0a6a037734_48.mp4"
     },
     {
-      "id": "9smeL42x",
-      "title": "Akash Chuyeche Matike, Pt. 1 (Film Hits of Kanak Chapa)",
+      "id": "Gtq5o2Z-",
+      "title": "Tumi Amar Emony Ekjon, Pt. 4 (Film Hits of Kanak Chapa)",
       "artist": "Kanak Chapa",
       "actual_artists": [
         "Kanak Chapa",
         "Ahmed Imtiaz Bulbul",
-        "Alauddin Ali",
-        "Shukla Bhattacharya Ghosh",
-        "Mohammad Rafiquzzaman"
+        "Shukla Bhattacharya Ghosh"
       ],
       "album": "Film Hits of Kanak Chapa",
       "year_metadata": 2026,
       "language_metadata": "bengali",
       "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/344/7c4515f0b557aed19cf6ba3f93d75a27_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/344/7ccb3eeba3f78a7fa0f2bc6042b6db95_48.mp4"
     },
     {
-      "id": "R2E0HmX0",
-      "title": "Protidin Tomake Ami Chai (Remix Dj Bangla)",
-      "artist": "Andrew Kishore",
-      "actual_artists": [
-        "Andrew Kishore",
-        "Doly Sayantoni",
-        "Ahmed Imtiaz Bulbul"
-      ],
-      "album": "Protidin Tomake Ami Chai (Remix Dj Bangla)",
-      "year_metadata": 2026,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/906/cfa416b719a97c94c5c6eb4d00928546_48.mp4"
-    },
-    {
-      "id": "UiGRhPRn",
-      "title": "Aay Hay Hawa Chuye Jay Part 4",
-      "artist": "Andrew Kishore",
-      "actual_artists": [
-        "Kanak Chapa",
-        "Andrew Kishore",
-        "Shawkat Ali Emon",
-        "Ahmed Imtiaz Bulbul",
-        "Shakila Zafar",
-        "Moniruzzaman Monir",
-        "Tapas Paul",
-        "Nayana Das"
-      ],
-      "album": "Banglar Soinik (Original Motion Picture Soundtrack)",
-      "year_metadata": 2025,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/557/0c19d954569df956d6dbfccb923ce90e_48.mp4"
-    },
-    {
-      "id": "NePia8iu",
-      "title": "O Amar Ay Bangla Bhasha",
-      "artist": "Sabina Yasmin",
-      "actual_artists": [
-        "Sabina Yasmin",
-        "Abdul Latif"
-      ],
-      "album": "O Amar Ay Bangla Bhasha",
-      "year_metadata": 2025,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/964/c029caa7efd7f16ff93d898ad2941a9b_48.mp4"
-    },
-    {
-      "id": "alh5-vIF",
-      "title": "Porena Chokher Polok (Remix Dj Bangla)",
-      "artist": "Andrew Kishore",
-      "actual_artists": [
-        "Andrew Kishore",
-        "Ahmed Imtiaz Bulbul"
-      ],
-      "album": "Porena Chokher Polok (Remix Dj Bangla)",
-      "year_metadata": 2026,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/616/8c3e95f8654e338ac825436f4c242cdd_48.mp4"
-    },
-    {
-      "id": "nxNf6C3Z",
-      "title": "Lal Golaper Phul",
+      "id": "Pzhk9NY9",
+      "title": "Shomudro Noy Megh Bristi",
       "artist": "Subir Nandi",
       "actual_artists": [
         "Subir Nandi",
@@ -372,98 +148,15 @@
       "year_metadata": 2008,
       "language_metadata": "bengali",
       "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/055/4af8a9aa908bbdc8ed5a1da4b5e53edf_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/055/84a2f68525774e43972200f6d171922c_48.mp4"
     },
     {
-      "id": "HplPJBYI",
-      "title": "Tumi Kache Thakle (Original Motion Picture Soundtrack)",
+      "id": "SP4pZrFJ",
+      "title": "Moner Moto",
       "artist": "Runa Laila",
       "actual_artists": [
+        "Ahmed Imtiaz Bulbul",
         "Runa Laila",
-        "Alauddin Ali",
-        "Ahmed Imtiaz Bulbul",
-        "Moniruzzaman Monir",
-        "Tapas Paul",
-        "Nayana Das"
-      ],
-      "album": "Kosom Banglar Mati (Original Motion Picture Soundtrack)",
-      "year_metadata": 2000,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/036/04fff1337b49cdd022307721d647a349_48.mp4"
-    },
-    {
-      "id": "1M9AVofx",
-      "title": "Coffee Houser Sei Addata Aaj Aar Nei",
-      "artist": "Manna Dey",
-      "actual_artists": [
-        "Manna Dey",
-        "Suparnakanti Ghosh",
-        "Gauriprasanna Mazumder",
-        "Dipankar Dey",
-        "Soma Dey"
-      ],
-      "album": "Bishwer Anginaye Bangla Gaan",
-      "year_metadata": 2019,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/428/b336aadde9fd3b080843ae162f8f2255_sar_48.mp4"
-    },
-    {
-      "id": "96SG9Quy",
-      "title": "Tumi Amar Emony Ekjon, Pt. 3 (Film Hits of Kanak Chapa)",
-      "artist": "Kanak Chapa",
-      "actual_artists": [
-        "Kanak Chapa",
-        "Ahmed Imtiaz Bulbul",
-        "Shukla Bhattacharya Ghosh"
-      ],
-      "album": "Film Hits of Kanak Chapa",
-      "year_metadata": 2026,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/344/7c68b20cbcea1326d8cb815b71c24f11_48.mp4"
-    },
-    {
-      "id": "aApNSt8A",
-      "title": "Tomar Preme Ei Jibon Part 3",
-      "artist": "Kanak Chapa",
-      "actual_artists": [
-        "Kanak Chapa",
-        "Kumar Bishwajit",
-        "Shawkat Ali Emon",
-        "Moniruzzaman Monir"
-      ],
-      "album": "Banglar Soinik (Original Motion Picture Soundtrack)",
-      "year_metadata": 2025,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/557/32daf077d0a58eb2e86bb93c377b3cf5_48.mp4"
-    },
-    {
-      "id": "76fNhrbq",
-      "title": "Tomar Preme Ei Jibon Part 1",
-      "artist": "Kanak Chapa",
-      "actual_artists": [
-        "Kanak Chapa",
-        "Kumar Bishwajit",
-        "Shawkat Ali Emon",
-        "Moniruzzaman Monir"
-      ],
-      "album": "Banglar Soinik (Original Motion Picture Soundtrack)",
-      "year_metadata": 2025,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/557/f2fc106790763c5a53f35c06a345d398_48.mp4"
-    },
-    {
-      "id": "r17X3Hp3",
-      "title": "O Rongila (Sad)",
-      "artist": "Sabina Yasmin",
-      "actual_artists": [
-        "Ahmed Imtiaz Bulbul",
-        "Sabina Yasmin",
-        "Raqibul Hasan RaNa",
         "Mohammad Rafiquzzaman",
         "Tapas Paul",
         "Nayana Das"
@@ -472,49 +165,359 @@
       "year_metadata": 2022,
       "language_metadata": "bengali",
       "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/922/9ab8ed3bedafc6501d32e9d3d65ba75e_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/922/2c930972b95aaa4f4ac642469c081da8_48.mp4"
     },
     {
-      "id": "Vv2N2DT9",
-      "title": "Ekti Bangladesh",
-      "artist": "Sabina Yasmin",
+      "id": "ijZaKo5x",
+      "title": "Prem Korechi Jibon Diye",
+      "artist": "Runa Laila",
       "actual_artists": [
-        "Sabina Yasmin",
-        "Emmy",
-        "Bad Space",
-        "Ajit Roy",
-        "Navya Nair",
-        "Soubin Saheer",
-        "Shabeersh Varma",
-        "Jakes Bejoy",
-        "Nazrul Islam Babu"
-      ],
-      "album": "Sabina Yasmin Patriotic Song",
-      "year_metadata": 2021,
-      "language_metadata": "bengali",
-      "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/970/c56e872094e307376bb7ef449e240c7d_48.mp4"
-    },
-    {
-      "id": "IPNDiEJG",
-      "title": "Jibon Amar Sada Kagoj",
-      "artist": "Kanak Chapa",
-      "actual_artists": [
-        "Kanak Chapa",
-        "Ahmed Imtiaz Bulbul"
+        "Runa Laila",
+        "Ahmed Imtiaz Bulbul",
+        "Tapas Paul",
+        "Nayana Das"
       ],
       "album": "Banglar Commando (Original Soundtrack)",
       "year_metadata": 2026,
       "language_metadata": "bengali",
       "evidence": "bengali_metadata_and_artist",
-      "audio_url": "https://aac.saavncdn.com/332/7d7786e202d7fd69369fd5e728cf8db2_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/332/5bf3fd9db5a8f55fcc26c066d00fec2f_48.mp4"
+    },
+    {
+      "id": "owNRlKzZ",
+      "title": "Porena Chokher Polok",
+      "artist": "Andrew Kishore",
+      "actual_artists": [
+        "Andrew Kishore",
+        "Ahmed Imtiaz Bulbul",
+        "808 Abusers Prod Group",
+        "Yash",
+        "Srinidhi Shetty"
+      ],
+      "album": "Best Of Andrew Kishore",
+      "year_metadata": 2026,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/842/c748d5cdd942587c19fd93e65c4acf46_48.mp4"
+    },
+    {
+      "id": "EL_TmFNi",
+      "title": "Ei Kule Ami Aar Oi Kule Tumi",
+      "artist": "Manna Dey",
+      "actual_artists": [
+        "Manna Dey",
+        "Bankim Ghosh",
+        "Mehmood"
+      ],
+      "album": "Bishwer Anginaye Bangla Gaan",
+      "year_metadata": 2019,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/428/b294c43a4b2f24bf3f5667592e098b18_48.mp4"
+    },
+    {
+      "id": "aEs6FxqJ",
+      "title": "Haire Beduin Mon",
+      "artist": "Subir Nandi",
+      "actual_artists": [
+        "Subir Nandi",
+        "Sheikh Sadi Khan",
+        "Nazrul Islam Babu"
+      ],
+      "album": "Best Hits of Subir Nandi",
+      "year_metadata": 2008,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/055/ccc6a439ff5d58d36da23b703ce15d1c_48.mp4"
+    },
+    {
+      "id": "ExYHEHq5",
+      "title": "Manush Khun Hole Pore - LOFI",
+      "artist": "Manna Dey",
+      "actual_artists": [
+        "Pratik Gadre",
+        "Manna Dey",
+        "Nachiketa Ghosh",
+        "Gauriprasanna Mazumder",
+        "Mehmood"
+      ],
+      "album": "Nachiketa Ghosh Bangla Lofi Hits",
+      "year_metadata": 2023,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/064/0ce88ad339bf08d265e9c8cfe5c47306_48.mp4"
+    },
+    {
+      "id": "uoEEtD_c",
+      "title": "Aay Hay Hawa Chuye Jay Part 1",
+      "artist": "Andrew Kishore",
+      "actual_artists": [
+        "Kanak Chapa",
+        "Andrew Kishore",
+        "Shawkat Ali Emon",
+        "Ahmed Imtiaz Bulbul",
+        "Shakila Zafar",
+        "Moniruzzaman Monir",
+        "Tapas Paul",
+        "Nayana Das"
+      ],
+      "album": "Banglar Soinik (Original Motion Picture Soundtrack)",
+      "year_metadata": 2025,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/557/b57266c240570dd8c1378c20ff8a9974_48.mp4"
+    },
+    {
+      "id": "EQM-h4Lh",
+      "title": "Bangladesher Swadhinata",
+      "artist": "Runa Laila",
+      "actual_artists": [
+        "Runa Laila",
+        "Debu Bhattacharya",
+        "Mohammad Moniruzzaman"
+      ],
+      "album": "Bangladesher Swadhinata",
+      "year_metadata": 2025,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/307/d1db537b121dd463839cfbbd854c3b83_48.mp4"
+    },
+    {
+      "id": "JuEbTKsl",
+      "title": "Rui Katla Ilish Bhebe (From \"Anyay Abichar\")",
+      "artist": "Sabina Yasmin",
+      "actual_artists": [
+        "Sabina Yasmin",
+        "R.D. Burman",
+        "Gauriprasanna Mazumder",
+        "Mithun Chakraborty",
+        "Rozina",
+        "Utpal Dutta"
+      ],
+      "album": "Bangla Chhobite Mithun - Janma Barshiki Special",
+      "year_metadata": 2019,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/442/0306ae08662a781c427f75171b29c757_48.mp4"
+    },
+    {
+      "id": "W8b5aooL",
+      "title": "Aay Hay Hawa Chuye Jay Part 2",
+      "artist": "Andrew Kishore",
+      "actual_artists": [
+        "Kanak Chapa",
+        "Andrew Kishore",
+        "Shawkat Ali Emon",
+        "Ahmed Imtiaz Bulbul",
+        "Shakila Zafar",
+        "Moniruzzaman Monir",
+        "Tapas Paul",
+        "Nayana Das"
+      ],
+      "album": "Banglar Soinik (Original Motion Picture Soundtrack)",
+      "year_metadata": 2025,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/557/db67d8a0a9ace189b365863b3bd83299_48.mp4"
+    },
+    {
+      "id": "atPL0EPd",
+      "title": "Kichu Kichu Manushe Jibone, Pt. 3 (Film Hits of Kanak Chapa)",
+      "artist": "Kanak Chapa",
+      "actual_artists": [
+        "Kanak Chapa",
+        "Ahmed Imtiaz Bulbul",
+        "Alauddin Ali",
+        "Shukla Bhattacharya Ghosh"
+      ],
+      "album": "Film Hits of Kanak Chapa",
+      "year_metadata": 2026,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/344/8614616f1c5bed9877a62d0f8aa7bb7a_48.mp4"
+    },
+    {
+      "id": "7IFaqA7r",
+      "title": "Chokher Jole Ami -, Vol. 2 (Original Motion Picture Soundtrack)",
+      "artist": "Andrew Kishore",
+      "actual_artists": [
+        "Andrew Kishore",
+        "Anwar Jahan Nantu",
+        "Sadananda Rajbanshi",
+        "Delwar Jahan Jhantu",
+        "Ranjit Mullick",
+        "Aparna Sen",
+        "Anup Kumar"
+      ],
+      "album": "Best of Andrew Kishore - , Vol. 1",
+      "year_metadata": 2025,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/022/a2a927b68971a4f0b3423e2eaeb7d078_48.mp4"
+    },
+    {
+      "id": "ARkLlYXW",
+      "title": "Ruposhi Banglar",
+      "artist": "Andrew Kishore",
+      "actual_artists": [
+        "Andrew Kishore",
+        "Alam Khan",
+        "Milton Khondokar"
+      ],
+      "album": "Commander (Original Motion Picture Soundtrack)",
+      "year_metadata": 2022,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/370/0551abd514f668f536db8cff35efd4f4_48.mp4"
+    },
+    {
+      "id": "J7Pxyh_N",
+      "title": "Kon Deshete Thako, Pt. 4 (Churiwala)",
+      "artist": "Subir Nandi",
+      "actual_artists": [
+        "Abida Sultana",
+        "Subir Nandi",
+        "Emon Saha",
+        "Gazi Mazharul Anwar",
+        "Firdous Ahmed",
+        "Soumitra Chatterjee",
+        "Shubhendu Chatterjee"
+      ],
+      "album": "Churiwala",
+      "year_metadata": 2025,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/895/fdf9a3927d3f203517fd4238178d80c9_48.mp4"
+    },
+    {
+      "id": "ij8BS598",
+      "title": "Keno Bhalobasha Hariye Jai",
+      "artist": "Subir Nandi",
+      "actual_artists": [
+        "Subir Nandi",
+        "Sheikh Sadi Khan",
+        "Shamsul Alam"
+      ],
+      "album": "Best Hits of Subir Nandi",
+      "year_metadata": 2008,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/055/0c119efc10ce1767b1f0bda733c4a304_48.mp4"
+    },
+    {
+      "id": "VeIka6-M",
+      "title": "Tumi Bangladeshe Eso",
+      "artist": "Sabina Yasmin",
+      "actual_artists": [
+        "Andrew Kishore",
+        "Sabina Yasmin",
+        "Mohammad Shahnewaz",
+        "Mosaddek Hossain Sadek",
+        "Mithun Chakraborty",
+        "Rozina",
+        "Utpal Dutta"
+      ],
+      "album": "Tumi Bangladeshe Eso",
+      "year_metadata": 2025,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/782/6089bbd3eebb057990daa6448fdfab02_48.mp4"
+    },
+    {
+      "id": "YjjRlC38",
+      "title": "Premer Somadhi Venge",
+      "artist": "Andrew Kishore",
+      "actual_artists": [
+        "Andrew Kishore",
+        "Anwar Jahan Nantu",
+        "Abu Taher",
+        "Delwar Jahan Jhontu",
+        "Gazi Mazharul Anwar"
+      ],
+      "album": "Best Of Andrew Kishore",
+      "year_metadata": 2026,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/842/0f197c3987ba0840c00f8c7afad3925b_48.mp4"
+    },
+    {
+      "id": "DhJR4bQX",
+      "title": "Chhero Na Chhero Na Haath (From \"Anyay Abichar\")",
+      "artist": "Sabina Yasmin",
+      "actual_artists": [
+        "Kishore Kumar",
+        "Sabina Yasmin",
+        "R.D. Burman",
+        "Gauriprasanna Mazumder",
+        "Mithun Chakraborty",
+        "Rozina",
+        "Utpal Dutta"
+      ],
+      "album": "Bangla Chhobite Mithun - Janma Barshiki Special",
+      "year_metadata": 2019,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/442/33f7bbc8b0fb6d7781a2b6546b006256_48.mp4"
+    },
+    {
+      "id": "VHBjC_jj",
+      "title": "Dadire Dadire",
+      "artist": "Sabina Yasmin",
+      "actual_artists": [
+        "Ahmed Imtiaz Bulbul",
+        "Sabina Yasmin",
+        "Abida Sultana",
+        "Mohammad Rafiquzzaman",
+        "Tapas Paul",
+        "Nayana Das"
+      ],
+      "album": "Banglar Bodhu",
+      "year_metadata": 2022,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/922/9c83fc9acedcffa358b587b8f6e191d5_48.mp4"
+    },
+    {
+      "id": "GTMfgvUo",
+      "title": "Bajare Jachai Kore Dekhini To Daam",
+      "artist": "Kanak Chapa",
+      "actual_artists": [
+        "Kanak Chapa",
+        "Ahmed Imtiaz Bulbul",
+        "Shukla Bhattacharya Ghosh",
+        "Mohammad Rafiquzzaman"
+      ],
+      "album": "Film Hits of Kanak Chapa",
+      "year_metadata": 2026,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/765/37deefa206537514bf19774f958240d4_48.mp4"
+    },
+    {
+      "id": "CFoDrxip",
+      "title": "Shono Go Ruposhi Konna Gonna Go",
+      "artist": "Andrew Kishore",
+      "actual_artists": [
+        "Andrew Kishore",
+        "Samina Chowdhury",
+        "Emon Saha",
+        "Momtaz",
+        "Polash",
+        "A K Sohel",
+        "Liton"
+      ],
+      "album": "Banglar Bou",
+      "year_metadata": 2023,
+      "language_metadata": "bengali",
+      "evidence": "bengali_metadata_and_artist",
+      "audio_url": "https://aac.saavncdn.com/322/822fb905d68e77f78bdc85ba1563ceaf_48.mp4"
     }
   ],
   "audit": {
     "Runa Laila": {
       "total": 66,
-      "not_bengali": 13,
-      "accepted": 52,
+      "not_bengali": 17,
+      "accepted": 48,
       "duplicate": 1
     },
     "Sabina Yasmin": {
@@ -524,9 +527,9 @@
     },
     "Andrew Kishore": {
       "total": 71,
-      "duplicate": 15,
-      "accepted": 55,
-      "artist_mismatch": 1
+      "duplicate": 16,
+      "accepted": 53,
+      "artist_mismatch": 2
     },
     "Subir Nandi": {
       "total": 40,
@@ -534,14 +537,14 @@
     },
     "Kanak Chapa": {
       "total": 51,
-      "duplicate": 8,
-      "accepted": 41,
+      "duplicate": 11,
+      "accepted": 38,
       "artist_mismatch": 2
     },
     "Manna Dey": {
       "total": 80,
-      "accepted": 35,
-      "not_bengali": 45
+      "accepted": 34,
+      "not_bengali": 46
     }
   },
   "fetch_errors": {
