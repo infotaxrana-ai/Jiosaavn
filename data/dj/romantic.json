@@ -6,226 +6,437 @@
   "playlist_count": 30,
   "songs": [
     {
-      "id": "NZyKWkfS",
-      "title": "Yaar Badal Na Jaana",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Udit Narayan",
-        "Alka Yagnik",
-        "Sanjeev-Darshan",
-        "Sameer",
-        "Akshay Kumar",
-        "Kareena Kapoor Khan"
-      ],
-      "album": "21 Ishq List - Bollywood Romantic Songs",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/621/f4705e5de0c290abdd95a23e7592fc39_48.mp4"
-    },
-    {
-      "id": "uEZ5dwWW",
-      "title": "Dil Jhoom",
-      "artist": "Arijit Singh",
-      "actual_artists": [
-        "Mithoon",
-        "Arijit Singh",
-        "Sayeed Quadri",
-        "Sunny Deol",
-        "Ameesha Patel",
-        "Utkarsh Sharma"
-      ],
-      "album": "Heartfelt Romantic Songs",
-      "year_metadata": 2025,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/282/b2b83871583036c412ae3b5420eca65b_48.mp4"
-    },
-    {
-      "id": "s-TmOCam",
-      "title": "Koyal Si Teri Boli (From \"Beta\")",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Udit Narayan",
-        "Anand-Milind",
-        "Sameer",
-        "Vipin Sachdeva",
-        "Babla Mehta"
-      ],
-      "album": "90’S Evergreen Romantic Songs",
-      "year_metadata": 2020,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/430/c06640b3ca55d61955de18e54bc854d6_48.mp4"
-    },
-    {
-      "id": "qkRtboO4",
-      "title": "Khuda Ki Kasam (From \"Rang\")",
+      "id": "fphf55qx",
+      "title": "Koi Tumsa Nahin (From \"Krrish\")",
       "artist": "Shreya Ghoshal",
       "actual_artists": [
-        "Udit Narayan",
+        "Sonu Nigam",
         "Shreya Ghoshal",
-        "Nadeem-Shravan",
-        "Arnab Chakraborty",
-        "Sameer",
-        "Vicky Kaushal"
-      ],
-      "album": "Love U Forever n' Ever - Bollywood Romantic Songs",
-      "year_metadata": 2016,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/966/cc1b742fb8ccb3a9de7daa67267102ea_48.mp4"
-    },
-    {
-      "id": "C0ZvnERR",
-      "title": "May Se Meena Se (Remix)",
-      "artist": "Shreya Ghoshal",
-      "actual_artists": [
         "Rajesh Roshan",
-        "Remix By D.J. Amit",
-        "Sonu Nigam",
-        "Shreya Ghoshal",
-        "Indeevar",
-        "Sahil Saanga",
-        "Sundeep Kishan",
-        "Vikranth",
-        "Mehreen Pirzada"
-      ],
-      "album": "Love You For Ever N Ever - Bollywood Romantic Songs",
-      "year_metadata": 2013,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/691/9696c6ec7f0698d9c1fe739f6427f0b0_48.mp4"
-    },
-    {
-      "id": "puTVSD1_",
-      "title": "Mujhe Neend Na Aaye (From \"Dil\")",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Udit Narayan",
-        "Anand-Milind",
-        "Sameer",
-        "Aamir Khan"
-      ],
-      "album": "Flash Back 90'S Romantic Songs",
-      "year_metadata": 2020,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/428/6af749a5bb1b46361c73c15288458061_48.mp4"
-    },
-    {
-      "id": "dhUa2Zdk",
-      "title": "Tumhe Jo Maine Dekha (From \"Main Hoon Na\")",
-      "artist": "Shreya Ghoshal",
-      "actual_artists": [
-        "Abhijeet",
-        "Shreya Ghoshal",
-        "Anu Malik",
-        "Javed Akhtar",
-        "Shah Rukh Khan",
-        "Sushmita Sen",
-        "Zayed Khan",
-        "Amrita Rao"
-      ],
-      "album": "Abhijeet Bhattacharya Top Romantic Songs",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/980/4b59d4f30f0e1cfceaf45d9e31ea9f0d_48.mp4"
-    },
-    {
-      "id": "wSP5R_rU",
-      "title": "Khuda Ki Kasam",
-      "artist": "Shreya Ghoshal",
-      "actual_artists": [
-        "Nadeem-Shravan",
-        "Udit Narayan",
-        "Shreya Ghoshal",
-        "Sameer",
-        "Raja Bherwani",
-        "Deepa Bakshi"
-      ],
-      "album": "Love You For Ever N Ever - Bollywood Romantic Songs",
-      "year_metadata": 2013,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/691/047e83cfd6c2586a4bb2840a7dd0d157_48.mp4"
-    },
-    {
-      "id": "_rnXNoaw",
-      "title": "Itni Si Baat",
-      "artist": "Shreya Ghoshal",
-      "actual_artists": [
-        "Shankar-Ehsaan-Loy",
-        "Shreya Ghoshal",
-        "Sonu Nigam",
-        "Rajnish Mishra",
-        "Gulzar",
-        "Vicky Kaushal"
-      ],
-      "album": "Slow Romantic Songs",
-      "year_metadata": 2025,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/688/5480a392a046fc709288857f65dd0a65_48.mp4"
-    },
-    {
-      "id": "2Rzdax5F",
-      "title": "Tere Naina (From \"Chandni Chowk To China\")",
-      "artist": "Shreya Ghoshal",
-      "actual_artists": [
-        "Shankar Mahadevan",
-        "Shreya Ghoshal",
-        "Shankar-Ehsaan-Loy",
-        "Rajat Arora",
-        "Akshay Kumar"
+        "Nasir Faraaz",
+        "Priyanka Chopra",
+        "Hrithik Roshan"
       ],
       "album": "2000'S Super Hit Romantic Songs",
       "year_metadata": 2025,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/018/de8200b5b71f5c49a0d9f0cf2f1f800e_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/018/8395dc9d12f840b97c92376b0e5ae640_48.mp4"
     },
     {
-      "id": "uA3krcVB",
-      "title": "Dil Ne Yeh Kaha Hain Dil Se",
-      "artist": "Kumar Sanu",
+      "id": "DR1uJNKF",
+      "title": "Meri Duniya Hai",
+      "artist": "Sonu Nigam",
       "actual_artists": [
-        "Nadeem-Shravan",
+        "Sonu Nigam",
+        "Kavita Krishnamurthy",
+        "Jatin-Lalit",
+        "Sameer",
+        "Sanjay Dutt",
+        "Dipak Tijori",
+        "Namrta Shirodkar"
+      ],
+      "album": "Romantic Songs Of Sonu Nigam",
+      "year_metadata": 2015,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/341/df4f6aaedd0e60e89b6a913b0be64730_48.mp4"
+    },
+    {
+      "id": "CBQa3Cx2",
+      "title": "Roke Na Ruke Naina",
+      "artist": "Arijit Singh",
+      "actual_artists": [
+        "Arijit Singh",
+        "Amaal Mallik",
+        "Kumaar",
+        "Armaan Malik"
+      ],
+      "album": "Top 20 - Romantic Songs 2018",
+      "year_metadata": 2018,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/754/1160f9c55e00cd4e9c050c4ac28740bf_48.mp4"
+    },
+    {
+      "id": "kiUvFrQw",
+      "title": "Pyar Kiya To Nibhana",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Udit Narayan",
+        "Anand Raaj Anand",
+        "Amitabh Bachchan",
+        "Ajay Devgn",
+        "Sonali Bendre"
+      ],
+      "album": "Udit Narayan Romantic Songs",
+      "year_metadata": 2015,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/365/4c49174720dce38e334ff65f9b4cd260_48.mp4"
+    },
+    {
+      "id": "G-Zi1TAa",
+      "title": "Maine Chun Liya",
+      "artist": "Shreya Ghoshal",
+      "actual_artists": [
+        "Udit Narayan",
+        "Shreya Ghoshal",
+        "Himesh Reshammiya",
+        "Sameer",
+        "Shahid Kapoor",
+        "Soha Ali Khan"
+      ],
+      "album": "Udit Narayan Romantic Songs",
+      "year_metadata": 2015,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/365/4fa15ea66f18f8c8782ab86d4125a8ec_48.mp4"
+    },
+    {
+      "id": "ptaEwalg",
+      "title": "Hamen Jab Se Mohabbat (From \"Border\")",
+      "artist": "Sonu Nigam",
+      "actual_artists": [
+        "Sonu Nigam",
+        "Alka Yagnik",
+        "Anu Malik",
+        "Javed Akhtar",
+        "Tabu"
+      ],
+      "album": "Ae Mere Humsafar - Bollywood Romantic Songs",
+      "year_metadata": 2016,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/301/00054c2cedf0e53a824af750e5e1c29c_48.mp4"
+    },
+    {
+      "id": "L4mv31SV",
+      "title": "Tumse Milna",
+      "artist": "Udit Narayan",
+      "actual_artists": [
         "Udit Narayan",
         "Alka Yagnik",
-        "Kumar Sanu",
+        "Himesh Reshammiya",
+        "Sameer",
+        "Salman Khan",
+        "Bhoomika Chawla"
+      ],
+      "album": "Udit Narayan Romantic Songs",
+      "year_metadata": 2015,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/365/613b7867883d26b846fb0ea39d568716_48.mp4"
+    },
+    {
+      "id": "JPoakWNa",
+      "title": "Subah Se Lekar-Duet (From \"Mohra\")",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Udit Narayan",
+        "Sadhana Sargam",
+        "Viju Shah",
+        "Alka Yagnik",
+        "Anand Bakshi"
+      ],
+      "album": "21 Ishq List - Bollywood Romantic Songs",
+      "year_metadata": 2017,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/357/1bf97f8b3d3ba8967239e5038e592a16_48.mp4"
+    },
+    {
+      "id": "ciS49Urh",
+      "title": "Ishq Hua (From \"Aaja Nachle\")",
+      "artist": "Shreya Ghoshal",
+      "actual_artists": [
+        "Salim-Sulaiman",
+        "Sonu Nigam",
+        "Shreya Ghoshal",
+        "Jaideep Sahni",
+        "Prem Kumar"
+      ],
+      "album": "Most Searched Romantic Songs",
+      "year_metadata": 2025,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/962/dcd6af1b29e0348ad4acc56023b206cf_48.mp4"
+    },
+    {
+      "id": "REziigcM",
+      "title": "Jhoot Nahin Bolna (From \"Aap Kaa Surroor\")",
+      "artist": "Shreya Ghoshal",
+      "actual_artists": [
+        "Himesh Reshammiya",
+        "Shreya Ghoshal",
+        "Sameer",
+        "Mohanlal"
+      ],
+      "album": "Himesh Reshammiya Romantic Hit Songs",
+      "year_metadata": 2025,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/711/1d3325c009fe87b13a1feb533ada468b_48.mp4"
+    },
+    {
+      "id": "r2Vb_QG8",
+      "title": "Wada Raha (From \"Khakee\")",
+      "artist": "Shreya Ghoshal",
+      "actual_artists": [
+        "Arnab Chakraborty",
+        "Shreya Ghoshal",
+        "Ram Sampath",
+        "Sameer",
+        "Vicky Kaushal"
+      ],
+      "album": "Valentine's Special - Evergreen Romantic Bollywood Songs",
+      "year_metadata": 2024,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/759/d104adfcf920c167ec0998813e9a9956_48.mp4"
+    },
+    {
+      "id": "BgH5bYjY",
+      "title": "Door Waadiyon Se",
+      "artist": "Sonu Nigam",
+      "actual_artists": [
+        "Sonu Nigam",
+        "Nadeem-Shravan",
+        "Sameer"
+      ],
+      "album": "21 Ishq List - Bollywood Romantic Songs",
+      "year_metadata": 2017,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/621/72ca00c8bab22a757cbee73b9c294967_48.mp4"
+    },
+    {
+      "id": "vdEPLhMw",
+      "title": "Chalo Tumko Lekar (From \"Jism\")",
+      "artist": "Shreya Ghoshal",
+      "actual_artists": [
+        "Shreya Ghoshal",
+        "M.M. Kreem",
+        "Neelesh Misra",
+        "John Abraham",
+        "Bipasa Basu",
+        "Gulshan Gover"
+      ],
+      "album": "Melodious Mood - Soft Romantic Songs",
+      "year_metadata": 2018,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/402/54875d797e9455970ba3d62b0780cf35_48.mp4"
+    },
+    {
+      "id": "mfhYC6bn",
+      "title": "Aisa Deewana",
+      "artist": "Alka Yagnik",
+      "actual_artists": [
+        "Sonu Nigam",
+        "Alka Yagnik",
+        "Himesh Reshammiya",
+        "Sameer",
+        "Shahid Kapoor",
+        "Soha Ali Khan"
+      ],
+      "album": "Romantic Songs Of Sonu Nigam",
+      "year_metadata": 2015,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/341/fca1b5db8dee0cc098a24ca23b279f3e_48.mp4"
+    },
+    {
+      "id": "jn-q89v0",
+      "title": "Dil Ne Yeh Kaha Hain Dil Se (Sonu And Alka)",
+      "artist": "Sonu Nigam",
+      "actual_artists": [
+        "Nadeem-Shravan",
+        "Sonu Nigam",
+        "Alka Yagnik",
         "Sameer",
         "Akshay Kumar",
         "Suniel Shetty",
         "Shilpa Shetty"
       ],
-      "album": "Bahut Pyar Karte Hai - Bollywood Romantic Songs",
+      "album": "Mujhe Tumse Mohabbat Hai - Bollywood Romantic Songs",
       "year_metadata": 2013,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/688/207b11422d8353cd3c0b5a04bd1abc39_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/654/85e399d5744bea52ecd13fca199e9fdb_48.mp4"
     },
     {
-      "id": "1MLBZ13a",
-      "title": "Suno- Na Sangemarmar (From \"Youngistaan\")",
+      "id": "d2eaVdaZ",
+      "title": "Pyar Kiya To Nibhana (From \"Major Saab\")",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Udit Narayan",
+        "Anand Raaj Anand",
+        "Amitabh Bachchan",
+        "Ajay Devgn",
+        "Sonali Bendre"
+      ],
+      "album": "Flash Back 90'S Romantic Songs",
+      "year_metadata": 2020,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/428/69764832f7e5d7d275b958c0ee16f00f_48.mp4"
+    },
+    {
+      "id": "baxhXEpx",
+      "title": "Teri Meri (From \"Bodyguard\")",
+      "artist": "Shreya Ghoshal",
+      "actual_artists": [
+        "Shreya Ghoshal",
+        "Himesh Reshammiya",
+        "Shabbir Ahmed",
+        "Salman Khan",
+        "Kareena Kapoor Khan",
+        "Raj Babbar",
+        "Mahesh Manjrekar"
+      ],
+      "album": "Himesh Reshammiya Romantic Hit Songs",
+      "year_metadata": 2025,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/711/209c00a6a6d63d9f4b5ddf925e54ba6d_48.mp4"
+    },
+    {
+      "id": "Ua1GILsk",
+      "title": "Ishq Rang",
+      "artist": "Sonu Nigam",
+      "actual_artists": [
+        "Sonu Nigam",
+        "Aishwarya Majmudar",
+        "Jatin",
+        "Pratik",
+        "Dashrath Mewal",
+        "Siddharth",
+        "Aditya Pancholi",
+        "Padmapriya",
+        "Aunpam Kher"
+      ],
+      "album": "Beyond Love - Gujarati Romantic Songs",
+      "year_metadata": 2018,
+      "language_metadata": "gujarati",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/540/9e8077dc726bd7eb9f2a3120f0032d24_48.mp4"
+    },
+    {
+      "id": "1kC20X95",
+      "title": "Yaar Badal Na Jaana - Jhankar Beats",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Udit Narayan",
+        "Alka Yagnik",
+        "Sanjeev-Darshan",
+        "Sameer"
+      ],
+      "album": "Evergreen Romantic Songs With Jhankar Beats",
+      "year_metadata": 2017,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/732/6bfb6d970cf2dd942fbcd5352253e085_48.mp4"
+    },
+    {
+      "id": "Alez9119",
+      "title": "Sawan Aaya Hai (From \"Creature 3D\")",
       "artist": "Arijit Singh",
       "actual_artists": [
         "Arijit Singh",
-        "Jeet Gannguli",
-        "Kausar Munir"
+        "Tony Kakkar"
       ],
       "album": "Best Of Arijit Singh - Collection Of Romantic Songs",
       "year_metadata": 2025,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/840/38caf6edaa42986f783c5f7338098981_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/840/7c59b180bc627c05e88c76bef4130988_48.mp4"
     },
     {
-      "id": "7EP5gV0S",
-      "title": "Cham Cham (From \"Striker\")",
+      "id": "AEsK1LLT",
+      "title": "Der Se Hua (From \"Hum Ho Gaye Aap Ke\", Male Version)",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Nadeem-Shravan",
+        "Alka Yagnik",
+        "Sameer",
+        "Fardeen Khan",
+        "Reema Sen",
+        "Apurva Agnihotri",
+        "Suman Ranganathan",
+        "Sadashiv Amrapurkar",
+        "Suresh Oberoi",
+        "Neena Kulkarni",
+        "Mahesh Thakur",
+        "Anant Mahadevan"
+      ],
+      "album": "21 Ishq List - Bollywood Romantic Songs",
+      "year_metadata": 2017,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/357/31325d28ea89d56c31011ff5f4ca3bee_48.mp4"
+    },
+    {
+      "id": "Y2W4hH-7",
+      "title": "Yeh Fitoor Mera",
+      "artist": "Arijit Singh",
+      "actual_artists": [
+        "Arijit Singh",
+        "Amit Trivedi",
+        "Armaan Malik",
+        "Swanand Kirkire",
+        "Katrina Kaif",
+        "Aditya Roy Kapur",
+        "Tabu"
+      ],
+      "album": "Romantic Sad Songs",
+      "year_metadata": 2026,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/076/10bcf02c3e67d1075cc4cf00c17f34b2_48.mp4"
+    },
+    {
+      "id": "-vh_Tehk",
+      "title": "Binte Dil",
+      "artist": "Arijit Singh",
+      "actual_artists": [
+        "Arijit Singh",
+        "Sanjay Leela Bhansali",
+        "A.M. Turaz",
+        "Ranveer Singh"
+      ],
+      "album": "Top 20 - Romantic Songs 2018",
+      "year_metadata": 2018,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/754/24de1183a4fc5260b4886e7f6214d25b_48.mp4"
+    },
+    {
+      "id": "C3jvEdwR",
+      "title": "Teri Umeed Tera Intezar (From \"Deewana\")",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Sadhna Sargam",
+        "Nadeem-Shravan",
+        "Guru Randhawa",
+        "Nikhita Gandhi",
+        "Sameer",
+        "Rishi Kapoor",
+        "Divya Bharti"
+      ],
+      "album": "Tere Bina Dil - Bollywood Romantic Songs",
+      "year_metadata": 2016,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/184/e0b112566e06299fd15c8e7dbc018856_48.mp4"
+    },
+    {
+      "id": "ISPnOIV6",
+      "title": "Cham Cham",
       "artist": "Sonu Nigam",
       "actual_artists": [
         "Sonu Nigam",
@@ -236,239 +447,15 @@
         "Padmapriya",
         "Aunpam Kher"
       ],
-      "album": "2000'S Super Hit Romantic Songs",
-      "year_metadata": 2025,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/018/d6fee4758e7acf58a39df26b69ec51f8_48.mp4"
-    },
-    {
-      "id": "TYVJEaLg",
-      "title": "O Sanam (From \"The Killer\")",
-      "artist": "Shreya Ghoshal",
-      "actual_artists": [
-        "KK",
-        "Shreya Ghoshal",
-        "Sajid-Wajid",
-        "Jalees Sherwani",
-        "Valee",
-        "Priyanka Kothari"
-      ],
-      "album": "2000'S Super Hit Romantic Songs",
-      "year_metadata": 2025,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/018/9762ead097c0b4cbf962767663c4d35f_48.mp4"
-    },
-    {
-      "id": "IZPJ3vht",
-      "title": "Dil Ne Yeh Kaha Hain Dil Se (From \"Dhadkan\")",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Udit Narayan",
-        "Alka Yagnik",
-        "Kumar Sanu",
-        "Nadeem-Shravan",
-        "Sameer"
-      ],
-      "album": "Bahut Pyar Karte Hai - Bollywood Romantic Songs",
-      "year_metadata": 2016,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/325/3a95b6bf0ed5495931b794e447532501_48.mp4"
-    },
-    {
-      "id": "3sGyxB21",
-      "title": "Saans (From \"Jab Tak Hai Jaan\")",
-      "artist": "Shreya Ghoshal",
-      "actual_artists": [
-        "A. R. Rahman",
-        "Shreya Ghoshal",
-        "Mohit Chauhan",
-        "Gulzar",
-        "Shah Rukh Khan",
-        "Katrina Kaif"
-      ],
-      "album": "Most Searched Romantic Songs",
-      "year_metadata": 2025,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/962/53d8830bb27ea3fbbdceb6324d2e9f55_48.mp4"
-    },
-    {
-      "id": "j-5s7It0",
-      "title": "Atak Gaya - Arijit Singh",
-      "artist": "Arijit Singh",
-      "actual_artists": [
-        "Arijit Singh",
-        "Rupali Moghe",
-        "Amit Trivedi",
-        "Varun Grover",
-        "Rajkummar Rao",
-        "Bhumi Pednekar"
-      ],
-      "album": "Slow Romantic Songs",
-      "year_metadata": 2025,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/688/187904f3f7eac597aa8c6409c3044a42_48.mp4"
-    },
-    {
-      "id": "FwFUJmzG",
-      "title": "Dheere Dheere Se Meri Zindagi Mein Aana (From \"Aashiqui\")",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Kumar Sanu",
-        "Super Cassettes Industries Private Limited",
-        "Rani Malik",
-        "Anu Aggarwal"
-      ],
-      "album": "Flash Back 90'S Romantic Songs",
-      "year_metadata": 2020,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/428/f3fba2ecbea1381f968ff86ad79443f8_48.mp4"
-    },
-    {
-      "id": "ZqPoYqsH",
-      "title": "Satarangi Re",
-      "artist": "Sonu Nigam",
-      "actual_artists": [
-        "A.R. Rahman",
-        "Sonu Nigam",
-        "Kavita Krishnamurthy",
-        "Gulzar",
-        "Shah Rukh Khan",
-        "Manisha Koirala"
-      ],
-      "album": "Mujhe Tumse Mohabbat Hai - Bollywood Romantic Songs",
-      "year_metadata": 2013,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/654/5f70b5a585bb1df7ff1b8b253daf33fc_48.mp4"
-    },
-    {
-      "id": "ECCRMEr5",
-      "title": "Chand Chhupa Badal Mein (From \"Hum Dil De Chuke Sanam\")",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Udit Narayan",
-        "Alka Yagnik",
-        "Ismail Darbar",
-        "Mehboob",
-        "Ajay Devgn",
-        "Aishwariya Rai",
-        "Salman Khan"
-      ],
-      "album": "Flash Back 90'S Romantic Songs",
-      "year_metadata": 2020,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/428/11ee5fb3de17bef4f9a0df606726cbb7_48.mp4"
-    },
-    {
-      "id": "Kmyyy5hE",
-      "title": "Pal (From \"Monsoon Shootout\")",
-      "artist": "Arijit Singh",
-      "actual_artists": [
-        "Arijit Singh",
-        "Amit Kumar",
-        "Sumant Vadhera",
-        "Nawazuddin Siddiqui",
-        "Tannishtha Chatterjee",
-        "Geetanjali Thapa",
-        "Vijay Varma",
-        "Neeraj Kabi"
-      ],
-      "album": "Melodious Mood - Soft Romantic Songs",
-      "year_metadata": 2018,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/402/276b82be4de1c254e01ac8b0ebb45277_sar_48.mp4"
-    },
-    {
-      "id": "XvFnviGf",
-      "title": "Panchhi Nadiyan Pawan Ke Jhonke (From \"Refugee\")",
-      "artist": "Sonu Nigam",
-      "actual_artists": [
-        "Sonu Nigam",
-        "Alka Yagnik",
-        "Anu Malik",
-        "Javed Akhtar",
-        "Abhishek Bachchan",
-        "Kareena Kapoor Khan",
-        "Jackie Shroff",
-        "Suniel Shetty",
-        "Anupam Kher"
-      ],
-      "album": "Melodious Mood - Soft Romantic Songs",
-      "year_metadata": 2018,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/402/0f2e0832f0efc079759c25c7b96d98e6_48.mp4"
-    },
-    {
-      "id": "1Xho9i0y",
-      "title": "Maahi",
-      "artist": "Shreya Ghoshal",
-      "actual_artists": [
-        "Shreya Ghoshal",
-        "Jatin",
-        "Pratik",
-        "Dashrath Mewal"
-      ],
-      "album": "Beyond Love - Gujarati Romantic Songs",
-      "year_metadata": 2018,
-      "language_metadata": "gujarati",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/540/45873ee9a2d3ac36844a6efb64d7b5e0_48.mp4"
-    },
-    {
-      "id": "eS-NmiXU",
-      "title": "Tumhare Siva",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Udit Narayan",
-        "Nikhil Vinay",
-        "Faaiz Anwaar",
-        "Priyanshu Chatterjee",
-        "Himanshu Malik",
-        "Navneet Nishan",
-        "Rajesh Khera",
-        "Dina Pathak",
-        "Manoj Pahwa",
-        "Rakesh Bapat",
-        "Sandali Sinha"
-      ],
-      "album": "Udit Narayan Romantic Songs",
+      "album": "Romantic Songs Of Sonu Nigam",
       "year_metadata": 2015,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/365/db53d93d43857134c3e4025b72f7c61b_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/341/5e83a624f74ace4bf601e42af1d13173_48.mp4"
     },
     {
-      "id": "N9t3iKfe",
-      "title": "Aisa Deewana (From \"Dil Maange More\")",
-      "artist": "Sonu Nigam",
-      "actual_artists": [
-        "Sonu Nigam",
-        "Alka Yagnik",
-        "Himesh Reshammiya",
-        "Sameer",
-        "Shahid Kapoor",
-        "Soha Ali Khan"
-      ],
-      "album": "Himesh Reshammiya Romantic Hit Songs",
-      "year_metadata": 2025,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/711/57e2bcb30dae3b0a2e246001b91a2dc0_48.mp4"
-    },
-    {
-      "id": "XjYe9fA0",
-      "title": "Pal Pal Har Pal",
+      "id": "-zfm7WDK",
+      "title": "Pal Pal   Har Pal (From \"Lage Raho Munna Bhai\")",
       "artist": "Shreya Ghoshal",
       "actual_artists": [
         "Sonu Nigam",
@@ -480,82 +467,80 @@
         "Vidya Balan",
         "Boman Irani"
       ],
+      "album": "2000'S Super Hit Romantic Songs",
+      "year_metadata": 2025,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/018/019c9be6dd3e404d9265338a3da7e2af_48.mp4"
+    },
+    {
+      "id": "Oc1Ih8gZ",
+      "title": "Hamen Jab Se Mohabbat",
+      "artist": "Sonu Nigam",
+      "actual_artists": [
+        "Anu Malik",
+        "Sonu Nigam",
+        "Alka Yagnik",
+        "Javed Akhtar",
+        "Tabu",
+        "Akshaye Khanna",
+        "Pooja Bhatt"
+      ],
+      "album": "Ae Mere Humsafar - Bollywood Romantic Songs",
+      "year_metadata": 2013,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/687/c3f204736513fc619a02c26834522306_48.mp4"
+    },
+    {
+      "id": "KDCM-z1-",
+      "title": "Zaroorat Se Zyada",
+      "artist": "Arijit Singh",
+      "actual_artists": [
+        "Amaal Mallik",
+        "Arijit Singh",
+        "Kunaal Vermaa",
+        "Tamannaah Bhatia"
+      ],
+      "album": "Romantic Sad Songs",
+      "year_metadata": 2026,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/076/e2034640716fb6052149ab775c0304c1_48.mp4"
+    },
+    {
+      "id": "8YcSriC9",
+      "title": "Falak Tak (From \"Tashan\")",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Vishal & Shekhar",
+        "Udit Narayan",
+        "Mahalakshmi Iyer",
+        "Kausar Munir"
+      ],
+      "album": "Most Searched Romantic Songs",
+      "year_metadata": 2025,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/962/1b6370e2240be7e44cf50d8e57382d10_48.mp4"
+    },
+    {
+      "id": "0p5KdHcT",
+      "title": "Tere Bin",
+      "artist": "Sonu Nigam",
+      "actual_artists": [
+        "Sonu Nigam",
+        "Pritam",
+        "Kumaar",
+        "Ajay Devgn",
+        "Emraan Hashmi",
+        "Omi Vaidya"
+      ],
       "album": "Romantic Songs Of Sonu Nigam",
       "year_metadata": 2015,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/341/cd41db53ed33099c84e5fd1d56254c7b_48.mp4"
-    },
-    {
-      "id": "DN01_iWw",
-      "title": "Jiya Pyar Maange Jiya (From \"Aasmaan Se Ooncha\")",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Sadhna Sargam",
-        "Rajesh Roshan",
-        "Udit Narayan",
-        "Alka Yagnik",
-        "Indeevar",
-        "Akshay Kumar",
-        "Suniel Shetty",
-        "Shilpa Shetty"
-      ],
-      "album": "Tere Bina Dil - Bollywood Romantic Songs",
-      "year_metadata": 2016,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/184/4f04942aab017a880ee615712e7be280_48.mp4"
-    },
-    {
-      "id": "kPzZc2KX",
-      "title": "Paa Liya Hain Pyar Tera (From \"Kyo Kii Main Jhuth Nahin Bolta\")",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Udit Narayan",
-        "Alka Yagnik",
-        "Anand Raaj Anand",
-        "Dev Kohli",
-        "Govinda"
-      ],
-      "album": "Govinda Best Romantic Songs",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/205/f955bcc60b1b959e2d3191177f3ed090_48.mp4"
-    },
-    {
-      "id": "se_Dl4kb",
-      "title": "Tere Bina Dil (From \"Deewana Mastana\")",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Udit Narayan",
-        "Vinod Rathod",
-        "Alka Yagnik",
-        "Laxmikant - Pyarelal",
-        "Anand Bakshi",
-        "Salman Khan",
-        "Bhoomika Chawla"
-      ],
-      "album": "Tere Bina Dil - Bollywood Romantic Songs",
-      "year_metadata": 2016,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/184/cb1a8da3842202ee3cae1cdf78600386_48.mp4"
-    },
-    {
-      "id": "1jgzDXzW",
-      "title": "Tose Naina (From \"Mickey Virus\")",
-      "artist": "Arijit Singh",
-      "actual_artists": [
-        "Arijit Singh",
-        "Hanif Shaikh"
-      ],
-      "album": "Best Of Arijit Singh - Collection Of Romantic Songs",
-      "year_metadata": 2025,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/840/8a1bb6d55b671a36ab14f0b7b320c7f9_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/341/efaafd41ffc6922c27d3fe427069e92a_48.mp4"
     }
   ],
   "audit": {
@@ -589,8 +574,8 @@
     "Alka Yagnik": {
       "total": 80,
       "duplicate": 62,
-      "accepted": 13,
-      "mood_unverified": 5
+      "accepted": 12,
+      "mood_unverified": 6
     },
     "Sonu Nigam": {
       "total": 80,
