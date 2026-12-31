@@ -6,26 +6,321 @@
   "playlist_count": 30,
   "songs": [
     {
-      "id": "7plAm753",
-      "title": "Jis Din Teri Meri Baat Nahin Hoti",
-      "artist": "Anuradha Paudwal",
+      "id": "hHBO1a_c",
+      "title": "Ab Hain Neend Kise Ab Hain Chain Kahan",
+      "artist": "Kumar Sanu",
       "actual_artists": [
-        "Udit Narayan",
-        "Anuradha Paudwal",
-        "Nikhil-Vinay",
+        "Kumar Sanu",
+        "Alka Yagnik",
+        "Nadeem-Shravan",
         "Sameer",
-        "Aftab Shivdasani",
-        "Gracy Singh"
+        "Shah Rukh Khan",
+        "Raveena Tandon"
       ],
-      "album": "Muskaan",
-      "year_metadata": 2003,
+      "album": "Zamaana Deewana (Original Motion Picture Soundtrack)",
+      "year_metadata": 1995,
       "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/555/91e5d8db58c7da0fd1764e19457ec585_48.mp4"
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/668/41d1ddca218c84fdc4dfbbebf4c89887_48.mp4"
     },
     {
-      "id": "JD_f27bq",
-      "title": "Tu Meri Zindagi Hai",
+      "id": "AB4LKSgs",
+      "title": "Odh Li Chunariya Tere Naam Ki (From \"Pyaar Kiya To Darna Kya\")",
+      "artist": "Alka Yagnik",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Alka Yagnik",
+        "Himesh Reshammiya",
+        "Sudhakar Sharma"
+      ],
+      "album": "90S Love Songs",
+      "year_metadata": 2022,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/251/7d043aff5141cb9ee3e8019553056280_48.mp4"
+    },
+    {
+      "id": "OLKUDvSp",
+      "title": "O Yaara Kaisi Hai Teri Bewafai (Duet) (Jhankar Beats)",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Kavita Krishanmurthy",
+        "Shyam",
+        "Surender",
+        "Gauhar Kanpuri"
+      ],
+      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
+      "year_metadata": 2017,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/330/d6fa1c75c29fe8b50db4f7fed8f369e4_48.mp4"
+    },
+    {
+      "id": "-c8o1tUg",
+      "title": "Hui Aankh Nam",
+      "artist": "Anuradha Paudwal",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Super Cassettes Industries Private Limited",
+        "Nawab Arzoo",
+        "Mohsin Khan",
+        "Varsha Usgaonkar"
+      ],
+      "album": "Saathi",
+      "year_metadata": 1991,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/051/51445d9b5fcf9c39fff4f1d292a3940e_48.mp4"
+    },
+    {
+      "id": "KeWmxOsG",
+      "title": "Main Tujhse Aise Milun (From \"Judaai\")",
+      "artist": "Alka Yagnik",
+      "actual_artists": [
+        "Alka Yagnik",
+        "Abhijeet",
+        "Nadeem",
+        "Shravan",
+        "Kumar Sanu",
+        "Sameer",
+        "Govinda"
+      ],
+      "album": "90's Heart Warming Songs, Vol. 2",
+      "year_metadata": 2018,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/668/153fcc8fa820776878b118158603c778_48.mp4"
+    },
+    {
+      "id": "PgIkZaQ0",
+      "title": "Mausam (From \"Jaanwar\")",
+      "artist": "Alka Yagnik",
+      "actual_artists": [
+        "Alka Yagnik",
+        "Manhar Udhas",
+        "Anand",
+        "Milind",
+        "Kumar Sanu",
+        "Sameer",
+        "Govinda"
+      ],
+      "album": "90's Heart Warming Songs, Vol. 2",
+      "year_metadata": 2018,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/668/af9c2abe5f6bfdf55d9fc409878154cb_48.mp4"
+    },
+    {
+      "id": "zPveQaXu",
+      "title": "Dekha Hai Pehli Baar Duet (From \"Saajan\")",
+      "artist": "Alka Yagnik",
+      "actual_artists": [
+        "Alka Yagnik",
+        "S P Balasubramaniam",
+        "Nadeem-Shravan",
+        "S. P. Balasubrahmanyam",
+        "Sameer",
+        "Madhuri Dixit",
+        "Salman Khan",
+        "Lawrence D'Souza"
+      ],
+      "album": "Bollywood Moments",
+      "year_metadata": 2026,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/451/7310bb4628f14adeb15522dca0729516_48.mp4"
+    },
+    {
+      "id": "u_5hazcE",
+      "title": "Dhak Dhak Karne Laga (From \"Beta\")",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Udit Narayan",
+        "Anand-Milind",
+        "Sameer"
+      ],
+      "album": "Flash Back 90'S Romantic Songs",
+      "year_metadata": 2020,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/428/941ac8ecd6703f6a02cc0804c151104b_48.mp4"
+    },
+    {
+      "id": "OGdwSivz",
+      "title": "Dil Kehta Hai",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Alka Yagnik",
+        "Anu Malik",
+        "Majrooh Sultanpuri",
+        "Aamir Khan",
+        "Paresh Rawal",
+        "Manisha Koirala",
+        "Deven Verma",
+        "Master Adil",
+        "Tanvi Azmi"
+      ],
+      "album": "Akele Hum Akele Tum",
+      "year_metadata": 1995,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/439/3b36d2ecd957b9aaacf5fa698be43efc_48.mp4"
+    },
+    {
+      "id": "r_Bx8bxm",
+      "title": "Dilbar Dilbar (Remix)",
+      "artist": "Alka Yagnik",
+      "actual_artists": [
+        "Alka Yagnik",
+        "Super Cassettes Industries Private Limited",
+        "Sameer"
+      ],
+      "album": "Dilbar Remix",
+      "year_metadata": 1999,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/738/9f2d4a5d72bda591ac10c5818feb88f9_48.mp4"
+    },
+    {
+      "id": "EdUPg9G9",
+      "title": "Mujhe Neend Na Aaye (From \"Dil\")",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Udit Narayan",
+        "Anand-Milind",
+        "Sameer",
+        "Aamir Khan"
+      ],
+      "album": "90S Love Songs",
+      "year_metadata": 2022,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/251/373bbf98b6bf1e4be86a35c2dd4ae2df_48.mp4"
+    },
+    {
+      "id": "sEbLDkP8",
+      "title": "Us Ladki Pe Dil Aaya",
+      "artist": "Anuradha Paudwal",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Kumar Sanu",
+        "Anand-Milind",
+        "Praveen Bhardwaj",
+        "Dia Mirza",
+        "Raqesh Bapat"
+      ],
+      "album": "Naam Gum Jaayega",
+      "year_metadata": 2004,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/204/bc996b333db790eae643eb4df36aadae_48.mp4"
+    },
+    {
+      "id": "aq84a-Ge",
+      "title": "Main Yahaan Hoon",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Madan Mohan",
+        "Udit Narayan",
+        "Javed Akhtar",
+        "Shah Rukh Khan",
+        "Rani Mukerji",
+        "Preity Zinta"
+      ],
+      "album": "Veer-Zaara",
+      "year_metadata": 2004,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/313/ffb5687a390400a116c54c61d30310e0_48.mp4"
+    },
+    {
+      "id": "-vNMHZD1",
+      "title": "Pehli Pehli Baar Mohabbat Ki Hai",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Alka Yagnik",
+        "Super Cassettes Industries Private Limited",
+        "Sameer",
+        "Sanjay Kapoor",
+        "Priya Gill"
+      ],
+      "album": "Sirf Tum",
+      "year_metadata": 1999,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/318/ce90eb0ea34ddcdb70948c179f6bcba5_48.mp4"
+    },
+    {
+      "id": "V8qYAbsx",
+      "title": "Tu Cheez Badi Hain Mast Mast - Jhankar Beats",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Kavita Krishnamurthy",
+        "Udit Narayan",
+        "Viju Shah",
+        "Anand Bakshi",
+        "Urmila Matondkar",
+        "Govinda"
+      ],
+      "album": "90s Evergreen Romantic Songs With Jhankar Beats",
+      "year_metadata": 2017,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/230/8298725c3441a2a5d2c152948678729a_48.mp4"
+    },
+    {
+      "id": "sRyOdaw7",
+      "title": "Aankh Hai Bhari Bhari (Male Version) (Jhankar Beats)",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Nadeem",
+        "Shravan",
+        "Udit Narayan",
+        "Alka Yagnik",
+        "Sameer",
+        "Fardeen Khan",
+        "Reema Sen",
+        "Apurva Agnihotri",
+        "Suman Ranganathan",
+        "Sadashiv Amrapurkar",
+        "Suresh Oberoi",
+        "Neena Kulkarni",
+        "Mahesh Thakur",
+        "Anant Mahadevan"
+      ],
+      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
+      "year_metadata": 2017,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/330/54a08ea933c2a5753c45c5a7e30bbc76_48.mp4"
+    },
+    {
+      "id": "mnyjAhAa",
+      "title": "Mujhe Neend Na Aaye",
+      "artist": "Anuradha Paudwal",
+      "actual_artists": [
+        "Anand-Milind",
+        "Udit Narayan",
+        "Anuradha Paudwal",
+        "Sameer",
+        "Aamir Khan",
+        "Madhuri Dixit"
+      ],
+      "album": "Dil",
+      "year_metadata": 1990,
+      "language_metadata": "hindi",
+      "evidence": "90s_catalog_year",
+      "audio_url": "https://aac.saavncdn.com/531/bd5ceccae9988389d34b3d667e468c26_48.mp4"
+    },
+    {
+      "id": "XcmjsB01",
+      "title": "Main Duniya Bhula Doonga",
       "artist": "Anuradha Paudwal",
       "actual_artists": [
         "Anuradha Paudwal",
@@ -38,507 +333,233 @@
       "year_metadata": 1993,
       "language_metadata": "hindi",
       "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/341/bdcd1e6971fb1628fe425b659ab18261_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/341/2df1ee66d8e23a2333f88b63e3934d78_48.mp4"
     },
     {
-      "id": "1eE76ULp",
-      "title": "Hum Do Premi",
+      "id": "oG9Vex3t",
+      "title": "Dekha Hai Pehli Baar (From \"Saajan\")",
       "artist": "Alka Yagnik",
       "actual_artists": [
-        "Kumar Sanu",
+        "S.P. Balasubramaniam",
         "Alka Yagnik",
-        "Sudhakar Sharma",
-        "Govinda"
-      ],
-      "album": "90s Popular Love Songs",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/124/155e726aa1fe6ccec4460c22bff3ad2a_48.mp4"
-    },
-    {
-      "id": "XxHFXSaA",
-      "title": "Ek Nigah Mein - Jhankar Beats",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Alisha Chinai",
-        "Kumar Sanu",
-        "Anu Malik",
-        "Zafar Gorakhpuri"
-      ],
-      "album": "90s Evergreen Romantic Songs With Jhankar Beats",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/230/e852ca07aafc8df3137a9d3a4bc4836a_48.mp4"
-    },
-    {
-      "id": "9cCPZgWV",
-      "title": "Dilbar Dilbar",
-      "artist": "Alka Yagnik",
-      "actual_artists": [
-        "Alka Yagnik",
-        "Super Cassettes Industries Private Limited",
-        "Sameer",
-        "Sushmita Sen",
-        "Sanjay Kapoor"
-      ],
-      "album": "Sirf Tum",
-      "year_metadata": 1999,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/318/e9df3d6347f65bae53b368c2202a5a5c_48.mp4"
-    },
-    {
-      "id": "si7OrA5u",
-      "title": "Pehli Baar Dil Yun - Jhankar Beats",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Alka Yagnik",
-        "Kumar Sanu",
         "Nadeem-Shravan",
+        "Kumar Sanu",
+        "S. P. Balasubrahmanyam",
         "Sameer",
-        "Raaj Kumar",
-        "Meena Kumari"
+        "Madhuri Dixit",
+        "Sanjay Dutt"
       ],
-      "album": "90s Evergreen Romantic Songs With Jhankar Beats",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/230/bd5bc7352c79e1723ed299b2ce8c8f79_48.mp4"
-    },
-    {
-      "id": "5Mq9NCo1",
-      "title": "Jai Ganesh Jai Ganesh Deva",
-      "artist": "Anuradha Paudwal",
-      "actual_artists": [
-        "Super Cassettes Industries Private Limited",
-        "Anuradha Paudwal",
-        "Traditional"
-      ],
-      "album": "Om Jai Jagdish Hare-Aarti Sangrah",
-      "year_metadata": 2001,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/449/03ac0e24e9ff305971a2aa1e8953f01a_48.mp4"
-    },
-    {
-      "id": "crT1PUSg",
-      "title": "Kya Karte They Sajna (From \"Lal Dupatta Malmal Ka\")",
-      "artist": "Anuradha Paudwal",
-      "actual_artists": [
-        "Majrooh Sultanpuri",
-        "Anand-Milind",
-        "Udit Narayan",
-        "Anuradha Paudwal",
-        "Prashmita Paul",
-        "Jai Dhir",
-        "Yoki",
-        "Veverly Wheeler"
-      ],
-      "album": "Bollywood Classic Hits",
+      "album": "Yaadon Ki Baarat",
       "year_metadata": 2026,
       "language_metadata": "hindi",
       "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/066/c899fb3ab76b9c7773cba6f44077d080_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/400/b9fec770c2d4f6cb37770e72ee937f13_48.mp4"
     },
     {
-      "id": "GOk70Nnu",
-      "title": "O Rabba (Jhankar Beats)",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Udit Narayan",
-        "Sapna Awasthi",
-        "Nadeem",
-        "Shravan",
-        "Sameer"
-      ],
-      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/330/de06cee5e512833fb19a314bcdb598c7_48.mp4"
-    },
-    {
-      "id": "9HwV8LFf",
-      "title": "Dil Hai Ke Manta Nahin (From \"Dil Hai Ke Manta Nahin\")",
-      "artist": "Anuradha Paudwal",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Kumar Sanu",
-        "Super Cassettes Industries Private Limited",
-        "Faaiz Anwar"
-      ],
-      "album": "World Music Day Special 90'S Super Hit Romantic Songs",
-      "year_metadata": 2025,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/372/3591e5a2a268565f1b59375683c9a270_48.mp4"
-    },
-    {
-      "id": "FjVhMFgb",
-      "title": "Hum Tumhare Hain Sanam (From \"Hum Tumhare Hain Sanam\")",
-      "artist": "Anuradha Paudwal",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Udit Narayan",
-        "Nikhil-Vinay",
-        "Sameer",
-        "Aishwarya Rai Bachchan",
-        "Amitabh Bachchan",
-        "Shah Rukh Khan",
-        "Uday Chopra",
-        "Shamita Shetty",
-        "Jugal Hansraj",
-        "Kim Sharma",
-        "Jimmy Sheirgill",
-        "Preeti Jhangiani",
-        "Aishwarya Rai"
-      ],
-      "album": "Shah Rukh Khan Romance & Rhythm",
-      "year_metadata": 2025,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/199/c68d48362c490ce8f42035bc434d79d9_48.mp4"
-    },
-    {
-      "id": "vT0uV-V5",
-      "title": "Tu Meri Zindagi Hai (From \"Aashiqui\")",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Kumar Sanu",
-        "Star Max",
-        "Super Cassettes Industries Private Limited",
-        "Sameer",
-        "Anu Aggarwal"
-      ],
-      "album": "90'S Super Hit Love Songs",
-      "year_metadata": 2025,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/493/e40b2c30464329d90ffcc5dcbf2aee90_48.mp4"
-    },
-    {
-      "id": "IQpMPwyE",
-      "title": "Dil Jab Se Toot Gaya (Duet) (Jhankar Beats)",
-      "artist": "Alka Yagnik",
-      "actual_artists": [
-        "Pankaj Udhas",
-        "Alka Yagnik",
-        "Nadeem",
-        "Shravan",
-        "Sameer",
-        "Tamannaah Bhatia"
-      ],
-      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/330/952d72aa011ec6c20c82d3c4f5c79e92_48.mp4"
-    },
-    {
-      "id": "gviutCoV",
-      "title": "O Rabba Koi To Bataye",
-      "artist": "Anuradha Paudwal",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Suresh Wadkar",
-        "Anand-Milind",
-        "Santosh Anand",
-        "Jackie Shroff",
-        "Madhuri Dixit"
-      ],
-      "album": "Sangeet",
-      "year_metadata": 1991,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/600/d25b024fec3c44373cd8b20de4b7d203_48.mp4"
-    },
-    {
-      "id": "BbB1Kj7p",
-      "title": "Tere Bina Dil (From \"Deewana Mastana\")",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Udit Narayan",
-        "Vinod Rathod",
-        "Alka Yagnik",
-        "Laxmikant",
-        "Pyarelal",
-        "Anand Bakshi"
-      ],
-      "album": "90's Heart Warming Songs, Vol. 2",
-      "year_metadata": 2018,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/668/c2c2300a7642ab477c8c3be0fe994a91_48.mp4"
-    },
-    {
-      "id": "PNHIkJPr",
-      "title": "Dil To Pagal Hai",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Uttam Singh",
-        "Lata Mangeshkar",
-        "Udit Narayan",
-        "Anand Bakshi",
-        "Shah Rukh Khan",
-        "Madhuri Dixit",
-        "Akshay Kumar",
-        "Karisma Kapoor",
-        "Deven Verma",
-        "Farida Jalal",
-        "Aruna Irani"
-      ],
-      "album": "Dil To Pagal Hai",
-      "year_metadata": 1997,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/410/b5be2bac8157611cc97d399cf27a5783_48.mp4"
-    },
-    {
-      "id": "hHgVYWxm",
-      "title": "Bole Kya Payal",
-      "artist": "Alka Yagnik",
-      "actual_artists": [
-        "Alka Yagnik",
-        "Sudhakar Sharma",
-        "Govinda"
-      ],
-      "album": "90s Popular Love Songs",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/124/76656976777bac26aad4a7499e055ed3_48.mp4"
-    },
-    {
-      "id": "cdSCkggE",
-      "title": "Tujhse Bichhad Kar Znda Hain",
-      "artist": "Anuradha Paudwal",
-      "actual_artists": [
-        "Anand-Milind",
-        "Anuradha Paudwal",
-        "Salahuddin Pervez",
-        "Saeed Jaffrey",
-        "Sushma Seth"
-      ],
-      "album": "Yaadon Ke Mausam",
-      "year_metadata": 1990,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/334/b75f926edc14098b660aa5837da1e458_48.mp4"
-    },
-    {
-      "id": "cf9LsEhU",
-      "title": "Koyal Si Teri Boli",
-      "artist": "Anuradha Paudwal",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Udit Narayan",
-        "Anand-Milind",
-        "Sameer",
-        "Anil Kapoor",
-        "Madhuri Dixit",
-        "Aruna Irani",
-        "Anupam Kher"
-      ],
-      "album": "Beta",
-      "year_metadata": 1991,
-      "language_metadata": "hindi",
-      "evidence": "90s_catalog_year",
-      "audio_url": "https://aac.saavncdn.com/055/72427d38960acd08e8b7b860af4ed867_48.mp4"
-    },
-    {
-      "id": "BXc2lqbF",
-      "title": "Hum Tum Pe Marte Hain (From \"Hum Tumpe Marte Hain\")",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Lata Mangeshkar",
-        "Udit Narayan",
-        "Uttam Singh",
-        "Anand Bakshi",
-        "Govinda"
-      ],
-      "album": "90S Love Songs",
-      "year_metadata": 2022,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/251/55e48609b588da8c047cc287246335d9_48.mp4"
-    },
-    {
-      "id": "u0ZrXheF",
-      "title": "Mera Dil Bhi Kitna Pagal Hai (From \"Saajan\")",
+      "id": "TxVKK7TY",
+      "title": "Dil Kisi Aur Per Nahi Aata",
       "artist": "Kumar Sanu",
       "actual_artists": [
         "Kumar Sanu",
+        "Kavita Krishnamurthy",
+        "Anu Malik",
+        "Upasana Mehta",
+        "Bhanwar Mali Sojat"
+      ],
+      "album": "Love Songs 90s",
+      "year_metadata": 2026,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/855/bee2893b1f62cb34cfe162f26f1101c2_48.mp4"
+    },
+    {
+      "id": "glyVjApk",
+      "title": "O Lal Dupatte Wali (From \"Aankhen\")",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Sudesh Bhosle",
+        "Kavita Krishnamurthy",
         "Alka Yagnik",
-        "Nadeem",
-        "Shravan",
-        "S. P. Balasubrahmanyam",
-        "Sameer",
-        "Preity Zinta",
-        "Jimmy Sheirgill"
+        "Bappi Lahiri",
+        "Vishal Dadlani",
+        "KK",
+        "Shankar Mahadevan",
+        "Neeti Mohan",
+        "Indeevar",
+        "Govinda"
       ],
       "album": "90's Heart Warming Songs !!",
       "year_metadata": 2018,
       "language_metadata": "hindi",
       "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/005/189e4b56cbf0fb6f8a625155359b263e_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/005/18860bf02382fb728f7dd249cb20b492_48.mp4"
     },
     {
-      "id": "ALDWwuwj",
-      "title": "Jai Ganesh Deva",
-      "artist": "Anuradha Paudwal",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Arun Paudwal",
-        "Traditional",
-        "Jackie Shroff",
-        "Neelam"
-      ],
-      "album": "Aarti Vol-3",
-      "year_metadata": 1989,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/065/87a83bb858ca77c6ab12e02f0be7e6c9_48.mp4"
-    },
-    {
-      "id": "8t_avgF1",
-      "title": "Kaash Tum Mujhse Ek Baar (Jhankar Beats)",
+      "id": "C9f1cpl_",
+      "title": "Pehli Pehli Baar Mohabbat Ki Hai (From \"Sirf Tum\")",
       "artist": "Kumar Sanu",
       "actual_artists": [
         "Kumar Sanu",
-        "Nadeem",
-        "Shravan",
-        "Sameer"
-      ],
-      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/330/7ddfe597a43b27bfea463500a4e37211_48.mp4"
-    },
-    {
-      "id": "-heIUc8v",
-      "title": "Dil Mein Mohabbat Hai - Jhankar Beats",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
         "Alka Yagnik",
-        "Kumar Sanu",
-        "Nadeem-Shravan",
-        "Sameer",
-        "Govinda"
-      ],
-      "album": "90s Evergreen Romantic Songs With Jhankar Beats",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/230/a7866917cb62a40f94fd9c730ce60f5c_48.mp4"
-    },
-    {
-      "id": "qe9medRa",
-      "title": "Na Pyar Kiye Na Iqrar Kiye (From \"Platform\")",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Udit Narayan",
-        "Sadhana Sargam",
-        "Anand",
-        "Milind",
-        "Anuradha Paudwal",
-        "Sameer",
-        "Govinda"
-      ],
-      "album": "90's Heart Warming Songs, Vol. 2",
-      "year_metadata": 2018,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/668/fe21cedc4ceee4272be76553ee1e0e53_48.mp4"
-    },
-    {
-      "id": "flLlwxXv",
-      "title": "Main Tujhse Aise Milun - Jhankar Beats",
-      "artist": "Alka Yagnik",
-      "actual_artists": [
-        "Alka Yagnik",
-        "Abhijeet",
-        "Nadeem-Shravan",
-        "Sameer"
-      ],
-      "album": "90s Evergreen Romantic Songs With Jhankar Beats",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/230/bd28c4262ffc7710bd29347845692259_48.mp4"
-    },
-    {
-      "id": "ltTc2Zbo",
-      "title": "For Ever N Ever (From \"Zamaana Deewana\")",
-      "artist": "Alka Yagnik",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Alka Yagnik",
-        "Nadeem",
-        "Shravan",
-        "Udit Narayan",
-        "Sameer",
-        "Govinda"
-      ],
-      "album": "90's Heart Warming Songs, Vol. 2",
-      "year_metadata": 2018,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/668/286ba9e5599773010ccda42cad287a1d_48.mp4"
-    },
-    {
-      "id": "OvigJTSX",
-      "title": "Kaash Kahin Aisa Hota (Jhankar Beats)",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Viju Shah",
-        "Anand Bakshi"
-      ],
-      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/330/1ade669f9b2b1a56cc4a09fb9982c423_48.mp4"
-    },
-    {
-      "id": "lZHG-3io",
-      "title": "Mera Dil Tere Liye (From \"Aashiqui\")",
-      "artist": "Udit Narayan",
-      "actual_artists": [
-        "Anuradha Paudwal",
-        "Udit Narayan",
-        "Kamakshi Rai",
-        "Neha Karode",
         "Super Cassettes Industries Private Limited",
         "Sameer",
-        "Anu Aggarwal"
+        "Priya Gill",
+        "Deepshikha Nagpal",
+        "Gurdas Maan"
       ],
-      "album": "Tune Of 90'S - Super Hit 90'S Love Songs",
-      "year_metadata": 2019,
+      "album": "90S Love Songs",
+      "year_metadata": 2022,
       "language_metadata": "hindi",
       "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/009/0c3d23178ab4da24a25bc6eccb9a209c_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/251/77bb7371e2817fa952fb88ecf48e4b3a_48.mp4"
     },
     {
-      "id": "__4zazn2",
-      "title": "Kya Karte They Sajna (From \"Lal Dupatta Malmal Ka\")",
+      "id": "AavAg6QF",
+      "title": "Yeh Dharti Chand Sitare (From \"Kurbaan\")",
       "artist": "Udit Narayan",
       "actual_artists": [
-        "Udit Narayan",
         "Anuradha Paudwal",
+        "Udit Narayan",
         "Anand-Milind",
-        "Majrooh Sultanpuri",
-        "Veverly Wheeler"
+        "Sameer",
+        "Aamir Khan"
       ],
       "album": "90'S Super Hit Love Songs",
       "year_metadata": 2025,
       "language_metadata": "hindi",
       "evidence": "year_unknown_or_other_not_rejected",
-      "audio_url": "https://aac.saavncdn.com/493/03f49a64c47c0b1167237c714774d405_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/493/edc5754a11f07a1857953361abd8131f_48.mp4"
+    },
+    {
+      "id": "8vV1C3ex",
+      "title": "Jeeye To Jeeye Kaise (Jhankar Beats)",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "S P Balasubramaniam",
+        "Anuradha Paudwal",
+        "Nadeem",
+        "Shravan",
+        "Sameer"
+      ],
+      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
+      "year_metadata": 2017,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/330/a21f58a30dd14b27009f892d65294e33_48.mp4"
+    },
+    {
+      "id": "lSKprNBG",
+      "title": "Mile Tum Se Bichhad Ke Hum (Jhankar Beats)",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Kavita Krishanmurthy",
+        "Alka Yagnik",
+        "Nadeem",
+        "Shravan",
+        "Mika Singh",
+        "Sachin-Jigar",
+        "Anwar Sagar",
+        "Rajkummar Rao",
+        "Shraddha Kapoor",
+        "Pankaj Tripathi",
+        "Aparshakti Khurana",
+        "Abhishek Banerjee"
+      ],
+      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
+      "year_metadata": 2017,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/330/e05b99c26f5ad737438b64ae363bbf96_48.mp4"
+    },
+    {
+      "id": "Al4zpKSJ",
+      "title": "Agar Aasman Tak Mere Haath Jaate (From \"Meherbaan\")",
+      "artist": "Anuradha Paudwal",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Sonu Nigam",
+        "Dilip Sen-Sameer Sen",
+        "Rani Malik"
+      ],
+      "album": "90S Love Songs",
+      "year_metadata": 2022,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/251/7c9843c8ef55a73d71bde3d8245baff2_48.mp4"
+    },
+    {
+      "id": "2fxrWwwV",
+      "title": "Nazar Ke Samne",
+      "artist": "Anuradha Paudwal",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Kumar Sanu",
+        "Super Cassettes Industries Private Limited",
+        "Sameer",
+        "Rahul Roy",
+        "Anu Aggarwal"
+      ],
+      "album": "Aashiqui",
+      "year_metadata": 1989,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/088/772e592f069417448dc9fc5a4edbadd3_48.mp4"
+    },
+    {
+      "id": "1jZ0R20-",
+      "title": "Nazar Ke Samne (From \"Aashiqui\")",
+      "artist": "Anuradha Paudwal",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Kumar Sanu",
+        "Super Cassettes Industries Private Limited",
+        "Sameer",
+        "Anu Aggarwal"
+      ],
+      "album": "Flash Back 90'S Romantic Songs",
+      "year_metadata": 2020,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/428/4711a2c018da840a859ebfc7a3df6b4c_48.mp4"
+    },
+    {
+      "id": "5w_TSd3R",
+      "title": "Mat Ro Mere Dil (From \"Aayee Milan Ki Raat\")",
+      "artist": "Udit Narayan",
+      "actual_artists": [
+        "Anuradha Paudwal",
+        "Udit Narayan",
+        "Anand-Milind",
+        "Majrooh Sultanpuri",
+        "Aamir Khan"
+      ],
+      "album": "90'S Best Sad Songs",
+      "year_metadata": 2023,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/422/d2c27dcf4f83a8b7e195c34d77b3cd6a_48.mp4"
+    },
+    {
+      "id": "WnWsjIuT",
+      "title": "Mujhe Pyar Hua Allah Miya - Jhankar Beats",
+      "artist": "Alka Yagnik",
+      "actual_artists": [
+        "Alka Yagnik",
+        "Abhijeet",
+        "Bhai Harvinder Singh Ji",
+        "Nadeem-Shravan",
+        "Sameer",
+        "Sushmita Sen",
+        "Govinda"
+      ],
+      "album": "90s Evergreen Romantic Songs With Jhankar Beats",
+      "year_metadata": 2017,
+      "language_metadata": "hindi",
+      "evidence": "year_unknown_or_other_not_rejected",
+      "audio_url": "https://aac.saavncdn.com/230/b48d2839845f2685da67b158a08f5d17_48.mp4"
     }
   ],
   "audit": {
@@ -555,8 +576,8 @@
     },
     "Alka Yagnik": {
       "total": 74,
-      "duplicate": 51,
-      "accepted": 23
+      "duplicate": 48,
+      "accepted": 26
     },
     "Anuradha Paudwal": {
       "total": 80,
