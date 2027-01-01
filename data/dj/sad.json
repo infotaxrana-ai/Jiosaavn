@@ -6,55 +6,47 @@
   "playlist_count": 30,
   "songs": [
     {
-      "id": "NiYH647n",
-      "title": "Jaane Dil Mein",
-      "artist": "Sonu Nigam",
+      "id": "AHEaBkDo",
+      "title": "Bairiya (Trending Version)",
+      "artist": "Arijit Singh",
       "actual_artists": [
-        "Rahul Sharma",
-        "Lata Mangeshkar",
-        "Sonu Nigam",
-        "Anand Bakshi",
-        "Krishan Kumar Dua"
+        "Amitabh Bhattacharya",
+        "Goldie Sohel",
+        "Arijit Singh",
+        "Pawni Pandey",
+        "Ranbir Kapoor",
+        "Anushka Sharma",
+        "Aishwarya Rai Bachchan"
       ],
-      "album": "Tears In Love - 10 Sad Songs",
+      "album": "Arijit Singh - Sad Love Songs",
+      "year_metadata": 2024,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/245/5577d3914fef42e7db69f6d562490a1f_48.mp4"
+    },
+    {
+      "id": "VtVid79Q",
+      "title": "Tum Itna Jo Muskura (From \"Arth\")",
+      "artist": "Jagjit Singh",
+      "actual_artists": [
+        "Jagjit Singh",
+        "Kaifi Azmi",
+        "Shabana Azmi",
+        "Rajkiran"
+      ],
+      "album": "Hamari Adhuri Kahani Sad Songs",
       "year_metadata": 2015,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/135/12b1059c66f2b20aab5ed91d99f8090f_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/388/90418ecbf89cfa787fe2c78318a3f3d4_48.mp4"
     },
     {
-      "id": "lSKprNBG",
-      "title": "Mile Tum Se Bichhad Ke Hum (Jhankar Beats)",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Kavita Krishanmurthy",
-        "Alka Yagnik",
-        "Nadeem",
-        "Shravan",
-        "Mika Singh",
-        "Sachin-Jigar",
-        "Anwar Sagar",
-        "Rajkummar Rao",
-        "Shraddha Kapoor",
-        "Pankaj Tripathi",
-        "Aparshakti Khurana",
-        "Abhishek Banerjee"
-      ],
-      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/330/e05b99c26f5ad737438b64ae363bbf96_48.mp4"
-    },
-    {
-      "id": "FPcMGzgf",
-      "title": "Janam Janam (From \"Dilwale\")",
+      "id": "-zYADEHm",
+      "title": "Daayre (From \"Dilwale\")",
       "artist": "Arijit Singh",
       "actual_artists": [
         "Pritam",
         "Arijit Singh",
-        "Antara Mitra",
         "Amitabh Bhattacharya",
         "Shah Rukh Khan",
         "Kajol",
@@ -65,107 +57,313 @@
       "year_metadata": 2024,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/245/88f6c9cdff1a885b9abb49b2f9439ab4_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/245/c2391ba638b35d18a409f50d0eecd9b6_48.mp4"
     },
     {
-      "id": "YT_xrUmc",
-      "title": "Tu Pyar Hai Kisi Aur Ka (From \"Dil Hai Ke Manta Nahin\")",
+      "id": "SzFnb8ij",
+      "title": "Shamne Jar Dekha Pai (Sad) (From \"Dil\")",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Laxmikant Roy",
+        "Anand-Milind",
+        "Kumar Sanu",
+        "Kavita Krishnamurthy",
+        "Ayub Khan",
+        "Ayesha Jhulka"
+      ],
+      "album": "Bangla Nostalgic Sad Songs Collection",
+      "year_metadata": 2026,
+      "language_metadata": "bengali",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/240/7e9553e4f4e5053f22a4e8070880c80d_48.mp4"
+    },
+    {
+      "id": "-pMrdb8Q",
+      "title": "Kaash Kabhi Aisa Hota (From \"Mohra\")",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Viju Shah",
+        "Kavita Krishnamurthy",
+        "Alka Yagnik",
+        "Anand Bakshi",
+        "Ayub Khan",
+        "Samyukta",
+        "Roshni Jaffrey"
+      ],
+      "album": "Dard-e-Dil - Bollywood Sad Songs",
+      "year_metadata": 2016,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/217/5db4b9853d998c5de38bd62401f8385b_48.mp4"
+    },
+    {
+      "id": "GMOnq2Nn",
+      "title": "Jaan Nisaar (Arijit)",
+      "artist": "Arijit Singh",
+      "actual_artists": [
+        "Arijit Singh",
+        "Amit Trivedi",
+        "Dhanda Nyoliwala",
+        "Amitabh Bhattacharya",
+        "Sushant Singh Rajput",
+        "Sushant Singh",
+        "Sara Ali Khan"
+      ],
+      "album": "Late Night Bollywood Sad Songs",
+      "year_metadata": 2026,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/051/d54987deab90c792c7e09a18fd9375c8_48.mp4"
+    },
+    {
+      "id": "8cV7KLFN",
+      "title": "Enna Sona (From \"OK Jaanu\")",
+      "artist": "Arijit Singh",
+      "actual_artists": [
+        "A.R. Rahman",
+        "Arijit Singh",
+        "Dj Rishabh",
+        "Gulzar",
+        "Shraddha Kapoor",
+        "Aditya Roy Kapur"
+      ],
+      "album": "Arijit Singh - Sad Love Songs",
+      "year_metadata": 2024,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/245/92810f0ad0d45dbb49613904745feedf_48.mp4"
+    },
+    {
+      "id": "8vV1C3ex",
+      "title": "Jeeye To Jeeye Kaise (Jhankar Beats)",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "S P Balasubramaniam",
+        "Anuradha Paudwal",
+        "Nadeem",
+        "Shravan",
+        "Sameer",
+        "Juhi Chawla",
+        "Rishi Kapoor"
+      ],
+      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
+      "year_metadata": 2017,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/330/a21f58a30dd14b27009f892d65294e33_48.mp4"
+    },
+    {
+      "id": "Xhol1FNS",
+      "title": "Jab Jab Pyar Pe Pehra Hua Hai (From \"Sadak\")",
       "artist": "Kumar Sanu",
       "actual_artists": [
         "Anuradha Paudwal",
         "Kumar Sanu",
         "Super Cassettes Industries Private Limited",
         "Sameer",
-        "Tulsi Kumar"
+        "Anu Aggarwal"
       ],
       "album": "90'S Best Sad Songs",
       "year_metadata": 2023,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/422/32ba0c720446bfbc9db250c9208c4f8a_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/422/359ab2855e45de8050011565fedc8ecf_48.mp4"
     },
     {
-      "id": "PH5tSEbI",
-      "title": "Kaash Kahin Aisa Hota (From \"Mohra\")",
+      "id": "M4lOTmYo",
+      "title": "Tum Dil Ki Dhadkan Mein (From \"Dhadkan\")",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Nadeem-Shravan",
+        "Sameer",
+        "Suniel Shetty"
+      ],
+      "album": "Dard-e-Dil - Bollywood Sad Songs",
+      "year_metadata": 2016,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/217/e63dd42a0e198bf0efd581aea34c2158_48.mp4"
+    },
+    {
+      "id": "YajGr2Wx",
+      "title": "Tanhayee (From \"Dil Chahta Hai\")",
+      "artist": "Sonu Nigam",
+      "actual_artists": [
+        "Sonu Nigam",
+        "Shankar-Ehsaan-Loy",
+        "Javed Akhtar",
+        "Krishan Kumar Dua"
+      ],
+      "album": "2000'S Super Hit Sad Songs",
+      "year_metadata": 2024,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/702/884909e5983d800719a3851e9952d41b_48.mp4"
+    },
+    {
+      "id": "tMSXBkck",
+      "title": "Ab Tere Bin (From \"Aashiqui\")",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Super Cassettes Industries Private Limited",
+        "Sameer",
+        "Anu Aggarwal"
+      ],
+      "album": "90'S Best Sad Songs",
+      "year_metadata": 2023,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/422/59549662ec32e933fd9aed731f48176d_48.mp4"
+    },
+    {
+      "id": "R_EkpKBX",
+      "title": "Mile Tum Se Bichhad Ke Hum",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Nadeem-Shravan",
+        "Kumar Sanu",
+        "Kavita Krishnamurthy",
+        "Alka Yagnik",
+        "Anwar Sagar",
+        "Ayub Khan",
+        "Samyukta",
+        "Roshni Jaffrey"
+      ],
+      "album": "Bollywood Sad Songs",
+      "year_metadata": 2013,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/116/70ec23fd2cff2f9c97fd0b28900e87e6_48.mp4"
+    },
+    {
+      "id": "xHWQtDip",
+      "title": "Intezaar",
+      "artist": "Arijit Singh",
+      "actual_artists": [
+        "Arijit Singh",
+        "Mithoon",
+        "Asees Kaur",
+        "Tamannaah Bhatia"
+      ],
+      "album": "Pyaar Nahi Karna - Sad Songs",
+      "year_metadata": 2021,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/741/adb65e5c82ba96027b7a212fed661197_48.mp4"
+    },
+    {
+      "id": "czDvUzAn",
+      "title": "Koi Kya Pehchaane (Jhankar Beats)",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Nadeem",
+        "Shravan",
+        "Sameer"
+      ],
+      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
+      "year_metadata": 2017,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/330/6cab92315c00ab0597c08bd580fab8f6_48.mp4"
+    },
+    {
+      "id": "u9C1UGWj",
+      "title": "Tere Dard Se Dil",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Nadeem-Shravan",
+        "Kumar Sanu",
+        "Sameer",
+        "Rishi Kapoor"
+      ],
+      "album": "Bollywood Sad Songs",
+      "year_metadata": 2013,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/116/3b713098383e1f28e6d8225e0a365dd6_48.mp4"
+    },
+    {
+      "id": "iC2s3Ug8",
+      "title": "Muskurane (From \"Citylights\") (Romantic)",
+      "artist": "Arijit Singh",
+      "actual_artists": [
+        "Jeet Gannguli",
+        "Arijit Singh",
+        "Rashmi-Virag",
+        "Rashmi Singh",
+        "Rajkummar Rao",
+        "Patralekha"
+      ],
+      "album": "Arijit Singh - Sad Love Songs",
+      "year_metadata": 2024,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/245/a2066e7c9396f5d91e0a6039490a5f1d_48.mp4"
+    },
+    {
+      "id": "PAbsh4uU",
+      "title": "Zindagi Ki Talash Mein (From \"Saathi\")",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Super Cassettes Industries Private Limited",
+        "Sameer",
+        "Aditya Pancholi",
+        "Mohsin Khan",
+        "Versha Usgaonkar"
+      ],
+      "album": "90'S Best Sad Songs",
+      "year_metadata": 2023,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/422/88cae0c86dc552399d719a511405affe_48.mp4"
+    },
+    {
+      "id": "OvigJTSX",
+      "title": "Kaash Kahin Aisa Hota (Jhankar Beats)",
       "artist": "Kumar Sanu",
       "actual_artists": [
         "Kumar Sanu",
         "Viju Shah",
-        "Gurnam Bhullar",
-        "Anand Bakshi",
-        "Shraddha Kapoor",
-        "Arjun Kapoor"
+        "Anand Bakshi"
       ],
-      "album": "Dil Ro Raha Hai - Bollywood Sad Songs",
-      "year_metadata": 2019,
+      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
+      "year_metadata": 2017,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/013/628b3cbb610635da0ce09531fddf9292_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/330/1ade669f9b2b1a56cc4a09fb9982c423_48.mp4"
     },
     {
-      "id": "qz73d9m_",
-      "title": "Bhula Denge Tumko Sanam (From \"Humko Deewana Kar Gaye\")",
-      "artist": "Sonu Nigam",
-      "actual_artists": [
-        "Sonu Nigam",
-        "Anu Malik",
-        "Sameer",
-        "Akshay Kumar",
-        "Katrina Kaif",
-        "Bipasha Basu",
-        "Anil Kapoor",
-        "Mahesh Thakur",
-        "Bhagyashree",
-        "Delnaaz Paul",
-        "Manoj Joshi"
-      ],
-      "album": "2000'S Super Hit Sad Songs",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/702/e42b3294959b3e19dd690f170e372920_48.mp4"
-    },
-    {
-      "id": "UmXQXrQl",
-      "title": "Koi Fariyaad (From \"Tum Bin\")",
-      "artist": "Jagjit Singh",
-      "actual_artists": [
-        "Jagjit Singh",
-        "Nikhil-Vinay",
-        "Faaiz Anwar",
-        "Sandali Sinha",
-        "Priyanshu Chatterjee"
-      ],
-      "album": "2000'S Super Hit Sad Songs",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/702/9563cf8a53296ae01c1cac9deb2aeb1f_48.mp4"
-    },
-    {
-      "id": "tMOrTsZb",
-      "title": "Dil Kehta Hai (From \"Akele Hum Akele Tum\")",
+      "id": "ExhYM9xL",
+      "title": "Ab Tere Bin",
       "artist": "Kumar Sanu",
       "actual_artists": [
         "Kumar Sanu",
-        "Alka Yagnik",
-        "Anu Malik",
-        "Majrooh Sultanpuri"
+        "Super Cassettes Industries Private Limited",
+        "Sameer",
+        "Anu Aggarwal"
       ],
-      "album": "Bollywood Sad Songs",
-      "year_metadata": 2016,
+      "album": "Romantic Sad Songs",
+      "year_metadata": 2024,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/279/3c054bf85b7605a5a762233f61e9192e_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/261/0a41d062f469fc824a929ae2dbcdc663_48.mp4"
     },
     {
-      "id": "kYGCHY8K",
-      "title": "Baatein Ye Kabhi Na (From \"Khamoshiyan\") (Male)",
+      "id": "x0e76o0V",
+      "title": "Tu Har Lamha (From \"Khamoshiyan\")",
       "artist": "Arijit Singh",
       "actual_artists": [
         "Sayeed Quadri",
-        "Jeet Gannguli",
+        "Bobby-Imran",
         "Arijit Singh",
+        "Anupam Amod",
+        "Imran Ali",
         "Ali Fazal",
         "Sapna Pabbi",
         "Gurmeet Choudhary"
@@ -174,231 +372,152 @@
       "year_metadata": 2024,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/245/ebcba139ed58b6cf277b8749149abfb3_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/245/cb9447541373af8186022a0ad01a5f91_48.mp4"
     },
     {
-      "id": "e1bRhT0B",
-      "title": "Sab Kuchh Bhula Diya (From \"Hum Tumhare Hain Sanam\")",
-      "artist": "Sonu Nigam",
-      "actual_artists": [
-        "Sonu Nigam",
-        "Sapna Awasthi",
-        "Bali Brahmbhatt",
-        "Kartik Awasthi"
-      ],
-      "album": "2000'S Super Hit Sad Songs",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/702/07bbc9e15d5190329304a55baab97de1_48.mp4"
-    },
-    {
-      "id": "OLKUDvSp",
-      "title": "O Yaara Kaisi Hai Teri Bewafai (Duet) (Jhankar Beats)",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Kavita Krishanmurthy",
-        "Shyam",
-        "Surender",
-        "Gauhar Kanpuri"
-      ],
-      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/330/d6fa1c75c29fe8b50db4f7fed8f369e4_48.mp4"
-    },
-    {
-      "id": "Gx-_afqb",
-      "title": "Ki Honda Pyaar (Arijit Singh Version)",
-      "artist": "Arijit Singh",
-      "actual_artists": [
-        "Vishal Mishra",
-        "Arijit Singh",
-        "Raj Shekar",
-        "TRAP MAFIA HOUSE",
-        "Raj Shekhar",
-        "Sidharth Malhotra",
-        "Parineeti Chopra"
-      ],
-      "album": "Late Night Bollywood Sad Songs",
-      "year_metadata": 2026,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/051/d4995a2190ff221ee45bbba0679304c4_48.mp4"
-    },
-    {
-      "id": "uFMVA3nP",
-      "title": "Main Duniya Bhula Doonga",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Super Cassettes Industries Private Limited",
-        "Anuradha Paudwal",
-        "Kumar Sanu",
-        "Sameer",
-        "Anu Aggarwal",
-        "Rahul Roy"
-      ],
-      "album": "Rhythm With Soul - Sad Romantic Songs",
-      "year_metadata": 2014,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/525/68f2592833b381180c2b5d06c1f88078_48.mp4"
-    },
-    {
-      "id": "patEOG8G",
-      "title": "Der Se Hua (Male Version) (From \"Hum Ho Gaye Aap Ke\")",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Nadeem",
-        "Shravan",
-        "Alka Yagnik",
-        "Sameer",
-        "Tabu",
-        "Pran"
-      ],
-      "album": "Dil Ro Raha Hai - Bollywood Sad Songs",
-      "year_metadata": 2019,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/013/94761278fc9a3841fa2b1d7b25ee2273_48.mp4"
-    },
-    {
-      "id": "tSukTRgL",
-      "title": "Tere Dard Se Dil (From \"Deewana- Hindi\")",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Nadeem",
-        "Shravan",
-        "Khesari Lal Yadav",
-        "Priyanka Singh",
-        "Sameer",
-        "Shubhi Sharma",
-        "Avdhesh Mishra",
-        "Brijesh Tripathi",
-        "Gopal Rai",
-        "Karan Pandey Anoop Lota",
-        "Priya Singh"
-      ],
-      "album": "Dil Ro Raha Hai - Bollywood Sad Songs",
-      "year_metadata": 2019,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/013/9e6d7742047fef851fd84edf0236a2cb_48.mp4"
-    },
-    {
-      "id": "sRyOdaw7",
-      "title": "Aankh Hai Bhari Bhari (Male Version) (Jhankar Beats)",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Nadeem",
-        "Shravan",
-        "Udit Narayan",
-        "Alka Yagnik",
-        "Sameer",
-        "Fardeen Khan",
-        "Reema Sen",
-        "Apurva Agnihotri",
-        "Suman Ranganathan",
-        "Sadashiv Amrapurkar",
-        "Suresh Oberoi",
-        "Neena Kulkarni",
-        "Mahesh Thakur",
-        "Anant Mahadevan"
-      ],
-      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/330/54a08ea933c2a5753c45c5a7e30bbc76_48.mp4"
-    },
-    {
-      "id": "gyZBnBSJ",
-      "title": "Phir Bhi Tumko Chaahunga",
-      "artist": "Arijit Singh",
-      "actual_artists": [
-        "Manoj Muntashir",
-        "Mithoon",
-        "Arijit Singh",
-        "Shashaa Tirupati",
-        "Shraddha Kapoor",
-        "Arjun Kapoor"
-      ],
-      "album": "Late Night Bollywood Sad Songs",
-      "year_metadata": 2026,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/051/8e568348528193a1e263857c5b46395b_48.mp4"
-    },
-    {
-      "id": "qrFwpsDl",
-      "title": "Mera Pyar Tera Pyar (From \"Jalebi\")",
-      "artist": "Arijit Singh",
-      "actual_artists": [
-        "Jeet Gannguli",
-        "Arijit Singh",
-        "Kritiman Mishra",
-        "Rashmi-Virag",
-        "Varun Mitra",
-        "Rhea Chakraborty"
-      ],
-      "album": "Arijit Singh - Sad Love Songs",
-      "year_metadata": 2024,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/245/be79245f0cbd7242a468e25be1d50f96_48.mp4"
-    },
-    {
-      "id": "uiXuUNqf",
-      "title": "Woh Kagaz Ki Kashti P1 (From \"Aaj\")",
+      "id": "Z0Q8cuY-",
+      "title": "Chithi Na Koi Sandesh (From \"Dushman\")",
       "artist": "Jagjit Singh",
       "actual_artists": [
         "Jagjit Singh",
-        "Chitra Singh",
-        "Sudarshan Faakir",
-        "Kumar Gaurav",
-        "Smita Patil"
+        "Uttam Singh",
+        "Anand Bakshi",
+        "Kajol"
       ],
       "album": "Hamari Adhuri Kahani Sad Songs",
       "year_metadata": 2015,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/388/ca6ac756221803c8cd8d1b46a63d15a1_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/388/de3667bb9e7e1b314379c04910dbd79b_48.mp4"
     },
     {
-      "id": "8t_avgF1",
-      "title": "Kaash Tum Mujhse Ek Baar (Jhankar Beats)",
+      "id": "Ysey3Vgl",
+      "title": "Tere Dard Se Dil (From \"Deewana\")",
       "artist": "Kumar Sanu",
       "actual_artists": [
         "Kumar Sanu",
-        "Nadeem",
-        "Shravan",
-        "Udit Narayan",
-        "Alka Yagnik",
+        "Nadeem-Shravan",
         "Sameer",
-        "Tabu",
-        "Pran"
+        "Rishi Kapoor"
       ],
-      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
-      "year_metadata": 2017,
+      "album": "Bollywood Sad Songs",
+      "year_metadata": 2016,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/330/7ddfe597a43b27bfea463500a4e37211_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/279/f7d99414b084027fed702d487e981c0c_48.mp4"
     },
     {
-      "id": "Qv6nJgTL",
-      "title": "Mareez - E - Ishq (From \"Zid\")",
+      "id": "jeXuzpS-",
+      "title": "Kaash Kahin Aisa Hota",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Viju Shah",
+        "Kumar Sanu",
+        "Anand Bakshi",
+        "Anu Aggarwal"
+      ],
+      "album": "Dil Ro Raha Hai - Bollywood Sad Songs",
+      "year_metadata": 2013,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/689/6c66dc33974424f642fa9e37ede81b19_48.mp4"
+    },
+    {
+      "id": "mSIIA_RX",
+      "title": "Achha Sila Diya Toone Mere Pyar Ka (From \"Bewafa Sanam\")",
+      "artist": "Sonu Nigam",
+      "actual_artists": [
+        "Sonu Nigam",
+        "Nikhil-Vinay",
+        "Yogesh",
+        "Krishan Kumar Dua"
+      ],
+      "album": "90'S Best Sad Songs",
+      "year_metadata": 2023,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/422/ced9005177fce802c573c6d1ec22cc42_48.mp4"
+    },
+    {
+      "id": "KDCM-z1-",
+      "title": "Zaroorat Se Zyada",
+      "artist": "Arijit Singh",
+      "actual_artists": [
+        "Amaal Mallik",
+        "Arijit Singh",
+        "Kunaal Vermaa",
+        "Tamannaah Bhatia"
+      ],
+      "album": "Romantic Sad Songs",
+      "year_metadata": 2026,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/076/e2034640716fb6052149ab775c0304c1_48.mp4"
+    },
+    {
+      "id": "uB473AM0",
+      "title": "O Yaara Kai See Hai Teri Bewafai (From \"Mashooq\")",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Kavita Krishnamurthy",
+        "Shyam - Surender",
+        "Gauhar Kanpuri",
+        "Anu Aggarwal"
+      ],
+      "album": "Bollywood Sad Songs",
+      "year_metadata": 2016,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/279/9d0d9bdb44808150454b748756ea9c86_48.mp4"
+    },
+    {
+      "id": "Yt1sSmrm",
+      "title": "O Yara Kaisi Hai Teri Bewafai (From \"Mashooq\")",
+      "artist": "Kumar Sanu",
+      "actual_artists": [
+        "Kumar Sanu",
+        "Kavita Krishnamurthy",
+        "Shyam - Surender",
+        "Gauhar Kanpuri",
+        "Ayub Khan",
+        "Ayesha Jhulka"
+      ],
+      "album": "Dard-e-Dil - Bollywood Sad Songs",
+      "year_metadata": 2016,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/217/0a607427bf9e45bb8c27e99bdcf61a18_48.mp4"
+    },
+    {
+      "id": "r6N5P8EK",
+      "title": "Bulleya (From \"Ae Dil Hai Mushkil\") (Reprise)",
+      "artist": "Arijit Singh",
+      "actual_artists": [
+        "Pritam",
+        "Arijit Singh",
+        "Shilpa Rao",
+        "Pawni Pandey",
+        "Amitabh Bhattacharya",
+        "Ranbir Kapoor",
+        "Anushka Sharma",
+        "Aishwarya Rai Bachchan"
+      ],
+      "album": "Arijit Singh - Sad Love Songs",
+      "year_metadata": 2024,
+      "language_metadata": "hindi",
+      "evidence": "mood_label",
+      "audio_url": "https://aac.saavncdn.com/245/b7aa6fd790037609b68c36861ecf407f_48.mp4"
+    },
+    {
+      "id": "GWuF3_e6",
+      "title": "Saanson Ko (From \"Zid\")",
       "artist": "Arijit Singh",
       "actual_artists": [
         "Sharib Toshi",
         "Arijit Singh",
         "Shaarib Sabri",
         "Toshi Sabri",
-        "Lata Mangeshkar",
         "Shakeel Azmi",
         "Mannara Chopra",
         "Karanvir Sharma",
@@ -408,190 +527,7 @@
       "year_metadata": 2024,
       "language_metadata": "hindi",
       "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/245/a10bdd947f2a4a0fefa5a4588344712a_48.mp4"
-    },
-    {
-      "id": "42OIsTLs",
-      "title": "Suraj Hua Maddham",
-      "artist": "Sonu Nigam",
-      "actual_artists": [
-        "Sandesh Shandilya",
-        "Sonu Nigam",
-        "Alka Yagnik",
-        "Anil Pandey",
-        "Amitabh Bachchan",
-        "Jaya Bachchan",
-        "Shah Rukh Khan",
-        "Kajol",
-        "Hrithik Roshan",
-        "Kareena Kapoor Khan"
-      ],
-      "album": "Kabhi Khushi Kabhie Gham",
-      "year_metadata": 2001,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/778/c9c52c1295f9053c008f2d49b0339a88_48.mp4"
-    },
-    {
-      "id": "HPN03xbB",
-      "title": "Kalank (Title Track)",
-      "artist": "Arijit Singh",
-      "actual_artists": [
-        "Pritam",
-        "Arijit Singh",
-        "Amitabh Bhattacharya",
-        "Alia Bhatt",
-        "Madhuri Dixit",
-        "Sonakshi Sinha",
-        "Varun Dhawan",
-        "Aditya Roy Kapur",
-        "Sanjay Dutt"
-      ],
-      "album": "Late Night Bollywood Sad Songs",
-      "year_metadata": 2026,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/051/1d3204c1e6b1355391ed7725651b36c5_48.mp4"
-    },
-    {
-      "id": "cF7Z7rH4",
-      "title": "Tu Jahaan",
-      "artist": "Sonu Nigam",
-      "actual_artists": [
-        "Vishal & Shekhar",
-        "Sonu Nigam",
-        "Mahalakshmi Iyer",
-        "Jaideep Sahni",
-        "Saif Ali Khan",
-        "Preity Zinta",
-        "Arshad Warsi",
-        "Tania Zaetta",
-        "Jugal Hansraj"
-      ],
-      "album": "Tears In Love - 10 Sad Songs",
-      "year_metadata": 2015,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/135/366de777cce2313e933e4c192f4bd400_48.mp4"
-    },
-    {
-      "id": "lKLUenZp",
-      "title": "Tere Dard Se Dil (Jhankar Beats)",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Nadeem",
-        "Shravan",
-        "Pankaj Udhas",
-        "Alka Yagnik",
-        "Udit Narayan",
-        "Jaswinder Narula",
-        "Kavita Krishnamurthy",
-        "Sameer",
-        "Akshay Kumar",
-        "Ayub Khan",
-        "Rishi Kapoor",
-        "Chandrachur Singh",
-        "Anil Kapoor",
-        "Samyukta",
-        "Aishwarya Rai",
-        "Sridevi",
-        "Roshni Jaffrey"
-      ],
-      "album": "90's Bollywood Sad Songs (With Jhankar Beats)",
-      "year_metadata": 2017,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/330/60bee8155b9311bfbd260644ee860628_48.mp4"
-    },
-    {
-      "id": "XLsDmoeo",
-      "title": "Priyatama",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Amarendra Mohanty",
-        "Kavita Krishnamurthy",
-        "Ajit Das Mohapatra",
-        "Ayub Khan",
-        "Ayesha Jhulka"
-      ],
-      "album": "Kumar Sanu Sad Romantic Songs",
-      "year_metadata": 2025,
-      "language_metadata": "odia",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/217/75f37d1d4dd2391087653540c9b1f1c0_48.mp4"
-    },
-    {
-      "id": "E3By4eG2",
-      "title": "Naina",
-      "artist": "Arijit Singh",
-      "actual_artists": [
-        "Pritam",
-        "Arijit Singh",
-        "Amitabh Bhattacharya",
-        "Fatima Sana Shaikh",
-        "Suhani Bhatnagar",
-        "Sanya Malhotra",
-        "Aamir Khan",
-        "Zaira Wasim",
-        "Sakshi Tanwar"
-      ],
-      "album": "Late Night Bollywood Sad Songs",
-      "year_metadata": 2026,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/051/5e6bbe3e33b410a63ab1528cdc3db3dc_48.mp4"
-    },
-    {
-      "id": "JGga1BT3",
-      "title": "Dhuaan",
-      "artist": "Arijit Singh",
-      "actual_artists": [
-        "Arijit Singh",
-        "Pawni Pandey",
-        "Prashant Vadhyar",
-        "Arshia Nahid"
-      ],
-      "album": "Love Breakup - Sad Songs",
-      "year_metadata": 2015,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/216/a4b88c337f17daca08473b82e6569394_48.mp4"
-    },
-    {
-      "id": "1vtQcLVx",
-      "title": "Jibana Ta Sukha Dukha Gita",
-      "artist": "Kumar Sanu",
-      "actual_artists": [
-        "Kumar Sanu",
-        "Krushnachandra Sabath",
-        "Alka Yagnik",
-        "Panchanan Nayak",
-        "Shah Rukh Khan",
-        "Raveena Tandon"
-      ],
-      "album": "Kumar Sanu Sad Romantic Songs",
-      "year_metadata": 2025,
-      "language_metadata": "odia",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/217/2727bfca3cd18454bb382da938dd4e94_48.mp4"
-    },
-    {
-      "id": "-iMfgcPp",
-      "title": "Kitne Ahsan Kiye Tumne Humpe (From \"Prem Geet\")",
-      "artist": "Jagjit Singh",
-      "actual_artists": [
-        "Asha Bhosle",
-        "Jagjit Singh",
-        "Indeevar",
-        "Kajol"
-      ],
-      "album": "Bollywood Sad Songs",
-      "year_metadata": 2023,
-      "language_metadata": "hindi",
-      "evidence": "mood_label",
-      "audio_url": "https://aac.saavncdn.com/510/86156e64627a24c99f045ac13807bb19_48.mp4"
+      "audio_url": "https://aac.saavncdn.com/245/336d17f9629c1ae15e3ac2a8188d66e1_48.mp4"
     }
   ],
   "audit": {
